@@ -1,37 +1,37 @@
 {
   "etfs": [
     {
-      "etf_code": "00406A",
-      "etf_name": "主動中信台灣收益",
+      "etf_code": "00407A",
+      "etf_name": "主動凱基台灣",
       "issuer": "",
       "enabled": true,
       "priority": 1,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00406A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00407A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
     },
     {
-      "etf_code": "00985A",
-      "etf_name": "主動野村台灣50",
+      "etf_code": "00418A",
+      "etf_name": "主動復華台灣新星",
       "issuer": "",
       "enabled": true,
       "priority": 2,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00985A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00418A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
     },
     {
-      "etf_code": "00991A",
-      "etf_name": "主動復華未來50",
+      "etf_code": "00996A",
+      "etf_name": "主動兆豐台灣豐收",
       "issuer": "",
       "enabled": true,
       "priority": 3,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00991A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00996A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
@@ -49,25 +49,25 @@
       "source_status": "updated"
     },
     {
-      "etf_code": "00403A",
-      "etf_name": "主動統一升級50",
+      "etf_code": "00400A",
+      "etf_name": "主動國泰動能高息",
       "issuer": "",
       "enabled": true,
       "priority": 5,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00403A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00400A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
     },
     {
-      "etf_code": "00407A",
-      "etf_name": "主動凱基台灣",
+      "etf_code": "00403A",
+      "etf_name": "主動統一升級50",
       "issuer": "",
       "enabled": true,
       "priority": 6,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00407A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00403A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
@@ -94,7 +94,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00982D/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00983D",
@@ -106,7 +106,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00983D/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00986D",
@@ -118,7 +118,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00986D/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00411A",
@@ -238,7 +238,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00989A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00986A",
@@ -262,7 +262,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00990A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00402A",
@@ -322,7 +322,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00998A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00409A",
@@ -334,7 +334,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00409A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00412A",
@@ -358,7 +358,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00982A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00401A",
@@ -382,7 +382,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00987A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00410A",
@@ -397,23 +397,11 @@
       "source_status": "updated"
     },
     {
-      "etf_code": "00996A",
-      "etf_name": "主動兆豐台灣豐收",
-      "issuer": "兆豐",
-      "enabled": true,
-      "priority": 34,
-      "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00996A/holdings",
-      "parser": "etfinfo_holdings",
-      "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
-    },
-    {
       "etf_code": "00994A",
       "etf_name": "主動第一金台股優",
       "issuer": "第一金",
       "enabled": true,
-      "priority": 35,
+      "priority": 34,
       "source_type": "etfinfo",
       "source_url": "https://www.etfinfo.tw/etf/00994A/holdings",
       "parser": "etfinfo_holdings",
@@ -425,9 +413,21 @@
       "etf_name": "主動第一金優股息",
       "issuer": "第一金",
       "enabled": true,
-      "priority": 36,
+      "priority": 35,
       "source_type": "etfinfo",
       "source_url": "https://www.etfinfo.tw/etf/00408A/holdings",
+      "parser": "etfinfo_holdings",
+      "note": "由 ETF資訊網主動式 ETF 清單自動發現",
+      "source_status": "not_available"
+    },
+    {
+      "etf_code": "00406A",
+      "etf_name": "主動中信台灣收益",
+      "issuer": "中國信託",
+      "enabled": true,
+      "priority": 36,
+      "source_type": "etfinfo",
+      "source_url": "https://www.etfinfo.tw/etf/00406A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
@@ -442,7 +442,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00984A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00404A",
@@ -457,11 +457,23 @@
       "source_status": "updated"
     },
     {
+      "etf_code": "00985A",
+      "etf_name": "主動野村台灣50",
+      "issuer": "野村",
+      "enabled": true,
+      "priority": 39,
+      "source_type": "etfinfo",
+      "source_url": "https://www.etfinfo.tw/etf/00985A/holdings",
+      "parser": "etfinfo_holdings",
+      "note": "由 ETF資訊網主動式 ETF 清單自動發現",
+      "source_status": "not_available"
+    },
+    {
       "etf_code": "00415A",
       "etf_name": "主動群益核心50",
       "issuer": "群益",
       "enabled": true,
-      "priority": 39,
+      "priority": 40,
       "source_type": "etfinfo",
       "source_url": "https://www.etfinfo.tw/etf/00415A/holdings",
       "parser": "etfinfo_holdings",
@@ -473,7 +485,7 @@
       "etf_name": "主動台新臺灣中小",
       "issuer": "台新",
       "enabled": true,
-      "priority": 40,
+      "priority": 41,
       "source_type": "etfinfo",
       "source_url": "https://www.etfinfo.tw/etf/00416A/holdings",
       "parser": "etfinfo_holdings",
@@ -485,7 +497,7 @@
       "etf_name": "主動玉山關鍵科技",
       "issuer": "",
       "enabled": true,
-      "priority": 41,
+      "priority": 42,
       "source_type": "etfinfo",
       "source_url": "https://www.etfinfo.tw/etf/00413A/holdings",
       "parser": "etfinfo_holdings",
@@ -497,21 +509,9 @@
       "etf_name": "主動富邦台灣龍耀",
       "issuer": "富邦",
       "enabled": true,
-      "priority": 42,
-      "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00405A/holdings",
-      "parser": "etfinfo_holdings",
-      "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
-    },
-    {
-      "etf_code": "00992A",
-      "etf_name": "主動群益科技創新",
-      "issuer": "群益",
-      "enabled": true,
       "priority": 43,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00992A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00405A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
@@ -529,11 +529,23 @@
       "source_status": "not_available"
     },
     {
+      "etf_code": "00992A",
+      "etf_name": "主動群益科技創新",
+      "issuer": "群益",
+      "enabled": true,
+      "priority": 45,
+      "source_type": "etfinfo",
+      "source_url": "https://www.etfinfo.tw/etf/00992A/holdings",
+      "parser": "etfinfo_holdings",
+      "note": "由 ETF資訊網主動式 ETF 清單自動發現",
+      "source_status": "not_available"
+    },
+    {
       "etf_code": "00419A",
       "etf_name": "主動施羅德AI台股",
       "issuer": "",
       "enabled": true,
-      "priority": 45,
+      "priority": 46,
       "source_type": "etfinfo",
       "source_url": "https://www.etfinfo.tw/etf/00419A/holdings",
       "parser": "etfinfo_holdings",
@@ -545,33 +557,21 @@
       "etf_name": "主動野村臺灣高息",
       "issuer": "野村",
       "enabled": true,
-      "priority": 46,
+      "priority": 47,
       "source_type": "etfinfo",
       "source_url": "https://www.etfinfo.tw/etf/00999A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
       "etf_code": "00995A",
       "etf_name": "主動中信台灣卓越",
       "issuer": "中國信託",
       "enabled": true,
-      "priority": 47,
-      "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00995A/holdings",
-      "parser": "etfinfo_holdings",
-      "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
-    },
-    {
-      "etf_code": "00400A",
-      "etf_name": "主動國泰動能高息",
-      "issuer": "國泰",
-      "enabled": true,
       "priority": 48,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00400A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00995A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
@@ -586,16 +586,16 @@
       "source_url": "https://www.etfinfo.tw/etf/00980A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     },
     {
-      "etf_code": "00418A",
-      "etf_name": "主動復華台灣新星",
+      "etf_code": "00991A",
+      "etf_name": "主動復華未來50",
       "issuer": "復華",
       "enabled": true,
       "priority": 50,
       "source_type": "etfinfo",
-      "source_url": "https://www.etfinfo.tw/etf/00418A/holdings",
+      "source_url": "https://www.etfinfo.tw/etf/00991A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
       "source_status": "updated"
@@ -610,7 +610,7 @@
       "source_url": "https://www.etfinfo.tw/etf/00993A/holdings",
       "parser": "etfinfo_holdings",
       "note": "由 ETF資訊網主動式 ETF 清單自動發現",
-      "source_status": "updated"
+      "source_status": "not_available"
     }
   ]
 }
