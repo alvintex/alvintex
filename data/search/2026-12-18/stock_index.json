@@ -1,7 +1,7 @@
 {
   "meta": {
     "data_date": "2026-12-18",
-    "stock_count": 2459,
+    "stock_count": 2496,
     "etf_code": "00981A"
   },
   "rows": [
@@ -73,11 +73,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 2.56,
+          "shares": 5683,
+          "shares_lot": 5.7,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 1.15,
-      "total_lots": 0.6,
+      "held_etf_count": 4,
+      "avg_weight_pct": 1.5,
+      "total_lots": 6.3,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -107,6 +117,35 @@
       "held_etf_count": 1,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "002463 C2",
+      "stock_name": "WUS Printed Circuit Kunshan Co Ltd",
+      "stock_display": "WUS Printed Circuit Kunshan Co Ltd(002463 C2)",
+      "keywords": [
+        "002463 C2",
+        "WUS Printed Circuit Kunshan Co Ltd",
+        "WUS Printed Circuit Kunshan Co Ltd(002463 C2)"
+      ],
+      "etfs": {
+        "00412A": {
+          "weight_pct": 2.91,
+          "shares": 484700,
+          "shares_lot": 484.7,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 2.91,
+      "total_lots": 484.7,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -180,11 +219,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 2.03,
+          "shares": 31047,
+          "shares_lot": 31.0,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 1.51,
-      "total_lots": 3.5,
+      "held_etf_count": 3,
+      "avg_weight_pct": 1.69,
+      "total_lots": 34.5,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -287,11 +336,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 2.3035,
+          "shares": 8900,
+          "shares_lot": 8.9,
+          "weight_change_pct": -0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 2.99,
-      "total_lots": 37.4,
+      "held_etf_count": 4,
+      "avg_weight_pct": 2.82,
+      "total_lots": 46.3,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -1063,6 +1122,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00412A": {
+          "weight_pct": 1.99,
+          "shares": 678000,
+          "shares_lot": 678,
+          "weight_change_pct": -0.16,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -1094,9 +1163,9 @@
           "note": "比例減少但股數增加，判斷以股數為準"
         }
       },
-      "held_etf_count": 26,
-      "avg_weight_pct": 1.71,
-      "total_lots": 69471.2,
+      "held_etf_count": 27,
+      "avg_weight_pct": 1.72,
+      "total_lots": 70149.2,
       "add_count": 1,
       "reduce_count": 2,
       "new_count": 0,
@@ -1195,6 +1264,35 @@
       "held_etf_count": 3,
       "avg_weight_pct": 1.15,
       "total_lots": 26395,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "1347 HK",
+      "stock_name": "Hua Hong Semiconductor Ltd",
+      "stock_display": "Hua Hong Semiconductor Ltd(1347 HK)",
+      "keywords": [
+        "1347 HK",
+        "Hua Hong Semiconductor Ltd",
+        "Hua Hong Semiconductor Ltd(1347 HK)"
+      ],
+      "etfs": {
+        "00412A": {
+          "weight_pct": 1.76,
+          "shares": 377000,
+          "shares_lot": 377,
+          "weight_change_pct": 0.06,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 1.76,
+      "total_lots": 377,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -4537,6 +4635,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0.64,
+          "shares": 7275,
+          "shares_lot": 7.3,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -4568,9 +4676,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 28,
-      "avg_weight_pct": 1.88,
-      "total_lots": 2091.6,
+      "held_etf_count": 29,
+      "avg_weight_pct": 1.84,
+      "total_lots": 2098.9,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -5090,6 +5198,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 1.24,
           "shares": 170000,
@@ -5121,8 +5239,8 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 23,
-      "avg_weight_pct": 0.65,
+      "held_etf_count": 24,
+      "avg_weight_pct": 0.62,
       "total_lots": 101075,
       "add_count": 0,
       "reduce_count": 0,
@@ -5409,10 +5527,30 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00419A": {
           "weight_pct": 1.28,
           "shares": 3000,
           "shares_lot": 3,
+          "weight_change_pct": 0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 1.71,
+          "shares": 109000,
+          "shares_lot": 109,
           "weight_change_pct": 0.05,
           "shares_change": 0,
           "shares_change_lot": 0,
@@ -5450,9 +5588,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 31,
-      "avg_weight_pct": 1.27,
-      "total_lots": 14984.3,
+      "held_etf_count": 33,
+      "avg_weight_pct": 1.25,
+      "total_lots": 15093.3,
       "add_count": 3,
       "reduce_count": 0,
       "new_count": 0,
@@ -5598,6 +5736,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0.28,
+          "shares": 101000,
+          "shares_lot": 101,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00401A": {
           "weight_pct": 1.1095,
           "shares": 253000,
@@ -5609,9 +5757,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 14,
-      "avg_weight_pct": 0.68,
-      "total_lots": 14237.3,
+      "held_etf_count": 15,
+      "avg_weight_pct": 0.66,
+      "total_lots": 14338.3,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -6074,6 +6222,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -6105,8 +6263,8 @@
           "note": ""
         }
       },
-      "held_etf_count": 22,
-      "avg_weight_pct": 0.57,
+      "held_etf_count": 23,
+      "avg_weight_pct": 0.54,
       "total_lots": 31995,
       "add_count": 0,
       "reduce_count": 2,
@@ -6413,11 +6571,41 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00997A": {
+          "weight_pct": 3.014,
+          "shares": 132000,
+          "shares_lot": 132,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00419A": {
           "weight_pct": 5.17,
           "shares": 6000,
           "shares_lot": 6,
           "weight_change_pct": 0.2,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 9.19,
+          "shares": 290000,
+          "shares_lot": 290,
+          "weight_change_pct": 0.25,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 8.0805,
+          "shares": 18000,
+          "shares_lot": 18,
+          "weight_change_pct": 0.03,
           "shares_change": 0,
           "shares_change_lot": 0,
           "change_type": "持平",
@@ -6454,9 +6642,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 33,
-      "avg_weight_pct": 9.7,
-      "total_lots": 54151.3,
+      "held_etf_count": 36,
+      "avg_weight_pct": 9.45,
+      "total_lots": 54591.3,
       "add_count": 2,
       "reduce_count": 1,
       "new_count": 0,
@@ -7010,10 +7198,30 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00419A": {
           "weight_pct": 1.49,
           "shares": 2000,
           "shares_lot": 2,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 2.14,
+          "shares": 78000,
+          "shares_lot": 78,
           "weight_change_pct": 0.04,
           "shares_change": 0,
           "shares_change_lot": 0,
@@ -7051,9 +7259,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 28,
-      "avg_weight_pct": 2.35,
-      "total_lots": 19038.5,
+      "held_etf_count": 30,
+      "avg_weight_pct": 2.26,
+      "total_lots": 19116.5,
       "add_count": 2,
       "reduce_count": 1,
       "new_count": 0,
@@ -7693,6 +7901,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0.5,
+          "shares": 34000,
+          "shares_lot": 34,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -7724,9 +7942,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 27,
+      "held_etf_count": 28,
       "avg_weight_pct": 0.33,
-      "total_lots": 1242.8,
+      "total_lots": 1276.8,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -8865,11 +9083,31 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00419A": {
           "weight_pct": 6.13,
           "shares": 4000,
           "shares_lot": 4,
           "weight_change_pct": -0.22,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 2.76,
+          "shares": 49000,
+          "shares_lot": 49,
+          "weight_change_pct": -0.14,
           "shares_change": 0,
           "shares_change_lot": 0,
           "change_type": "持平",
@@ -8906,9 +9144,9 @@
           "note": "比例減少但股數增加，判斷以股數為準"
         }
       },
-      "held_etf_count": 32,
-      "avg_weight_pct": 5.08,
-      "total_lots": 15632.8,
+      "held_etf_count": 34,
+      "avg_weight_pct": 4.87,
+      "total_lots": 15681.8,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -10488,11 +10726,41 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00419A": {
           "weight_pct": 4.42,
           "shares": 3000,
           "shares_lot": 3,
           "weight_change_pct": 0.13,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 2.98,
+          "shares": 55000,
+          "shares_lot": 55,
+          "weight_change_pct": 0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 1.5337,
+          "shares": 2000,
+          "shares_lot": 2,
+          "weight_change_pct": -0.01,
           "shares_change": 0,
           "shares_change_lot": 0,
           "change_type": "持平",
@@ -10529,9 +10797,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 34,
-      "avg_weight_pct": 4.77,
-      "total_lots": 15992.6,
+      "held_etf_count": 37,
+      "avg_weight_pct": 4.5,
+      "total_lots": 16049.6,
       "add_count": 1,
       "reduce_count": 1,
       "new_count": 0,
@@ -12870,9 +13138,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
+      "held_etf_count": 5,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -14235,6 +14513,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "300476 C2",
+      "stock_name": "Victory Giant Technology Huizhou Co Ltd",
+      "stock_display": "Victory Giant Technology Huizhou Co Ltd(300476 C2)",
+      "keywords": [
+        "300476 C2",
+        "Victory Giant Technology Huizhou Co Ltd",
+        "Victory Giant Technology Huizhou Co Ltd(300476 C2)"
+      ],
+      "etfs": {
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "3005",
       "stock_name": "神基科技",
       "stock_display": "神基科技(3005)",
@@ -14591,6 +14898,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 2.82,
+          "shares": 47000,
+          "shares_lot": 47,
+          "weight_change_pct": -0.15,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 0.69,
           "shares": 2000,
@@ -14622,9 +14939,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 27,
-      "avg_weight_pct": 1.59,
-      "total_lots": 2101.5,
+      "held_etf_count": 28,
+      "avg_weight_pct": 1.63,
+      "total_lots": 2148.5,
       "add_count": 0,
       "reduce_count": 1,
       "new_count": 0,
@@ -15037,6 +15354,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 3.03,
+          "shares": 81000,
+          "shares_lot": 81,
+          "weight_change_pct": -0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 4.46,
           "shares": 20900,
@@ -15058,9 +15385,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 31,
-      "avg_weight_pct": 4.52,
-      "total_lots": 22178.4,
+      "held_etf_count": 32,
+      "avg_weight_pct": 4.48,
+      "total_lots": 22259.4,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -15967,6 +16294,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00419A": {
           "weight_pct": 5.39,
           "shares": 21000,
@@ -16008,8 +16345,8 @@
           "note": ""
         }
       },
-      "held_etf_count": 31,
-      "avg_weight_pct": 2.96,
+      "held_etf_count": 32,
+      "avg_weight_pct": 2.86,
       "total_lots": 49780.6,
       "add_count": 2,
       "reduce_count": 0,
@@ -16613,6 +16950,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 1.27,
           "shares": 10000,
@@ -16634,8 +16981,8 @@
           "note": ""
         }
       },
-      "held_etf_count": 26,
-      "avg_weight_pct": 1.56,
+      "held_etf_count": 27,
+      "avg_weight_pct": 1.5,
       "total_lots": 1967.1,
       "add_count": 1,
       "reduce_count": 1,
@@ -16901,6 +17248,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0.49,
+          "shares": 56000,
+          "shares_lot": 56,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 1.45,
           "shares": 29000,
@@ -16922,9 +17279,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 21,
-      "avg_weight_pct": 1.97,
-      "total_lots": 14411,
+      "held_etf_count": 22,
+      "avg_weight_pct": 1.9,
+      "total_lots": 14467,
       "add_count": 2,
       "reduce_count": 0,
       "new_count": 1,
@@ -16949,9 +17306,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -17604,6 +17971,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -17625,8 +18002,8 @@
           "note": ""
         }
       },
-      "held_etf_count": 22,
-      "avg_weight_pct": 0.82,
+      "held_etf_count": 23,
+      "avg_weight_pct": 0.78,
       "total_lots": 10384.0,
       "add_count": 0,
       "reduce_count": 2,
@@ -18297,6 +18674,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 0.38,
           "shares": 30000,
@@ -18318,8 +18705,8 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 19,
-      "avg_weight_pct": 0.69,
+      "held_etf_count": 20,
+      "avg_weight_pct": 0.65,
       "total_lots": 15687,
       "add_count": 0,
       "reduce_count": 1,
@@ -18562,9 +18949,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
+      "held_etf_count": 5,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -18719,10 +19116,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.26,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.2,
       "total_lots": 219,
       "add_count": 0,
       "reduce_count": 0,
@@ -18905,11 +19312,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 1.51,
+          "shares": 150000,
+          "shares_lot": 150,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 0.38,
-      "total_lots": 384,
+      "held_etf_count": 7,
+      "avg_weight_pct": 0.54,
+      "total_lots": 534,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -18973,11 +19390,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 2.6,
+          "shares": 360100,
+          "shares_lot": 360.1,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.87,
+      "total_lots": 360.1,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -19273,6 +19700,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 4.33,
+          "shares": 43000,
+          "shares_lot": 43,
+          "weight_change_pct": -0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 1.73,
           "shares": 3000,
@@ -19304,9 +19741,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 31,
-      "avg_weight_pct": 3.57,
-      "total_lots": 4610.0,
+      "held_etf_count": 32,
+      "avg_weight_pct": 3.59,
+      "total_lots": 4653.0,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -19847,6 +20284,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 1.4,
+          "shares": 27000,
+          "shares_lot": 27,
+          "weight_change_pct": 0.12,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00401A": {
           "weight_pct": 0,
           "shares": 0,
@@ -19868,9 +20315,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 18,
+      "held_etf_count": 19,
       "avg_weight_pct": 1.29,
-      "total_lots": 933,
+      "total_lots": 960,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -20638,6 +21085,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 3.98,
+          "shares": 49236,
+          "shares_lot": 49.2,
+          "weight_change_pct": -0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 5.91,
           "shares": 12800,
@@ -20669,9 +21126,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 30,
+      "held_etf_count": 31,
       "avg_weight_pct": 4.09,
-      "total_lots": 7629.6,
+      "total_lots": 7678.8,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -20906,6 +21363,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 1.36,
+          "shares": 19890,
+          "shares_lot": 19.9,
+          "weight_change_pct": 0.44,
+          "shares_change": 6000,
+          "shares_change_lot": 6,
+          "change_type": "加碼",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 4.68,
           "shares": 12000,
@@ -20937,10 +21404,10 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 22,
-      "avg_weight_pct": 2.36,
-      "total_lots": 1912.6,
-      "add_count": 3,
+      "held_etf_count": 23,
+      "avg_weight_pct": 2.32,
+      "total_lots": 1932.5,
+      "add_count": 4,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -21769,6 +22236,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 1.73,
+          "shares": 220000,
+          "shares_lot": 220,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 2.06,
           "shares": 46000,
@@ -21800,9 +22277,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 30,
-      "avg_weight_pct": 2.61,
-      "total_lots": 67561.0,
+      "held_etf_count": 31,
+      "avg_weight_pct": 2.59,
+      "total_lots": 67781.0,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -21905,11 +22382,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0.86,
+          "shares": 19000,
+          "shares_lot": 19,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 1.33,
-      "total_lots": 6.7,
+      "held_etf_count": 4,
+      "avg_weight_pct": 1.22,
+      "total_lots": 25.7,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -21993,9 +22480,58 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 1.23,
+          "shares": 67000,
+          "shares_lot": 67,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.2,
+      "total_lots": 67,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "4062 JT",
+      "stock_name": "Ibiden Co Ltd",
+      "stock_display": "Ibiden Co Ltd(4062 JT)",
+      "keywords": [
+        "4062 JT",
+        "Ibiden Co Ltd",
+        "Ibiden Co Ltd(4062 JT)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -23673,6 +24209,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": -0.1,
+          "shares_change": -23000,
+          "shares_change_lot": -23,
+          "change_type": "減碼",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -23704,11 +24250,11 @@
           "note": ""
         }
       },
-      "held_etf_count": 24,
-      "avg_weight_pct": 0.59,
+      "held_etf_count": 25,
+      "avg_weight_pct": 0.57,
       "total_lots": 7055,
       "add_count": 0,
-      "reduce_count": 1,
+      "reduce_count": 2,
       "new_count": 0,
       "removed_count": 0
     },
@@ -24403,6 +24949,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 1.67,
+          "shares": 9000,
+          "shares_lot": 9,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 2.65,
           "shares": 2500,
@@ -24434,9 +24990,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 28,
-      "avg_weight_pct": 2.07,
-      "total_lots": 1174.2,
+      "held_etf_count": 29,
+      "avg_weight_pct": 2.05,
+      "total_lots": 1183.2,
       "add_count": 2,
       "reduce_count": 0,
       "new_count": 0,
@@ -25248,9 +25804,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
+      "held_etf_count": 3,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -25365,11 +25931,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0.44,
+          "shares": 67000,
+          "shares_lot": 67,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 1.0,
-      "total_lots": 46.6,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.74,
+      "total_lots": 113.6,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -25399,6 +25985,35 @@
       "held_etf_count": 1,
       "avg_weight_pct": 0.67,
       "total_lots": 7.2,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "5802 JP",
+      "stock_name": "Sumitomo Electric Industries Ltd",
+      "stock_display": "Sumitomo Electric Industries Ltd(5802 JP)",
+      "keywords": [
+        "5802 JP",
+        "Sumitomo Electric Industries Ltd",
+        "Sumitomo Electric Industries Ltd(5802 JP)"
+      ],
+      "etfs": {
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -25462,9 +26077,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
+      "held_etf_count": 3,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -25781,6 +26406,35 @@
       "avg_weight_pct": 0.62,
       "total_lots": 8,
       "add_count": 1,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "600183 C1",
+      "stock_name": "Shengyi Technology Co Ltd",
+      "stock_display": "Shengyi Technology Co Ltd(600183 C1)",
+      "keywords": [
+        "600183 C1",
+        "Shengyi Technology Co Ltd",
+        "Shengyi Technology Co Ltd(600183 C1)"
+      ],
+      "etfs": {
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -26312,9 +26966,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -26836,6 +27500,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 1.34,
+          "shares": 127000,
+          "shares_lot": 127,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -26867,9 +27541,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 21,
-      "avg_weight_pct": 0.39,
-      "total_lots": 1588,
+      "held_etf_count": 22,
+      "avg_weight_pct": 0.44,
+      "total_lots": 1715,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -27548,6 +28222,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 1.01,
+          "shares": 18000,
+          "shares_lot": 18,
+          "weight_change_pct": -0.09,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 3.19,
           "shares": 10000,
@@ -27579,9 +28263,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 31,
-      "avg_weight_pct": 2.53,
-      "total_lots": 7749.3,
+      "held_etf_count": 32,
+      "avg_weight_pct": 2.49,
+      "total_lots": 7767.3,
       "add_count": 0,
       "reduce_count": 2,
       "new_count": 0,
@@ -28144,6 +28828,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0.31,
+          "shares": 36000,
+          "shares_lot": 36,
+          "weight_change_pct": -0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -28165,9 +28859,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 26,
-      "avg_weight_pct": 0.55,
-      "total_lots": 9886,
+      "held_etf_count": 27,
+      "avg_weight_pct": 0.54,
+      "total_lots": 9922,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -28440,6 +29134,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00412A": {
+          "weight_pct": 0.91,
+          "shares": 241000,
+          "shares_lot": 241,
+          "weight_change_pct": 0.91,
+          "shares_change": 241000,
+          "shares_change_lot": 241,
+          "change_type": "新增",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 0.99,
           "shares": 46000,
@@ -28471,12 +29175,12 @@
           "note": ""
         }
       },
-      "held_etf_count": 14,
-      "avg_weight_pct": 0.86,
-      "total_lots": 9070,
+      "held_etf_count": 15,
+      "avg_weight_pct": 0.87,
+      "total_lots": 9311,
       "add_count": 2,
       "reduce_count": 0,
-      "new_count": 0,
+      "new_count": 1,
       "removed_count": 0
     },
     {
@@ -28851,6 +29555,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00412A": {
+          "weight_pct": 0.91,
+          "shares": 185000,
+          "shares_lot": 185,
+          "weight_change_pct": -0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00401A": {
           "weight_pct": 0,
           "shares": 0,
@@ -28862,9 +29576,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 12,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 13,
+      "avg_weight_pct": 0.07,
+      "total_lots": 185,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -29628,6 +30342,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "6501 JT",
+      "stock_name": "日立製作所有限公司",
+      "stock_display": "日立製作所有限公司(6501 JT)",
+      "keywords": [
+        "6501 JT",
+        "日立製作所有限公司",
+        "日立製作所有限公司(6501 JT)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "6503",
       "stock_name": "MITSUBISHI ELECTRIC CORP",
       "stock_display": "MITSUBISHI ELECTRIC CORP(6503)",
@@ -29769,6 +30512,35 @@
       "held_etf_count": 7,
       "avg_weight_pct": 0.55,
       "total_lots": 4180,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "6506 JT",
+      "stock_name": "安川電機公司",
+      "stock_display": "安川電機公司(6506 JT)",
+      "keywords": [
+        "6506 JT",
+        "安川電機公司",
+        "安川電機公司(6506 JT)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -30232,6 +31004,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00419A": {
           "weight_pct": 1.26,
           "shares": 1000,
@@ -30273,8 +31055,8 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 24,
-      "avg_weight_pct": 0.43,
+      "held_etf_count": 25,
+      "avg_weight_pct": 0.41,
       "total_lots": 886.1,
       "add_count": 0,
       "reduce_count": 0,
@@ -30753,9 +31535,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
+      "held_etf_count": 4,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -31022,6 +31814,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0.57,
+          "shares": 24000,
+          "shares_lot": 24,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 3.13,
           "shares": 23000,
@@ -31053,9 +31855,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 25,
-      "avg_weight_pct": 1.21,
-      "total_lots": 9003.1,
+      "held_etf_count": 26,
+      "avg_weight_pct": 1.18,
+      "total_lots": 9027.1,
       "add_count": 5,
       "reduce_count": 1,
       "new_count": 0,
@@ -31482,6 +32284,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00406A": {
           "weight_pct": 0.27,
           "shares": 2534000,
@@ -31493,8 +32305,8 @@
           "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.07,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.05,
       "total_lots": 2534,
       "add_count": 0,
       "reduce_count": 1,
@@ -31549,11 +32361,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 1.18,
+          "shares": 144800,
+          "shares_lot": 144.8,
+          "weight_change_pct": -0.09,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.59,
+      "total_lots": 144.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -31997,10 +32819,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.12,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.09,
       "total_lots": 44.3,
       "add_count": 0,
       "reduce_count": 0,
@@ -32256,6 +33088,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00408A": {
           "weight_pct": 1.17,
           "shares": 10000,
@@ -32277,8 +33119,8 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 23,
-      "avg_weight_pct": 0.83,
+      "held_etf_count": 24,
+      "avg_weight_pct": 0.79,
       "total_lots": 4428,
       "add_count": 0,
       "reduce_count": 0,
@@ -32481,11 +33323,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 4.47,
+          "shares": 50000,
+          "shares_lot": 50,
+          "weight_change_pct": 0.25,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 1.53,
-      "total_lots": 6.5,
+      "held_etf_count": 7,
+      "avg_weight_pct": 1.73,
+      "total_lots": 56.5,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -33208,9 +34070,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
+      "held_etf_count": 4,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -33296,11 +34168,60 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0.85,
+          "shares": 50000,
+          "shares_lot": 50,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 1.09,
-      "total_lots": 19.5,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.87,
+      "total_lots": 69.5,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "6981 JT",
+      "stock_name": "村田製作所有限公司",
+      "stock_display": "村田製作所有限公司(6981 JT)",
+      "keywords": [
+        "6981 JT",
+        "村田製作所有限公司",
+        "村田製作所有限公司(6981 JT)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -33945,9 +34866,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
+      "held_etf_count": 4,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -34037,6 +34968,35 @@
       "held_etf_count": 1,
       "avg_weight_pct": 1.36,
       "total_lots": 0.9,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "7741 JP",
+      "stock_name": "Hoya Corp",
+      "stock_display": "Hoya Corp(7741 JP)",
+      "keywords": [
+        "7741 JP",
+        "Hoya Corp",
+        "Hoya Corp(7741 JP)"
+      ],
+      "etfs": {
+        "00412A": {
+          "weight_pct": 0.99,
+          "shares": 13000,
+          "shares_lot": 13,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.99,
+      "total_lots": 13,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -35180,11 +36140,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0.9,
+          "shares": 34400,
+          "shares_lot": 34.4,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.18,
+      "total_lots": 34.4,
       "add_count": 0,
       "reduce_count": 1,
       "new_count": 0,
@@ -35479,6 +36449,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 0.71,
+          "shares": 94000,
+          "shares_lot": 94,
+          "weight_change_pct": -0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 0,
           "shares": 0,
@@ -35500,9 +36480,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 27,
-      "avg_weight_pct": 0.61,
-      "total_lots": 6835,
+      "held_etf_count": 28,
+      "avg_weight_pct": 0.62,
+      "total_lots": 6929,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -36436,6 +37416,35 @@
       "held_etf_count": 1,
       "avg_weight_pct": 4.34,
       "total_lots": 23.8,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "8306 JT",
+      "stock_name": "三菱UFJ金融集團公司",
+      "stock_display": "三菱UFJ金融集團公司(8306 JT)",
+      "keywords": [
+        "8306 JT",
+        "三菱UFJ金融集團公司",
+        "三菱UFJ金融集團公司(8306 JT)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -37750,6 +38759,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00412A": {
+          "weight_pct": 1.97,
+          "shares": 97000,
+          "shares_lot": 97,
+          "weight_change_pct": 0.19,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00408A": {
           "weight_pct": 3.24,
           "shares": 28000,
@@ -37771,9 +38790,9 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 25,
+      "held_etf_count": 26,
       "avg_weight_pct": 1.96,
-      "total_lots": 8042,
+      "total_lots": 8139,
       "add_count": 2,
       "reduce_count": 1,
       "new_count": 0,
@@ -38993,6 +40012,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 8.53,
+          "shares": 39000,
+          "shares_lot": 39,
+          "weight_change_pct": 0.13,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 0,
           "shares": 0,
@@ -39022,11 +40051,31 @@
           "shares_change_lot": 0.1,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00997A": {
+          "weight_pct": 5.0199,
+          "shares": 41772,
+          "shares_lot": 41.8,
+          "weight_change_pct": 0.11,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 1.8899,
+          "shares": 800,
+          "shares_lot": 0.8,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 0.9,
-      "total_lots": 1.3,
+      "held_etf_count": 8,
+      "avg_weight_pct": 2.49,
+      "total_lots": 82.9,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -39080,13 +40129,23 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": -1.86,
+          "shares_change": -18235,
+          "shares_change_lot": -18.2,
+          "change_type": "減碼",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.74,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.37,
       "total_lots": 0.3,
       "add_count": 1,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -39341,10 +40400,20 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.7,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.35,
       "total_lots": 0.3,
       "add_count": 1,
       "reduce_count": 0,
@@ -39399,13 +40468,33 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00402A": {
+          "weight_pct": 1.97,
+          "shares": 8300,
+          "shares_lot": 8.3,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": -1.12,
+          "shares_change": -8609,
+          "shares_change_lot": -8.6,
+          "change_type": "減碼",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.53,
-      "total_lots": 0.1,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.83,
+      "total_lots": 8.4,
       "add_count": 0,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -39478,6 +40567,35 @@
       ],
       "etfs": {
         "00989A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "ADSK US",
+      "stock_name": "歐特克",
+      "stock_display": "歐特克(ADSK US)",
+      "keywords": [
+        "ADSK US",
+        "歐特克",
+        "歐特克(ADSK US)"
+      ],
+      "etfs": {
+        "00997A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -39874,9 +40992,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -40000,9 +41128,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
+      "held_etf_count": 3,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -40194,13 +41332,33 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": -1.44,
+          "shares_change": -12362,
+          "shares_change_lot": -12.4,
+          "change_type": "減碼",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.25,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.15,
       "total_lots": 0.2,
       "add_count": 0,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -40263,6 +41421,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 5.49,
+          "shares": 16520,
+          "shares_lot": 16.5,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00983A": {
           "weight_pct": 5.14,
           "shares": 2523,
@@ -40302,11 +41470,41 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 4.9518,
+          "shares": 27138,
+          "shares_lot": 27.1,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 2.12,
+          "shares": 8380,
+          "shares_lot": 8.4,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 5.0218,
+          "shares": 1400,
+          "shares_lot": 1.4,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 2.46,
-      "total_lots": 110.0,
+      "held_etf_count": 10,
+      "avg_weight_pct": 3.24,
+      "total_lots": 163.4,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -40613,6 +41811,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 5.32,
+          "shares": 31100,
+          "shares_lot": 31.1,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 5.07,
           "shares": 4823,
@@ -40662,11 +41870,31 @@
           "shares_change_lot": 0.1,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 5.1777,
+          "shares": 2800,
+          "shares_lot": 2.8,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 3.12,
-      "total_lots": 272.5,
+      "held_etf_count": 10,
+      "avg_weight_pct": 3.23,
+      "total_lots": 306.4,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -40760,6 +41988,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 1.07,
+          "shares": 7300,
+          "shares_lot": 7.3,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 3.401,
           "shares": 48000,
@@ -40779,11 +42017,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 3.37,
+          "shares": 41873,
+          "shares_lot": 41.9,
+          "weight_change_pct": 0.08,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 2.1359,
+          "shares": 1350,
+          "shares_lot": 1.4,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 3.42,
-      "total_lots": 230.9,
+      "held_etf_count": 7,
+      "avg_weight_pct": 2.89,
+      "total_lots": 281.5,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -40887,11 +42145,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 1.0846,
+          "shares": 1000,
+          "shares_lot": 1,
+          "weight_change_pct": 0.11,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 5.6,
-      "total_lots": 1183.1,
+      "held_etf_count": 7,
+      "avg_weight_pct": 4.95,
+      "total_lots": 1184.1,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -40974,11 +42242,21 @@
           "shares_change_lot": 0.1,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.469,
+          "shares": 52516,
+          "shares_lot": 52.5,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.83,
-      "total_lots": 1.1,
+      "held_etf_count": 2,
+      "avg_weight_pct": 1.15,
+      "total_lots": 53.6,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -41091,12 +42369,22 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.6349,
+          "shares": 9345,
+          "shares_lot": 9.3,
+          "weight_change_pct": 1.63,
+          "shares_change": 9345,
+          "shares_change_lot": 9.3,
+          "change_type": "加碼",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 2.16,
-      "total_lots": 141.7,
-      "add_count": 1,
+      "held_etf_count": 5,
+      "avg_weight_pct": 2.06,
+      "total_lots": 151.0,
+      "add_count": 2,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -41189,6 +42477,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 0.76,
+          "shares": 6000,
+          "shares_lot": 6,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00988A": {
           "weight_pct": 0,
           "shares": 0,
@@ -41198,13 +42496,23 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": -0.72,
+          "shares_change": -10410,
+          "shares_change_lot": -10.4,
+          "change_type": "減碼",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
+      "held_etf_count": 5,
       "avg_weight_pct": 0.38,
-      "total_lots": 0.5,
+      "total_lots": 6.5,
       "add_count": 0,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -41267,6 +42575,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "ASML NA",
+      "stock_name": "艾司摩爾控股公司",
+      "stock_display": "艾司摩爾控股公司(ASML NA)",
+      "keywords": [
+        "ASML NA",
+        "艾司摩爾控股公司",
+        "艾司摩爾控股公司(ASML NA)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 1.9866,
+          "shares": 200,
+          "shares_lot": 0.2,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 1.99,
+      "total_lots": 0.2,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "ASML US",
       "stock_name": "ASML HOLDING NV-NY REG SHS",
       "stock_display": "ASML HOLDING NV-NY REG SHS(ASML US)",
@@ -41295,11 +42632,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00402A": {
+          "weight_pct": 1.11,
+          "shares": 1200,
+          "shares_lot": 1.2,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.49,
-      "total_lots": 0.1,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.7,
+      "total_lots": 1.3,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -41548,6 +42895,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 4.76,
+          "shares": 18800,
+          "shares_lot": 18.8,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 1.37,
           "shares": 879,
@@ -41587,12 +42944,42 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 2.8478,
+          "shares": 20468,
+          "shares_lot": 20.5,
+          "weight_change_pct": 1.32,
+          "shares_change": 9451,
+          "shares_change_lot": 9.5,
+          "change_type": "加碼",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 2.51,
+          "shares": 13000,
+          "shares_lot": 13,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 4.9233,
+          "shares": 1800,
+          "shares_lot": 1.8,
+          "weight_change_pct": -0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 1.85,
-      "total_lots": 103.1,
-      "add_count": 2,
+      "held_etf_count": 11,
+      "avg_weight_pct": 2.55,
+      "total_lots": 157.2,
+      "add_count": 3,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -41655,11 +43042,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00402A": {
+          "weight_pct": 0.88,
+          "shares": 3100,
+          "shares_lot": 3.1,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.26,
-      "total_lots": 0.1,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.35,
+      "total_lots": 3.2,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -41774,14 +43181,24 @@
     },
     {
       "stock_id": "BABA US",
-      "stock_name": "阿里巴巴",
-      "stock_display": "阿里巴巴(BABA US)",
+      "stock_name": "Alibaba Group Holding Ltd",
+      "stock_display": "Alibaba Group Holding Ltd(BABA US)",
       "keywords": [
         "BABA US",
-        "阿里巴巴",
-        "阿里巴巴(BABA US)"
+        "Alibaba Group Holding Ltd",
+        "Alibaba Group Holding Ltd(BABA US)"
       ],
       "etfs": {
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00983A": {
           "weight_pct": 0,
           "shares": 0,
@@ -41793,7 +43210,7 @@
           "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -42256,11 +43673,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 2.9778,
+          "shares": 2000,
+          "shares_lot": 2,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 3.87,
-      "total_lots": 453.9,
+      "held_etf_count": 6,
+      "avg_weight_pct": 3.08,
+      "total_lots": 455.9,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -42314,9 +43751,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -42407,6 +43854,35 @@
       "avg_weight_pct": 0.69,
       "total_lots": 0.7,
       "add_count": 1,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "BKNG US",
+      "stock_name": "Booking Holdings Inc",
+      "stock_display": "Booking Holdings Inc(BKNG US)",
+      "keywords": [
+        "BKNG US",
+        "Booking Holdings Inc",
+        "Booking Holdings Inc(BKNG US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 0.56,
+          "shares": 5600,
+          "shares_lot": 5.6,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.56,
+      "total_lots": 5.6,
+      "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -49352,10 +50828,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.78,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.39,
       "total_lots": 1.4,
       "add_count": 0,
       "reduce_count": 0,
@@ -49663,6 +51149,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "CAT US",
+      "stock_name": "Caterpillar Inc",
+      "stock_display": "Caterpillar Inc(CAT US)",
+      "keywords": [
+        "CAT US",
+        "Caterpillar Inc",
+        "Caterpillar Inc(CAT US)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "CBG_20360601",
       "stock_name": "CBRE SERVICES INC",
       "stock_display": "CBRE SERVICES INC(CBG_20360601)",
@@ -49873,6 +51388,45 @@
       "total_lots": 0.7,
       "add_count": 0,
       "reduce_count": 1,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "CDNS US",
+      "stock_name": "Cadence Design Systems Inc",
+      "stock_display": "Cadence Design Systems Inc(CDNS US)",
+      "keywords": [
+        "CDNS US",
+        "Cadence Design Systems Inc",
+        "Cadence Design Systems Inc(CDNS US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 1.64,
+          "shares": 7800,
+          "shares_lot": 7.8,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0.9086,
+          "shares": 7874,
+          "shares_lot": 7.9,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 2,
+      "avg_weight_pct": 1.27,
+      "total_lots": 15.7,
+      "add_count": 0,
+      "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
     },
@@ -50109,7 +51663,27 @@
           "change_type": "加碼",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 1.04,
+          "shares": 5500,
+          "shares_lot": 5.5,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00988A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00997A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -50120,9 +51694,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.23,
-      "total_lots": 0.2,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.35,
+      "total_lots": 5.7,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -50245,6 +51819,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00409A": {
           "weight_pct": 0,
           "shares": 0,
@@ -50256,8 +51840,8 @@
           "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.73,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.55,
       "total_lots": 49.9,
       "add_count": 0,
       "reduce_count": 0,
@@ -50458,6 +52042,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 1.56,
+          "shares": 8200,
+          "shares_lot": 8.2,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 3.326,
           "shares": 36200,
@@ -50487,11 +52081,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 1.68,
-      "total_lots": 166.8,
+      "held_etf_count": 7,
+      "avg_weight_pct": 1.18,
+      "total_lots": 175.0,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -50770,11 +52384,41 @@
           "shares_change_lot": 0.1,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0.4298,
+          "shares": 600,
+          "shares_lot": 0.6,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.17,
-      "total_lots": 0.7,
+      "held_etf_count": 7,
+      "avg_weight_pct": 0.16,
+      "total_lots": 1.3,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -50828,11 +52472,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 2.61,
+          "shares": 21222,
+          "shares_lot": 21.2,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.48,
-      "total_lots": 0.1,
+      "held_etf_count": 2,
+      "avg_weight_pct": 1.54,
+      "total_lots": 21.3,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -51023,6 +52677,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 2.0,
+          "shares": 12100,
+          "shares_lot": 12.1,
+          "weight_change_pct": 0.09,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 1.03,
           "shares": 1014,
@@ -51062,11 +52726,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 4.104,
+          "shares": 45209,
+          "shares_lot": 45.2,
+          "weight_change_pct": 0.21,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 5.3537,
+          "shares": 3000,
+          "shares_lot": 3,
+          "weight_change_pct": 0.23,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 3.34,
-      "total_lots": 349.3,
+      "held_etf_count": 9,
+      "avg_weight_pct": 3.5,
+      "total_lots": 409.6,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -51218,14 +52902,34 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 2.5782,
+          "shares": 55328,
+          "shares_lot": 55.3,
+          "weight_change_pct": 0.1,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 1.05,
+          "shares": 16300,
+          "shares_lot": 16.3,
+          "weight_change_pct": 1.05,
+          "shares_change": 16300,
+          "shares_change_lot": 16.3,
+          "change_type": "新增",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 1.65,
-      "total_lots": 167.7,
+      "held_etf_count": 5,
+      "avg_weight_pct": 1.72,
+      "total_lots": 239.3,
       "add_count": 1,
       "reduce_count": 0,
-      "new_count": 0,
+      "new_count": 1,
       "removed_count": 0
     },
     {
@@ -51511,6 +53215,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00409A": {
           "weight_pct": 0.215,
           "shares": 4000,
@@ -51532,8 +53246,8 @@
           "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.24,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.18,
       "total_lots": 4.3,
       "add_count": 0,
       "reduce_count": 0,
@@ -52066,11 +53780,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0.8588,
+          "shares": 11884,
+          "shares_lot": 11.9,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.26,
-      "total_lots": 0.4,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.31,
+      "total_lots": 12.3,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -52134,10 +53868,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.45,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.3,
       "total_lots": 0.3,
       "add_count": 0,
       "reduce_count": 0,
@@ -52193,11 +53937,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 2.1427,
+          "shares": 17000,
+          "shares_lot": 17,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.12,
-      "total_lots": 0.1,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.44,
+      "total_lots": 17.1,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -52396,10 +54160,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.52,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.26,
       "total_lots": 0.9,
       "add_count": 0,
       "reduce_count": 0,
@@ -52628,10 +54402,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.58,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.29,
       "total_lots": 0.5,
       "add_count": 0,
       "reduce_count": 0,
@@ -52986,10 +54770,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.34,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.23,
       "total_lots": 0.4,
       "add_count": 0,
       "reduce_count": 0,
@@ -53402,11 +55196,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 2.3455,
+          "shares": 1000,
+          "shares_lot": 1,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.74,
-      "total_lots": 0.2,
+      "held_etf_count": 2,
+      "avg_weight_pct": 1.54,
+      "total_lots": 1.2,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -53605,10 +55409,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.8,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.4,
       "total_lots": 0.7,
       "add_count": 0,
       "reduce_count": 0,
@@ -54042,6 +55856,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "FIX US",
+      "stock_name": "Comfort系統美國公司",
+      "stock_display": "Comfort系統美國公司(FIX US)",
+      "keywords": [
+        "FIX US",
+        "Comfort系統美國公司",
+        "Comfort系統美國公司(FIX US)"
+      ],
+      "etfs": {
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "FN",
       "stock_name": "FABRINET",
       "stock_display": "FABRINET(FN)",
@@ -54197,11 +56040,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 1.1146,
+          "shares": 26000,
+          "shares_lot": 26,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 2.35,
-      "total_lots": 261.2,
+      "held_etf_count": 4,
+      "avg_weight_pct": 2.04,
+      "total_lots": 287.2,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -54226,11 +56079,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00402A": {
+          "weight_pct": 0.34,
+          "shares": 25100,
+          "shares_lot": 25.1,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.17,
+      "total_lots": 25.1,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -54285,11 +56148,21 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 4.3672,
+          "shares": 64663,
+          "shares_lot": 64.7,
+          "weight_change_pct": 0.22,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.62,
-      "total_lots": 28.4,
+      "held_etf_count": 5,
+      "avg_weight_pct": 1.37,
+      "total_lots": 93.1,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -55101,11 +56974,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.3206,
+          "shares": 10935,
+          "shares_lot": 10.9,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.66,
+      "total_lots": 10.9,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -55188,11 +57071,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 1.1438,
+          "shares": 200,
+          "shares_lot": 0.2,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.38,
+      "total_lots": 0.2,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -55374,6 +57277,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "GLEN LN",
+      "stock_name": "嘉能可公司",
+      "stock_display": "嘉能可公司(GLEN LN)",
+      "keywords": [
+        "GLEN LN",
+        "嘉能可公司",
+        "嘉能可公司(GLEN LN)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "GLPI_20371101",
       "stock_name": "GLP CAPITAL LP",
       "stock_display": "GLP CAPITAL LP(GLPI_20371101)",
@@ -55460,11 +57392,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 1.0,
+          "shares": 18200,
+          "shares_lot": 18.2,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.25,
+      "total_lots": 18.2,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -55530,14 +57482,24 @@
     },
     {
       "stock_id": "GOOG US",
-      "stock_name": "Alphabet公司 Class C",
-      "stock_display": "Alphabet公司 Class C(GOOG US)",
+      "stock_name": "Alphabet Inc",
+      "stock_display": "Alphabet Inc(GOOG US)",
       "keywords": [
         "GOOG US",
-        "Alphabet公司 Class C",
-        "Alphabet公司 Class C(GOOG US)"
+        "Alphabet Inc",
+        "Alphabet Inc(GOOG US)"
       ],
       "etfs": {
+        "00402A": {
+          "weight_pct": 3.09,
+          "shares": 17100,
+          "shares_lot": 17.1,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 3.4,
           "shares": 3073,
@@ -55559,9 +57521,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 1.94,
-      "total_lots": 3.3,
+      "held_etf_count": 3,
+      "avg_weight_pct": 2.32,
+      "total_lots": 20.4,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -55596,6 +57558,16 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00402A": {
+          "weight_pct": 3.31,
+          "shares": 18100,
+          "shares_lot": 18.1,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         },
         "00983A": {
           "weight_pct": 0.57,
@@ -55646,11 +57618,31 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 2.704,
+          "shares": 26903,
+          "shares_lot": 26.9,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 5.9276,
+          "shares": 3000,
+          "shares_lot": 3,
+          "weight_change_pct": -0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 1.88,
-      "total_lots": 227.9,
+      "held_etf_count": 10,
+      "avg_weight_pct": 2.51,
+      "total_lots": 275.9,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -55754,6 +57746,35 @@
       ],
       "etfs": {
         "00998A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "GS US",
+      "stock_name": "高盛集團",
+      "stock_display": "高盛集團(GS US)",
+      "keywords": [
+        "GS US",
+        "高盛集團",
+        "高盛集團(GS US)"
+      ],
+      "etfs": {
+        "00986A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -56092,10 +58113,30 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 0.41,
+      "held_etf_count": 7,
+      "avg_weight_pct": 0.29,
       "total_lots": 7.0,
       "add_count": 0,
       "reduce_count": 0,
@@ -56392,13 +58433,33 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": -1.3,
+          "shares_change": -15147,
+          "shares_change_lot": -15.1,
+          "change_type": "減碼",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.4,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.2,
       "total_lots": 0.3,
       "add_count": 1,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -56606,6 +58667,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "IDCC US",
+      "stock_name": "InterDigital, Inc.",
+      "stock_display": "InterDigital, Inc.(IDCC US)",
+      "keywords": [
+        "IDCC US",
+        "InterDigital, Inc.",
+        "InterDigital, Inc.(IDCC US)"
+      ],
+      "etfs": {
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "IFX GR",
       "stock_name": "INFINEON TECHNOLOGIES AG",
       "stock_display": "INFINEON TECHNOLOGIES AG(IFX GR)",
@@ -56663,10 +58753,30 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.34,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.17,
       "total_lots": 1.1,
       "add_count": 0,
       "reduce_count": 0,
@@ -56741,10 +58851,20 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.41,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.31,
       "total_lots": 0.5,
       "add_count": 1,
       "reduce_count": 0,
@@ -56868,6 +58988,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00409A": {
           "weight_pct": 0,
           "shares": 0,
@@ -56887,13 +59017,33 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": -1.92,
+          "shares_change": -91816,
+          "shares_change_lot": -91.8,
+          "change_type": "減碼",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 1.97,
+          "shares": 67800,
+          "shares_lot": 67.8,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.23,
-      "total_lots": 1.4,
+      "held_etf_count": 7,
+      "avg_weight_pct": 0.41,
+      "total_lots": 69.2,
       "add_count": 0,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -56985,6 +59135,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "INTU US",
+      "stock_name": "Intuit Inc",
+      "stock_display": "Intuit Inc(INTU US)",
+      "keywords": [
+        "INTU US",
+        "Intuit Inc",
+        "Intuit Inc(INTU US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "IONQ US",
       "stock_name": "IONQ INC",
       "stock_display": "IONQ INC(IONQ US)",
@@ -57008,6 +59187,45 @@
       "held_etf_count": 1,
       "avg_weight_pct": 0.09,
       "total_lots": 3.5,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "IOT US",
+      "stock_name": "Samsara Inc",
+      "stock_display": "Samsara Inc(IOT US)",
+      "keywords": [
+        "IOT US",
+        "Samsara Inc",
+        "Samsara Inc(IOT US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 0.78,
+          "shares": 27800,
+          "shares_lot": 27.8,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.39,
+      "total_lots": 27.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -57140,6 +59358,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "JAZZ US",
+      "stock_name": "爵士製藥公眾有限公司",
+      "stock_display": "爵士製藥公眾有限公司(JAZZ US)",
+      "keywords": [
+        "JAZZ US",
+        "爵士製藥公眾有限公司",
+        "爵士製藥公眾有限公司(JAZZ US)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0.5023,
+          "shares": 300,
+          "shares_lot": 0.3,
+          "weight_change_pct": -0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.5,
+      "total_lots": 0.3,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "JBL",
       "stock_name": "JABIL INC",
       "stock_display": "JABIL INC(JBL)",
@@ -57166,6 +59413,35 @@
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "JCI US",
+      "stock_name": "江森自控國際公司",
+      "stock_display": "江森自控國際公司(JCI US)",
+      "keywords": [
+        "JCI US",
+        "江森自控國際公司",
+        "江森自控國際公司(JCI US)"
+      ],
+      "etfs": {
+        "00997A": {
+          "weight_pct": 1.112,
+          "shares": 21950,
+          "shares_lot": 21.9,
+          "weight_change_pct": 1.112,
+          "shares_change": 21950,
+          "shares_change_lot": 21.9,
+          "change_type": "新增",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 1.11,
+      "total_lots": 21.9,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 1,
       "removed_count": 0
     },
     {
@@ -57236,11 +59512,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 1.7023,
+          "shares": 800,
+          "shares_lot": 0.8,
+          "weight_change_pct": -0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.8,
-      "total_lots": 15.0,
+      "held_etf_count": 4,
+      "avg_weight_pct": 1.03,
+      "total_lots": 15.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -57344,6 +59630,35 @@
       ],
       "etfs": {
         "00985D": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "KEYS US",
+      "stock_name": "是德科技公司",
+      "stock_display": "是德科技公司(KEYS US)",
+      "keywords": [
+        "KEYS US",
+        "是德科技公司",
+        "是德科技公司(KEYS US)"
+      ],
+      "etfs": {
+        "00997A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -57498,6 +59813,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 1.39,
+          "shares": 14000,
+          "shares_lot": 14,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00988A": {
           "weight_pct": 0,
           "shares": 0,
@@ -57517,11 +59842,21 @@
           "shares_change_lot": 0.1,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.3359,
+          "shares": 24570,
+          "shares_lot": 24.6,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.73,
-      "total_lots": 1.4,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.98,
+      "total_lots": 40.0,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -57905,6 +60240,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 1.52,
+          "shares": 3400,
+          "shares_lot": 3.4,
+          "weight_change_pct": -0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 0.022,
           "shares": 100,
@@ -57934,11 +60279,41 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00412A": {
+          "weight_pct": 1.67,
+          "shares": 4900,
+          "shares_lot": 4.9,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 3.7709,
+          "shares": 780,
+          "shares_lot": 0.8,
+          "weight_change_pct": -0.1,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 0.16,
-      "total_lots": 1.6,
+      "held_etf_count": 9,
+      "avg_weight_pct": 0.86,
+      "total_lots": 10.7,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -58032,11 +60407,21 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00986A": {
+          "weight_pct": 4.1389,
+          "shares": 450,
+          "shares_lot": 0.5,
+          "weight_change_pct": -0.09,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 1.29,
-      "total_lots": 3.0,
+      "held_etf_count": 6,
+      "avg_weight_pct": 1.76,
+      "total_lots": 3.5,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -58090,9 +60475,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -58382,7 +60777,37 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 2.38,
+          "shares": 18600,
+          "shares_lot": 18.6,
+          "weight_change_pct": -0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.8248,
+          "shares": 26011,
+          "shares_lot": 26.0,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -58393,9 +60818,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.17,
-      "total_lots": 0.2,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.79,
+      "total_lots": 44.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -58488,10 +60913,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 1.97,
+      "held_etf_count": 3,
+      "avg_weight_pct": 1.32,
       "total_lots": 42.7,
       "add_count": 0,
       "reduce_count": 0,
@@ -58643,11 +61078,21 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00986A": {
+          "weight_pct": 1.603,
+          "shares": 350,
+          "shares_lot": 0.3,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.56,
-      "total_lots": 0.2,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.91,
+      "total_lots": 0.5,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -58741,6 +61186,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "MCHP US",
+      "stock_name": "Microchip Technology Inc",
+      "stock_display": "Microchip Technology Inc(MCHP US)",
+      "keywords": [
+        "MCHP US",
+        "Microchip Technology Inc",
+        "Microchip Technology Inc(MCHP US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 1.5,
+          "shares": 36000,
+          "shares_lot": 36,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 1.5,
+      "total_lots": 36,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "MDB",
       "stock_name": "MONGODB INC",
       "stock_display": "MONGODB INC(MDB)",
@@ -58788,13 +61262,52 @@
           "shares_change_lot": -0.1,
           "change_type": "減碼",
           "note": ""
+        },
+        "00402A": {
+          "weight_pct": 0.72,
+          "shares": 4100,
+          "shares_lot": 4.1,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.36,
+      "total_lots": 4.1,
+      "add_count": 0,
+      "reduce_count": 1,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "MELI US",
+      "stock_name": "MercadoLibre Inc",
+      "stock_display": "MercadoLibre Inc(MELI US)",
+      "keywords": [
+        "MELI US",
+        "MercadoLibre Inc",
+        "MercadoLibre Inc(MELI US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
       "held_etf_count": 1,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
-      "reduce_count": 1,
+      "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
     },
@@ -58857,6 +61370,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 5.12,
+          "shares": 11100,
+          "shares_lot": 11.1,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00983A": {
           "weight_pct": 4.86,
           "shares": 1716,
@@ -58906,12 +61429,32 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 4.08,
+          "shares": 16095,
+          "shares_lot": 16.1,
+          "weight_change_pct": 4.08,
+          "shares_change": 16095,
+          "shares_change_lot": 16.1,
+          "change_type": "加碼",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 2.0581,
+          "shares": 413,
+          "shares_lot": 0.4,
+          "weight_change_pct": -0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 2.97,
-      "total_lots": 121.7,
-      "add_count": 1,
+      "held_etf_count": 10,
+      "avg_weight_pct": 3.2,
+      "total_lots": 149.3,
+      "add_count": 2,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -59255,12 +61798,22 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.4941,
+          "shares": 2731,
+          "shares_lot": 2.7,
+          "weight_change_pct": 1.49,
+          "shares_change": 2731,
+          "shares_change_lot": 2.7,
+          "change_type": "加碼",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.57,
-      "total_lots": 0.8,
-      "add_count": 1,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.75,
+      "total_lots": 3.5,
+      "add_count": 2,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -59333,10 +61886,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.3,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.22,
       "total_lots": 0.6,
       "add_count": 0,
       "reduce_count": 0,
@@ -59480,6 +62043,16 @@
           "change_type": "新增",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00409A": {
           "weight_pct": 0,
           "shares": 0,
@@ -59499,11 +62072,41 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.2678,
+          "shares": 20339,
+          "shares_lot": 20.3,
+          "weight_change_pct": -0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 1.64,
+          "shares": 19000,
+          "shares_lot": 19,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.19,
-      "total_lots": 0.4,
+      "held_etf_count": 8,
+      "avg_weight_pct": 0.46,
+      "total_lots": 39.7,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 1,
@@ -59626,6 +62229,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 5.5,
+          "shares": 18800,
+          "shares_lot": 18.8,
+          "weight_change_pct": 0.09,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 3.87,
           "shares": 2153,
@@ -59675,12 +62288,32 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 2.054,
+          "shares": 12768,
+          "shares_lot": 12.8,
+          "weight_change_pct": 0.7,
+          "shares_change": 4138,
+          "shares_change_lot": 4.1,
+          "change_type": "加碼",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 4.7438,
+          "shares": 1500,
+          "shares_lot": 1.5,
+          "weight_change_pct": 0.07,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 2.36,
-      "total_lots": 87.4,
-      "add_count": 1,
+      "held_etf_count": 10,
+      "avg_weight_pct": 2.88,
+      "total_lots": 120.5,
+      "add_count": 2,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -59860,6 +62493,16 @@
           "change_type": "加碼",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 5.48,
+          "shares": 10500,
+          "shares_lot": 10.5,
+          "weight_change_pct": -0.44,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 0,
           "shares": 0,
@@ -59899,13 +62542,33 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.8712,
+          "shares": 6522,
+          "shares_lot": 6.5,
+          "weight_change_pct": -3.43,
+          "shares_change": -10714,
+          "shares_change_lot": -10.7,
+          "change_type": "減碼",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 4.5121,
+          "shares": 800,
+          "shares_lot": 0.8,
+          "weight_change_pct": -0.36,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 0.81,
-      "total_lots": 16.8,
+      "held_etf_count": 9,
+      "avg_weight_pct": 1.85,
+      "total_lots": 34.6,
       "add_count": 2,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -59957,9 +62620,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -60172,9 +62845,48 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "NBIS UW",
+      "stock_name": "尼比厄斯集團公眾有限公司",
+      "stock_display": "尼比厄斯集團公眾有限公司(NBIS UW)",
+      "keywords": [
+        "NBIS UW",
+        "尼比厄斯集團公眾有限公司",
+        "尼比厄斯集團公眾有限公司(NBIS UW)"
+      ],
+      "etfs": {
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -60483,11 +63195,60 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 1.8671,
+          "shares": 14000,
+          "shares_lot": 14,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 3.1461,
+          "shares": 1200,
+          "shares_lot": 1.2,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 4.06,
-      "total_lots": 308.9,
+      "held_etf_count": 8,
+      "avg_weight_pct": 3.67,
+      "total_lots": 324.1,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "NFLX US",
+      "stock_name": "Netflix Inc",
+      "stock_display": "Netflix Inc(NFLX US)",
+      "keywords": [
+        "NFLX US",
+        "Netflix Inc",
+        "Netflix Inc(NFLX US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 1.19,
+          "shares": 29900,
+          "shares_lot": 29.9,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 1.19,
+      "total_lots": 29.9,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -60638,9 +63399,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 2,
+      "held_etf_count": 3,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -60697,6 +63468,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 0.68,
+          "shares": 13300,
+          "shares_lot": 13.3,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 0,
           "shares": 0,
@@ -60726,11 +63507,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.11,
+      "total_lots": 13.3,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -60901,10 +63692,30 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.58,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.38,
       "total_lots": 11.1,
       "add_count": 0,
       "reduce_count": 0,
@@ -60989,11 +63800,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 0.4122,
+          "shares": 1500,
+          "shares_lot": 1.5,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 4.52,
-      "total_lots": 2722.3,
+      "held_etf_count": 5,
+      "avg_weight_pct": 3.7,
+      "total_lots": 2723.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -61087,6 +63908,16 @@
           "change_type": "加碼",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 3.9,
+          "shares": 42600,
+          "shares_lot": 42.6,
+          "weight_change_pct": 0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 1.5,
           "shares": 2671,
@@ -61136,11 +63967,41 @@
           "shares_change_lot": 0.2,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 2.9432,
+          "shares": 58576,
+          "shares_lot": 58.6,
+          "weight_change_pct": 0.06,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 1.03,
+          "shares": 14800,
+          "shares_lot": 14.8,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 1.08,
-      "total_lots": 6.9,
+      "held_etf_count": 11,
+      "avg_weight_pct": 1.4,
+      "total_lots": 122.9,
       "add_count": 2,
       "reduce_count": 0,
       "new_count": 0,
@@ -61244,6 +64105,35 @@
       ],
       "etfs": {
         "00998A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "NXPI US",
+      "stock_name": "NXP Semiconductors NV",
+      "stock_display": "NXP Semiconductors NV(NXPI US)",
+      "keywords": [
+        "NXPI US",
+        "NXP Semiconductors NV",
+        "NXP Semiconductors NV(NXPI US)"
+      ],
+      "etfs": {
+        "00402A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -61427,10 +64317,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 1.97,
+      "held_etf_count": 5,
+      "avg_weight_pct": 1.58,
       "total_lots": 279.2,
       "add_count": 0,
       "reduce_count": 0,
@@ -61485,9 +64385,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -62414,11 +65324,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0.6544,
+          "shares": 700,
+          "shares_lot": 0.7,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.22,
-      "total_lots": 0.4,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.33,
+      "total_lots": 1.1,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -62541,6 +65461,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 3.54,
+          "shares": 11200,
+          "shares_lot": 11.2,
+          "weight_change_pct": 0.12,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 5.131,
           "shares": 33600,
@@ -62570,11 +65500,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 3.8289,
+          "shares": 22077,
+          "shares_lot": 22.1,
+          "weight_change_pct": 0.15,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 4.46,
-      "total_lots": 295.8,
+      "held_etf_count": 7,
+      "avg_weight_pct": 4.24,
+      "total_lots": 329.1,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -62939,11 +65879,50 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 1.1103,
+          "shares": 3321,
+          "shares_lot": 3.3,
+          "weight_change_pct": 1.1103,
+          "shares_change": 3321,
+          "shares_change_lot": 3.3,
+          "change_type": "新增",
+          "note": ""
+        }
+      },
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.95,
+      "total_lots": 3.4,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 1,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "PL US",
+      "stock_name": "Planet Labs PBC",
+      "stock_display": "Planet Labs PBC(PL US)",
+      "keywords": [
+        "PL US",
+        "Planet Labs PBC",
+        "Planet Labs PBC(PL US)"
+      ],
+      "etfs": {
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
       "held_etf_count": 1,
-      "avg_weight_pct": 0.78,
-      "total_lots": 0.1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -63008,6 +65987,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 2.51,
+          "shares": 19000,
+          "shares_lot": 19,
+          "weight_change_pct": 0.08,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 4.59,
           "shares": 5649,
@@ -63057,12 +66046,32 @@
           "shares_change_lot": 0.1,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 5.0211,
+          "shares": 69089,
+          "shares_lot": 69.1,
+          "weight_change_pct": 2.93,
+          "shares_change": 39099,
+          "shares_change_lot": 39.1,
+          "change_type": "加碼",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 3.1431,
+          "shares": 2200,
+          "shares_lot": 2.2,
+          "weight_change_pct": 0.11,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 5.23,
-      "total_lots": 827.7,
-      "add_count": 2,
+      "held_etf_count": 10,
+      "avg_weight_pct": 4.73,
+      "total_lots": 918.0,
+      "add_count": 3,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0
@@ -63376,10 +66385,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.51,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.26,
       "total_lots": 0.3,
       "add_count": 0,
       "reduce_count": 0,
@@ -63484,6 +66503,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 0.51,
+          "shares": 6000,
+          "shares_lot": 6,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 1.645,
           "shares": 40000,
@@ -63493,11 +66522,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 1.2852,
+          "shares": 1400,
+          "shares_lot": 1.4,
+          "weight_change_pct": 0.1,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.82,
-      "total_lots": 40.5,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.85,
+      "total_lots": 47.9,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -64210,10 +67249,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 1.0,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.5,
       "total_lots": 0.4,
       "add_count": 0,
       "reduce_count": 0,
@@ -64724,6 +67773,16 @@
           "change_type": "減碼",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 1.58,
+          "shares": 14700,
+          "shares_lot": 14.7,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 5.44,
           "shares": 8253,
@@ -64753,11 +67812,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0.6485,
+          "shares": 11000,
+          "shares_lot": 11,
+          "weight_change_pct": -0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 2.08,
-      "total_lots": 160.4,
+      "held_etf_count": 7,
+      "avg_weight_pct": 1.81,
+      "total_lots": 186.1,
       "add_count": 0,
       "reduce_count": 1,
       "new_count": 0,
@@ -64793,6 +67862,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "SIMO US",
+      "stock_name": "Silicon Motion Technology Corp",
+      "stock_display": "Silicon Motion Technology Corp(SIMO US)",
+      "keywords": [
+        "SIMO US",
+        "Silicon Motion Technology Corp",
+        "Silicon Motion Technology Corp(SIMO US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 0.29,
+          "shares": 2800,
+          "shares_lot": 2.8,
+          "weight_change_pct": -0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.29,
+      "total_lots": 2.8,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "SITM US",
       "stock_name": "SITIME CORP COM USD.000100000",
       "stock_display": "SITIME CORP COM USD.000100000(SITM US)",
@@ -64821,11 +67919,60 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0.85,
+          "shares": 9840,
+          "shares_lot": 9.8,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.48,
+      "total_lots": 10.1,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "SKHY US",
+      "stock_name": "SK hynix Inc",
+      "stock_display": "SK hynix Inc(SKHY US)",
+      "keywords": [
+        "SKHY US",
+        "SK hynix Inc",
+        "SK hynix Inc(SKHY US)"
+      ],
+      "etfs": {
+        "00402A": {
+          "weight_pct": 0.79,
+          "shares": 9200,
+          "shares_lot": 9.2,
+          "weight_change_pct": -0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 1.1101,
+          "shares": 1200,
+          "shares_lot": 1.2,
+          "weight_change_pct": -0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
       "held_etf_count": 2,
-      "avg_weight_pct": 0.29,
-      "total_lots": 0.3,
+      "avg_weight_pct": 0.95,
+      "total_lots": 10.4,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -64899,11 +68046,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00412A": {
+          "weight_pct": 0.91,
+          "shares": 14700,
+          "shares_lot": 14.7,
+          "weight_change_pct": 0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.6,
-      "total_lots": 66.4,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.68,
+      "total_lots": 81.1,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -64938,11 +68095,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 2.0361,
+          "shares": 22618,
+          "shares_lot": 22.6,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.31,
-      "total_lots": 1.2,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.89,
+      "total_lots": 23.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -65065,13 +68232,33 @@
           "shares_change_lot": 0.1,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.0493,
+          "shares": 31945,
+          "shares_lot": 31.9,
+          "weight_change_pct": -1.6,
+          "shares_change": -44765,
+          "shares_change_lot": -44.8,
+          "change_type": "減碼",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 0.1,
-      "total_lots": 0.6,
+      "held_etf_count": 7,
+      "avg_weight_pct": 0.22,
+      "total_lots": 32.5,
       "add_count": 1,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0
     },
@@ -65134,6 +68321,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 1.45,
+          "shares": 7600,
+          "shares_lot": 7.6,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 0.56,
           "shares": 476,
@@ -65173,11 +68370,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 2.2688,
+          "shares": 1100,
+          "shares_lot": 1.1,
+          "weight_change_pct": 0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 1.42,
-      "total_lots": 142.7,
+      "held_etf_count": 9,
+      "avg_weight_pct": 1.36,
+      "total_lots": 151.4,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -65484,6 +68701,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 0.85,
+          "shares": 8500,
+          "shares_lot": 8.5,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00983A": {
           "weight_pct": 8.76,
           "shares": 14334,
@@ -65523,11 +68750,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00997A": {
+          "weight_pct": 2.1271,
+          "shares": 38822,
+          "shares_lot": 38.8,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 0.8886,
+          "shares": 825,
+          "shares_lot": 0.8,
+          "weight_change_pct": -0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 6,
-      "avg_weight_pct": 6.78,
-      "total_lots": 976.8,
+      "held_etf_count": 9,
+      "avg_weight_pct": 4.95,
+      "total_lots": 1024.9,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -65592,6 +68839,16 @@
           "change_type": "持平",
           "note": "股數持平但比例變動"
         },
+        "00402A": {
+          "weight_pct": 0.62,
+          "shares": 1600,
+          "shares_lot": 1.6,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 0.281,
           "shares": 1500,
@@ -65603,9 +68860,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.38,
-      "total_lots": 1.6,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.44,
+      "total_lots": 3.2,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -65777,6 +69034,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "STMPA FP",
+      "stock_name": "意法半導體公司",
+      "stock_display": "意法半導體公司(STMPA FP)",
+      "keywords": [
+        "STMPA FP",
+        "意法半導體公司",
+        "意法半導體公司(STMPA FP)"
+      ],
+      "etfs": {
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "STX US",
       "stock_name": "SEAGATE TECHNOLOGY HOLDINGS",
       "stock_display": "SEAGATE TECHNOLOGY HOLDINGS(STX US)",
@@ -65801,6 +69087,16 @@
           "shares": 83,
           "shares_lot": 0.1,
           "weight_change_pct": 0.06,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00402A": {
+          "weight_pct": 2.03,
+          "shares": 5100,
+          "shares_lot": 5.1,
+          "weight_change_pct": -0.08,
           "shares_change": 0,
           "shares_change_lot": 0,
           "change_type": "持平",
@@ -65835,11 +69131,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 4.5089,
+          "shares": 20654,
+          "shares_lot": 20.7,
+          "weight_change_pct": -0.15,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 5,
-      "avg_weight_pct": 0.12,
-      "total_lots": 0.1,
+      "held_etf_count": 7,
+      "avg_weight_pct": 1.02,
+      "total_lots": 25.9,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -65864,11 +69170,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 1.5601,
+          "shares": 900,
+          "shares_lot": 0.9,
+          "weight_change_pct": -0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.98,
-      "total_lots": 0.3,
+      "held_etf_count": 2,
+      "avg_weight_pct": 1.27,
+      "total_lots": 1.2,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -65972,6 +69288,35 @@
       ],
       "etfs": {
         "00985D": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "TDC US",
+      "stock_name": "天睿資訊公司",
+      "stock_display": "天睿資訊公司(TDC US)",
+      "keywords": [
+        "TDC US",
+        "天睿資訊公司",
+        "天睿資訊公司(TDC US)"
+      ],
+      "etfs": {
+        "00997A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -66291,6 +69636,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 1.02,
+          "shares": 6400,
+          "shares_lot": 6.4,
+          "weight_change_pct": -0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 0,
           "shares": 0,
@@ -66310,11 +69665,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 6,
+      "avg_weight_pct": 0.17,
+      "total_lots": 6.4,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -66863,9 +70238,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
+      "held_etf_count": 4,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -66981,11 +70366,31 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
+        "00986A": {
+          "weight_pct": 0.9629,
+          "shares": 350,
+          "shares_lot": 0.3,
+          "weight_change_pct": 0.03,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 7,
-      "avg_weight_pct": 1.76,
-      "total_lots": 13.2,
+      "held_etf_count": 9,
+      "avg_weight_pct": 1.48,
+      "total_lots": 13.5,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -67022,14 +70427,24 @@
     },
     {
       "stock_id": "TSM US",
-      "stock_name": "台積電",
-      "stock_display": "台積電(TSM US)",
+      "stock_name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "stock_display": "Taiwan Semiconductor Manufacturing Co Ltd(TSM US)",
       "keywords": [
         "TSM US",
-        "台積電",
-        "台積電(TSM US)"
+        "Taiwan Semiconductor Manufacturing Co Ltd",
+        "Taiwan Semiconductor Manufacturing Co Ltd(TSM US)"
       ],
       "etfs": {
+        "00402A": {
+          "weight_pct": 1.38,
+          "shares": 6000,
+          "shares_lot": 6,
+          "weight_change_pct": -0.02,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00983A": {
           "weight_pct": 3.99,
           "shares": 2826,
@@ -67051,9 +70466,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 2.0,
-      "total_lots": 2.8,
+      "held_etf_count": 3,
+      "avg_weight_pct": 1.79,
+      "total_lots": 8.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -67136,9 +70551,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -67195,6 +70620,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 1.56,
+          "shares": 11500,
+          "shares_lot": 11.5,
+          "weight_change_pct": 0.01,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 0,
           "shares": 0,
@@ -67206,9 +70641,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 3,
+      "avg_weight_pct": 0.52,
+      "total_lots": 11.5,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -68703,10 +72138,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.09,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.07,
       "total_lots": 0.1,
       "add_count": 0,
       "reduce_count": 0,
@@ -69730,6 +73175,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 2.84,
+          "shares": 14600,
+          "shares_lot": 14.6,
+          "weight_change_pct": 0.06,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
         "00409A": {
           "weight_pct": 0.188,
           "shares": 2000,
@@ -69739,11 +73194,31 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.8956,
+          "shares": 17765,
+          "shares_lot": 17.8,
+          "weight_change_pct": 0.05,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
+        },
+        "00412A": {
+          "weight_pct": 0.95,
+          "shares": 6400,
+          "shares_lot": 6.4,
+          "weight_change_pct": 0.04,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 2,
-      "avg_weight_pct": 0.09,
-      "total_lots": 2,
+      "held_etf_count": 5,
+      "avg_weight_pct": 1.17,
+      "total_lots": 40.8,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -71209,11 +74684,21 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 1.1868,
+          "shares": 66793,
+          "shares_lot": 66.8,
+          "weight_change_pct": 0.06,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.17,
-      "total_lots": 0.9,
+      "held_etf_count": 4,
+      "avg_weight_pct": 0.42,
+      "total_lots": 67.7,
       "add_count": 0,
       "reduce_count": 1,
       "new_count": 0,
@@ -71337,14 +74822,24 @@
     },
     {
       "stock_id": "UBER US",
-      "stock_name": "UBER TECHNOLOGIES INC",
-      "stock_display": "UBER TECHNOLOGIES INC(UBER US)",
+      "stock_name": "Uber Technologies Inc",
+      "stock_display": "Uber Technologies Inc(UBER US)",
       "keywords": [
         "UBER US",
-        "UBER TECHNOLOGIES INC",
-        "UBER TECHNOLOGIES INC(UBER US)"
+        "Uber Technologies Inc",
+        "Uber Technologies Inc(UBER US)"
       ],
       "etfs": {
+        "00402A": {
+          "weight_pct": 0.62,
+          "shares": 16100,
+          "shares_lot": 16.1,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00411A": {
           "weight_pct": 0,
           "shares": 0,
@@ -71356,9 +74851,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.0,
-      "total_lots": 0,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.31,
+      "total_lots": 16.1,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -94989,14 +98484,24 @@
     },
     {
       "stock_id": "V US",
-      "stock_name": "威士卡",
-      "stock_display": "威士卡(V US)",
+      "stock_name": "Visa Inc",
+      "stock_display": "Visa Inc(V US)",
       "keywords": [
         "V US",
-        "威士卡",
-        "威士卡(V US)"
+        "Visa Inc",
+        "Visa Inc(V US)"
       ],
       "etfs": {
+        "00402A": {
+          "weight_pct": 2.05,
+          "shares": 7400,
+          "shares_lot": 7.4,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00998A": {
           "weight_pct": 2.209,
           "shares": 10000,
@@ -95038,9 +98543,9 @@
           "note": ""
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 0.56,
-      "total_lots": 10.0,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.86,
+      "total_lots": 17.4,
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -95220,10 +98725,20 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": "比例減少但股數增加，判斷以股數為準"
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.7,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.35,
       "total_lots": 0.3,
       "add_count": 1,
       "reduce_count": 0,
@@ -95249,9 +98764,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -95336,9 +98861,19 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
+      "held_etf_count": 2,
       "avg_weight_pct": 0.0,
       "total_lots": 0,
       "add_count": 0,
@@ -95452,11 +98987,21 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 0.8282,
+          "shares": 12136,
+          "shares_lot": 12.1,
+          "weight_change_pct": 0.0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.14,
-      "total_lots": 0.1,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.48,
+      "total_lots": 12.2,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -95481,10 +99026,20 @@
           "shares_change_lot": 0,
           "change_type": "持平",
           "note": "股數持平但比例變動"
+        },
+        "00986A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
         }
       },
-      "held_etf_count": 1,
-      "avg_weight_pct": 0.5,
+      "held_etf_count": 2,
+      "avg_weight_pct": 0.25,
       "total_lots": 0.1,
       "add_count": 0,
       "reduce_count": 0,
@@ -95753,6 +99308,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00988A": {
           "weight_pct": 0,
           "shares": 0,
@@ -95772,11 +99337,21 @@
           "shares_change_lot": 0.0,
           "change_type": "加碼",
           "note": ""
+        },
+        "00997A": {
+          "weight_pct": 3.4744,
+          "shares": 26746,
+          "shares_lot": 26.7,
+          "weight_change_pct": -0.16,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 3,
-      "avg_weight_pct": 0.28,
-      "total_lots": 0.2,
+      "held_etf_count": 5,
+      "avg_weight_pct": 0.86,
+      "total_lots": 26.9,
       "add_count": 1,
       "reduce_count": 0,
       "new_count": 0,
@@ -95967,6 +99542,35 @@
       ],
       "etfs": {
         "00985D": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
+      "stock_id": "WMT UN",
+      "stock_name": "沃爾瑪公司",
+      "stock_display": "沃爾瑪公司(WMT UN)",
+      "keywords": [
+        "WMT UN",
+        "沃爾瑪公司",
+        "沃爾瑪公司(WMT UN)"
+      ],
+      "etfs": {
+        "00986A": {
           "weight_pct": 0,
           "shares": 0,
           "shares_lot": 0,
@@ -96692,6 +100296,35 @@
       "removed_count": 0
     },
     {
+      "stock_id": "YOU US",
+      "stock_name": "Clear Secure Inc",
+      "stock_display": "Clear Secure Inc(YOU US)",
+      "keywords": [
+        "YOU US",
+        "Clear Secure Inc",
+        "Clear Secure Inc(YOU US)"
+      ],
+      "etfs": {
+        "00997A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        }
+      },
+      "held_etf_count": 1,
+      "avg_weight_pct": 0.0,
+      "total_lots": 0,
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0
+    },
+    {
       "stock_id": "ZETA US",
       "stock_name": "ZETA GLOBAL HOLDINGS CORP-A",
       "stock_display": "ZETA GLOBAL HOLDINGS CORP-A(ZETA US)",
@@ -96827,6 +100460,16 @@
           "change_type": "持平",
           "note": ""
         },
+        "00402A": {
+          "weight_pct": 0,
+          "shares": 0,
+          "shares_lot": 0,
+          "weight_change_pct": 0,
+          "shares_change": 0,
+          "shares_change_lot": 0,
+          "change_type": "持平",
+          "note": ""
+        },
         "00409A": {
           "weight_pct": 1.337,
           "shares": 15000,
@@ -96858,8 +100501,8 @@
           "note": "股數持平但比例變動"
         }
       },
-      "held_etf_count": 4,
-      "avg_weight_pct": 1.59,
+      "held_etf_count": 5,
+      "avg_weight_pct": 1.27,
       "total_lots": 127.4,
       "add_count": 0,
       "reduce_count": 0,
