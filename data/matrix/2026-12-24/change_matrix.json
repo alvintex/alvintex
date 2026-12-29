@@ -1,8 +1,8 @@
 {
   "meta": {
     "data_date": "2026-12-24",
-    "etf_count": 44,
-    "stock_count": 2353
+    "etf_count": 48,
+    "stock_count": 2390
   },
   "rows": [
     {
@@ -13,7 +13,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 11,
+      "unchanged_count": 12,
       "net_etf_change_score": 3,
       "total_shares_change": 1650000,
       "dominant_signal": "多檔加碼",
@@ -31,6 +31,7 @@
         "00409A": "持平",
         "00407A": "加碼",
         "00419A": "持平",
+        "00412A": "持平",
         "00401A": "持平"
       }
     },
@@ -42,7 +43,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 17,
+      "unchanged_count": 18,
       "net_etf_change_score": 2,
       "total_shares_change": 25000,
       "dominant_signal": "持平",
@@ -64,6 +65,37 @@
         "00404A": "持平",
         "00407A": "持平",
         "00999A": "持平",
+        "00412A": "持平",
+        "00401A": "持平",
+        "00406A": "持平"
+      }
+    },
+    {
+      "stock_id": "6285",
+      "stock_name": "啟碁",
+      "stock_display": "啟碁(6285)",
+      "add_count": 2,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 13,
+      "net_etf_change_score": 2,
+      "total_shares_change": 146000,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00985A": "持平",
+        "00994A": "持平",
+        "00415A": "持平",
+        "00984A": "持平",
+        "00995A": "加碼",
+        "00400A": "持平",
+        "00996A": "持平",
+        "00403A": "持平",
+        "00993A": "持平",
+        "00982A": "持平",
+        "00405A": "持平",
+        "00412A": "加碼",
+        "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
       }
@@ -95,7 +127,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 23,
+      "unchanged_count": 24,
       "net_etf_change_score": 2,
       "total_shares_change": 250000,
       "dominant_signal": "持平",
@@ -122,9 +154,58 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
+      }
+    },
+    {
+      "stock_id": "ANT US",
+      "stock_name": "ANTHROPIC PBC-CL A",
+      "stock_display": "ANTHROPIC PBC-CL A(ANT US)",
+      "add_count": 1,
+      "reduce_count": 0,
+      "new_count": 1,
+      "removed_count": 0,
+      "unchanged_count": 6,
+      "net_etf_change_score": 2,
+      "total_shares_change": 17100,
+      "dominant_signal": "新進持股",
+      "etfs": {
+        "00990A": "持平",
+        "00425A": "持平",
+        "00983A": "持平",
+        "00409A": "加碼",
+        "00411A": "持平",
+        "00988A": "持平",
+        "00412A": "新增",
+        "00986A": "持平"
+      }
+    },
+    {
+      "stock_id": "SPCX US",
+      "stock_name": "SPACE EXPLORATION TECHN-CL A",
+      "stock_display": "SPACE EXPLORATION TECHN-CL A(SPCX US)",
+      "add_count": 1,
+      "reduce_count": 0,
+      "new_count": 1,
+      "removed_count": 0,
+      "unchanged_count": 8,
+      "net_etf_change_score": 2,
+      "total_shares_change": 4843,
+      "dominant_signal": "新進持股",
+      "etfs": {
+        "00990A": "持平",
+        "00425A": "加碼",
+        "00402A": "持平",
+        "00983A": "持平",
+        "00409A": "持平",
+        "00411A": "持平",
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "新增",
+        "00986A": "持平"
       }
     },
     {
@@ -186,7 +267,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 27,
+      "unchanged_count": 28,
       "net_etf_change_score": 1,
       "total_shares_change": 4000,
       "dominant_signal": "持平",
@@ -216,6 +297,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -257,7 +339,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 30,
+      "unchanged_count": 32,
       "net_etf_change_score": 1,
       "total_shares_change": 24000,
       "dominant_signal": "持平",
@@ -289,7 +371,9 @@
         "00407A": "持平",
         "00999A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -352,7 +436,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 27,
+      "unchanged_count": 29,
       "net_etf_change_score": 1,
       "total_shares_change": 51000,
       "dominant_signal": "持平",
@@ -381,7 +465,9 @@
         "00407A": "加碼",
         "00999A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -499,12 +585,12 @@
       "stock_name": "大立光",
       "stock_display": "大立光(3008)",
       "add_count": 1,
-      "reduce_count": 1,
+      "reduce_count": 2,
       "new_count": 0,
       "removed_count": 0,
       "unchanged_count": 25,
-      "net_etf_change_score": 0,
-      "total_shares_change": -21000,
+      "net_etf_change_score": -1,
+      "total_shares_change": -29000,
       "dominant_signal": "減碼觀察",
       "etfs": {
         "00985A": "持平",
@@ -531,6 +617,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "減碼",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -544,7 +631,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 20,
+      "unchanged_count": 21,
       "net_etf_change_score": 1,
       "total_shares_change": 50000,
       "dominant_signal": "持平",
@@ -568,6 +655,7 @@
         "00407A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -611,7 +699,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 20,
+      "unchanged_count": 21,
       "net_etf_change_score": 0,
       "total_shares_change": 21000,
       "dominant_signal": "減碼觀察",
@@ -635,6 +723,7 @@
         "00407A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -690,7 +779,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 29,
+      "unchanged_count": 30,
       "net_etf_change_score": 1,
       "total_shares_change": 153000,
       "dominant_signal": "持平",
@@ -722,6 +811,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -741,35 +831,6 @@
       "dominant_signal": "持平",
       "etfs": {
         "00416A": "加碼"
-      }
-    },
-    {
-      "stock_id": "6285",
-      "stock_name": "啟碁",
-      "stock_display": "啟碁(6285)",
-      "add_count": 1,
-      "reduce_count": 0,
-      "new_count": 0,
-      "removed_count": 0,
-      "unchanged_count": 13,
-      "net_etf_change_score": 1,
-      "total_shares_change": 46000,
-      "dominant_signal": "持平",
-      "etfs": {
-        "00985A": "持平",
-        "00994A": "持平",
-        "00415A": "持平",
-        "00984A": "持平",
-        "00995A": "加碼",
-        "00400A": "持平",
-        "00996A": "持平",
-        "00403A": "持平",
-        "00993A": "持平",
-        "00982A": "持平",
-        "00405A": "持平",
-        "00408A": "持平",
-        "00401A": "持平",
-        "00406A": "持平"
       }
     },
     {
@@ -849,36 +910,18 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 6,
       "net_etf_change_score": 1,
       "total_shares_change": 5880,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00409A": "加碼",
-        "00411A": "持平"
-      }
-    },
-    {
-      "stock_id": "ANT US",
-      "stock_name": "ANTHROPIC PBC-CL A",
-      "stock_display": "ANTHROPIC PBC-CL A(ANT US)",
-      "add_count": 1,
-      "reduce_count": 0,
-      "new_count": 0,
-      "removed_count": 0,
-      "unchanged_count": 5,
-      "net_etf_change_score": 1,
-      "total_shares_change": 11000,
-      "dominant_signal": "持平",
-      "etfs": {
-        "00990A": "持平",
-        "00425A": "持平",
-        "00983A": "持平",
+        "00402A": "持平",
         "00409A": "加碼",
         "00411A": "持平",
-        "00988A": "持平"
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -889,7 +932,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 1,
       "total_shares_change": 10000,
       "dominant_signal": "持平",
@@ -897,7 +940,8 @@
         "00990A": "持平",
         "00409A": "持平",
         "00988A": "加碼",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -908,7 +952,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 1,
       "total_shares_change": 6300,
       "dominant_signal": "持平",
@@ -916,7 +960,9 @@
         "00990A": "持平",
         "00409A": "加碼",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -943,7 +989,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 1,
       "total_shares_change": 5500,
       "dominant_signal": "持平",
@@ -951,7 +997,26 @@
         "00983A": "持平",
         "00409A": "加碼",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
+      }
+    },
+    {
+      "stock_id": "LSCC US",
+      "stock_name": "LATTICE SEMICONDUCTOR CORP COM USD .01",
+      "stock_display": "LATTICE SEMICONDUCTOR CORP COM USD .01(LSCC US)",
+      "add_count": 1,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 2,
+      "net_etf_change_score": 1,
+      "total_shares_change": 5100,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00425A": "持平",
+        "00409A": "持平",
+        "00412A": "加碼"
       }
     },
     {
@@ -962,18 +1027,21 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 6,
+      "unchanged_count": 9,
       "net_etf_change_score": 1,
       "total_shares_change": 2760,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "加碼",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -1016,14 +1084,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 1,
       "total_shares_change": 3000,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
         "00983A": "持平",
-        "00409A": "加碼"
+        "00409A": "加碼",
+        "00986A": "持平"
       }
     },
     {
@@ -1042,27 +1111,6 @@
         "00990A": "加碼",
         "00983A": "持平",
         "00409A": "持平"
-      }
-    },
-    {
-      "stock_id": "SPCX US",
-      "stock_name": "SPACE EXPLORATION TECHN-CL A",
-      "stock_display": "SPACE EXPLORATION TECHN-CL A(SPCX US)",
-      "add_count": 1,
-      "reduce_count": 0,
-      "new_count": 0,
-      "removed_count": 0,
-      "unchanged_count": 5,
-      "net_etf_change_score": 1,
-      "total_shares_change": 43,
-      "dominant_signal": "持平",
-      "etfs": {
-        "00990A": "持平",
-        "00425A": "加碼",
-        "00983A": "持平",
-        "00409A": "持平",
-        "00411A": "持平",
-        "00988A": "持平"
       }
     },
     {
@@ -1253,7 +1301,7 @@
       "reduce_count": 0,
       "new_count": 1,
       "removed_count": 0,
-      "unchanged_count": 6,
+      "unchanged_count": 7,
       "net_etf_change_score": 1,
       "total_shares_change": 100000,
       "dominant_signal": "新進持股",
@@ -1264,7 +1312,8 @@
         "00400A": "持平",
         "00993A": "持平",
         "00416A": "新增",
-        "00407A": "持平"
+        "00407A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -1339,14 +1388,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00420A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -1363,6 +1413,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00998A": "持平"
+      }
+    },
+    {
+      "stock_id": "002463 C2",
+      "stock_name": "WUS Printed Circuit Kunshan Co Ltd",
+      "stock_display": "WUS Printed Circuit Kunshan Co Ltd(002463 C2)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00412A": "持平"
       }
     },
     {
@@ -1390,13 +1456,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00420A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -1439,14 +1506,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00420A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -1671,7 +1739,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 26,
+      "unchanged_count": 27,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -1699,6 +1767,7 @@
         "00407A": "持平",
         "00999A": "持平",
         "00405A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -1738,6 +1807,22 @@
         "00984A": "持平",
         "00995A": "持平",
         "00406A": "持平"
+      }
+    },
+    {
+      "stock_id": "1347 HK",
+      "stock_name": "Hua Hong Semiconductor Ltd",
+      "stock_display": "Hua Hong Semiconductor Ltd(1347 HK)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00412A": "持平"
       }
     },
     {
@@ -2948,7 +3033,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 22,
+      "unchanged_count": 23,
       "net_etf_change_score": -1,
       "total_shares_change": -4403000,
       "dominant_signal": "減碼觀察",
@@ -2973,6 +3058,7 @@
         "00404A": "持平",
         "00407A": "持平",
         "00405A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -3002,7 +3088,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 22,
+      "unchanged_count": 23,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -3026,6 +3112,7 @@
         "00404A": "持平",
         "00407A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -3039,7 +3126,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 32,
+      "unchanged_count": 35,
       "net_etf_change_score": -1,
       "total_shares_change": -3000,
       "dominant_signal": "減碼觀察",
@@ -3073,7 +3160,10 @@
         "00407A": "持平",
         "00999A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
+        "00986A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -3229,13 +3319,13 @@
       "stock_name": "致茂",
       "stock_display": "致茂(2360)",
       "add_count": 0,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
       "unchanged_count": 27,
-      "net_etf_change_score": 0,
-      "total_shares_change": 0,
-      "dominant_signal": "持平",
+      "net_etf_change_score": -1,
+      "total_shares_change": -7000,
+      "dominant_signal": "減碼觀察",
       "etfs": {
         "00985A": "持平",
         "00418A": "持平",
@@ -3261,6 +3351,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "減碼",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -3396,7 +3487,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 31,
+      "unchanged_count": 33,
       "net_etf_change_score": -1,
       "total_shares_change": -24000,
       "dominant_signal": "減碼觀察",
@@ -3429,7 +3520,9 @@
         "00407A": "減碼",
         "00999A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -3748,7 +3841,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 33,
+      "unchanged_count": 36,
       "net_etf_change_score": -1,
       "total_shares_change": -50000,
       "dominant_signal": "減碼觀察",
@@ -3783,7 +3876,10 @@
         "00407A": "持平",
         "00999A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
+        "00986A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -4529,7 +4625,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -4537,7 +4633,8 @@
         "00990A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -4843,6 +4940,22 @@
       }
     },
     {
+      "stock_id": "300476 C2",
+      "stock_name": "Victory Giant Technology Huizhou Co Ltd",
+      "stock_display": "Victory Giant Technology Huizhou Co Ltd(300476 C2)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00412A": "持平"
+      }
+    },
+    {
       "stock_id": "3005",
       "stock_name": "神基科技",
       "stock_display": "神基科技(3005)",
@@ -4950,7 +5063,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 31,
+      "unchanged_count": 32,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -4984,6 +5097,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -5126,7 +5240,7 @@
       "reduce_count": 2,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 29,
+      "unchanged_count": 30,
       "net_etf_change_score": -2,
       "total_shares_change": -385000,
       "dominant_signal": "減碼觀察",
@@ -5158,6 +5272,7 @@
         "00407A": "減碼",
         "00999A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00419A": "持平",
         "00408A": "持平",
         "00401A": "持平",
@@ -5246,7 +5361,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 25,
+      "unchanged_count": 26,
       "net_etf_change_score": -1,
       "total_shares_change": -14000,
       "dominant_signal": "減碼觀察",
@@ -5275,6 +5390,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -5306,12 +5422,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -5431,7 +5548,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 22,
+      "unchanged_count": 23,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -5456,6 +5573,7 @@
         "00404A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -5523,7 +5641,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 20,
+      "unchanged_count": 21,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -5545,6 +5663,7 @@
         "00982A": "持平",
         "00423A": "持平",
         "00407A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -5595,7 +5714,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 19,
+      "unchanged_count": 20,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -5617,6 +5736,7 @@
         "00404A": "持平",
         "00999A": "持平",
         "00405A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -5687,7 +5807,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -5695,7 +5815,8 @@
         "00985A": "持平",
         "00992A": "持平",
         "00993A": "持平",
-        "00991A": "持平"
+        "00991A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -5743,14 +5864,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00984A": "持平",
         "00400A": "持平",
-        "00404A": "持平"
+        "00404A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -5795,13 +5917,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -5812,7 +5935,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 31,
+      "unchanged_count": 32,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -5845,6 +5968,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -6084,7 +6208,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 30,
+      "unchanged_count": 31,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -6116,6 +6240,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -6253,14 +6378,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00420A": "持平",
         "00990A": "持平",
-        "00409A": "持平"
+        "00409A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -6271,7 +6397,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -6279,7 +6405,25 @@
         "00990A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平"
+      }
+    },
+    {
+      "stock_id": "4062 JT",
+      "stock_name": "Ibiden Co Ltd",
+      "stock_display": "Ibiden Co Ltd(4062 JT)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
       }
     },
     {
@@ -6639,7 +6783,7 @@
       "reduce_count": 2,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 22,
+      "unchanged_count": 23,
       "net_etf_change_score": -2,
       "total_shares_change": -46000,
       "dominant_signal": "減碼觀察",
@@ -6665,6 +6809,7 @@
         "00982A": "持平",
         "00407A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "減碼",
         "00406A": "持平"
@@ -6791,7 +6936,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 28,
+      "unchanged_count": 29,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -6821,6 +6966,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -7051,13 +7197,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -7068,7 +7215,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -7076,7 +7223,25 @@
         "00420A": "持平",
         "00990A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平"
+      }
+    },
+    {
+      "stock_id": "5802 JP",
+      "stock_name": "Sumitomo Electric Industries Ltd",
+      "stock_display": "Sumitomo Electric Industries Ltd(5802 JP)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00412A": "持平"
       }
     },
     {
@@ -7087,13 +7252,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00420A": "持平",
-        "00990A": "持平"
+        "00990A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -7217,6 +7383,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00423A": "持平"
+      }
+    },
+    {
+      "stock_id": "600183 C1",
+      "stock_name": "Shengyi Technology Co Ltd",
+      "stock_display": "Shengyi Technology Co Ltd(600183 C1)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00412A": "持平"
       }
     },
     {
@@ -7418,12 +7600,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -7542,12 +7725,12 @@
       "stock_name": "萬潤",
       "stock_display": "萬潤(6187)",
       "add_count": 0,
-      "reduce_count": 2,
+      "reduce_count": 3,
       "new_count": 0,
       "removed_count": 0,
       "unchanged_count": 19,
-      "net_etf_change_score": -2,
-      "total_shares_change": -211000,
+      "net_etf_change_score": -3,
+      "total_shares_change": -238000,
       "dominant_signal": "減碼觀察",
       "etfs": {
         "00985A": "持平",
@@ -7568,6 +7751,7 @@
         "00407A": "減碼",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "減碼",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -7711,7 +7895,7 @@
       "reduce_count": 3,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 28,
+      "unchanged_count": 29,
       "net_etf_change_score": -3,
       "total_shares_change": -75000,
       "dominant_signal": "減碼觀察",
@@ -7744,6 +7928,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00401A": "持平",
         "00406A": "持平"
@@ -7827,7 +8012,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 25,
+      "unchanged_count": 26,
       "net_etf_change_score": -1,
       "total_shares_change": -132000,
       "dominant_signal": "減碼觀察",
@@ -7856,6 +8041,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -7968,13 +8154,13 @@
       "stock_name": "矽力杰",
       "stock_display": "矽力杰(6415)",
       "add_count": 0,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
       "unchanged_count": 12,
-      "net_etf_change_score": 0,
-      "total_shares_change": 0,
-      "dominant_signal": "持平",
+      "net_etf_change_score": -1,
+      "total_shares_change": -21000,
+      "dominant_signal": "減碼觀察",
       "etfs": {
         "00985A": "持平",
         "00994A": "持平",
@@ -7987,6 +8173,7 @@
         "00981A": "持平",
         "00407A": "持平",
         "00405A": "持平",
+        "00412A": "減碼",
         "00401A": "持平"
       }
     },
@@ -8177,6 +8364,38 @@
       }
     },
     {
+      "stock_id": "6501 JT",
+      "stock_name": "日立製作所有限公司",
+      "stock_display": "日立製作所有限公司(6501 JT)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
+      }
+    },
+    {
+      "stock_id": "6506 JT",
+      "stock_name": "安川電機公司",
+      "stock_display": "安川電機公司(6506 JT)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
+      }
+    },
+    {
       "stock_id": "6508 JP",
       "stock_name": "MEIDENSHA CORP",
       "stock_display": "MEIDENSHA CORP(6508 JP)",
@@ -8235,7 +8454,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 23,
+      "unchanged_count": 24,
       "net_etf_change_score": -1,
       "total_shares_change": -44000,
       "dominant_signal": "減碼觀察",
@@ -8260,6 +8479,7 @@
         "00407A": "持平",
         "00999A": "持平",
         "00405A": "持平",
+        "00997A": "持平",
         "00419A": "持平",
         "00408A": "持平",
         "00401A": "持平",
@@ -8410,14 +8630,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00993A": "持平",
         "00982A": "持平",
-        "00404A": "持平"
+        "00404A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -8550,7 +8771,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": -1,
       "total_shares_change": -250000,
       "dominant_signal": "減碼觀察",
@@ -8558,6 +8779,7 @@
         "00984A": "持平",
         "00995A": "持平",
         "00400A": "持平",
+        "00412A": "持平",
         "00406A": "減碼"
       }
     },
@@ -8569,12 +8791,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -8721,14 +8944,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -8755,7 +8979,7 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 22,
+      "unchanged_count": 23,
       "net_etf_change_score": -1,
       "total_shares_change": -71000,
       "dominant_signal": "減碼觀察",
@@ -8781,6 +9005,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -8830,7 +9055,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -8839,7 +9064,9 @@
         "00990A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -9126,14 +9353,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -9144,7 +9372,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -9152,7 +9380,25 @@
         "00420A": "持平",
         "00990A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平"
+      }
+    },
+    {
+      "stock_id": "6981 JT",
+      "stock_name": "村田製作所有限公司",
+      "stock_display": "村田製作所有限公司(6981 JT)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
       }
     },
     {
@@ -9325,14 +9571,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00992A": "持平",
         "00984A": "持平",
-        "00405A": "持平"
+        "00405A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -9349,6 +9596,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平"
+      }
+    },
+    {
+      "stock_id": "7741 JP",
+      "stock_name": "Hoya Corp",
+      "stock_display": "Hoya Corp(7741 JP)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00412A": "持平"
       }
     },
     {
@@ -9615,7 +9878,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -9623,7 +9886,8 @@
         "00420A": "持平",
         "00990A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -9647,12 +9911,12 @@
       "stock_name": "南電",
       "stock_display": "南電(8046)",
       "add_count": 0,
-      "reduce_count": 3,
+      "reduce_count": 4,
       "new_count": 0,
       "removed_count": 0,
       "unchanged_count": 24,
-      "net_etf_change_score": -3,
-      "total_shares_change": -309000,
+      "net_etf_change_score": -4,
+      "total_shares_change": -403000,
       "dominant_signal": "減碼觀察",
       "etfs": {
         "00985A": "持平",
@@ -9680,6 +9944,7 @@
         "00999A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "減碼",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -9934,6 +10199,22 @@
         "00407A": "持平",
         "00999A": "持平",
         "00405A": "持平"
+      }
+    },
+    {
+      "stock_id": "8306 JT",
+      "stock_name": "三菱UFJ金融集團公司",
+      "stock_display": "三菱UFJ金融集團公司(8306 JT)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
       }
     },
     {
@@ -10201,7 +10482,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 25,
+      "unchanged_count": 26,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -10229,6 +10510,7 @@
         "00407A": "持平",
         "00405A": "持平",
         "00419A": "持平",
+        "00412A": "持平",
         "00408A": "持平",
         "00406A": "持平"
       }
@@ -10575,16 +10857,19 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 8,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -10611,12 +10896,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -10755,12 +11041,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -10787,12 +11074,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00402A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -10841,6 +11130,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00989A": "持平"
+      }
+    },
+    {
+      "stock_id": "ADSK US",
+      "stock_name": "歐特克",
+      "stock_display": "歐特克(ADSK US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00997A": "持平"
       }
     },
     {
@@ -11031,12 +11336,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -11095,13 +11401,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00409A": "持平"
+        "00409A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -11192,14 +11499,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -11226,7 +11535,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 11,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -11234,10 +11543,14 @@
         "00420A": "持平",
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -11393,18 +11706,21 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 10,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -11495,12 +11811,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -11575,14 +11892,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00988A": "持平"
+        "00402A": "持平",
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -11618,6 +11937,22 @@
       }
     },
     {
+      "stock_id": "ASML NA",
+      "stock_name": "艾司摩爾控股公司",
+      "stock_display": "艾司摩爾控股公司(ASML NA)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
+      }
+    },
+    {
       "stock_id": "ASML US",
       "stock_name": "ASML HOLDING NV-NY REG SHS",
       "stock_display": "ASML HOLDING NV-NY REG SHS(ASML US)",
@@ -11625,13 +11960,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00425A": "持平"
+        "00425A": "持平",
+        "00402A": "持平"
       }
     },
     {
@@ -11754,7 +12090,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 11,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -11762,10 +12098,14 @@
         "00420A": "持平",
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00412A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -11792,13 +12132,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00425A": "持平"
+        "00425A": "持平",
+        "00402A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -11853,17 +12195,18 @@
     },
     {
       "stock_id": "BABA US",
-      "stock_name": "阿里巴巴",
-      "stock_display": "阿里巴巴(BABA US)",
+      "stock_name": "Alibaba Group Holding Ltd",
+      "stock_display": "Alibaba Group Holding Ltd(BABA US)",
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
+        "00402A": "持平",
         "00983A": "持平"
       }
     },
@@ -12115,12 +12458,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -12169,6 +12513,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00423A": "持平"
+      }
+    },
+    {
+      "stock_id": "BKNG US",
+      "stock_name": "Booking Holdings Inc",
+      "stock_display": "Booking Holdings Inc(BKNG US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平"
       }
     },
     {
@@ -15989,12 +16349,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00983A": "持平"
+        "00983A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -16175,6 +16536,22 @@
       }
     },
     {
+      "stock_id": "CAT US",
+      "stock_name": "Caterpillar Inc",
+      "stock_display": "Caterpillar Inc(CAT US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
+      }
+    },
+    {
       "stock_id": "CBG_20360601",
       "stock_name": "CBRE SERVICES INC",
       "stock_display": "CBRE SERVICES INC(CBG_20360601)",
@@ -16273,6 +16650,23 @@
       "dominant_signal": "持平",
       "etfs": {
         "00989A": "持平"
+      }
+    },
+    {
+      "stock_id": "CDNS US",
+      "stock_name": "Cadence Design Systems Inc",
+      "stock_display": "Cadence Design Systems Inc(CDNS US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 2,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -16395,14 +16789,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00988A": "持平"
+        "00402A": "持平",
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -16461,13 +16857,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平"
       }
     },
@@ -16575,15 +16972,18 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -16695,7 +17095,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -16703,7 +17103,10 @@
         "00990A": "持平",
         "00409A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00412A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -16730,12 +17133,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -16827,17 +17231,20 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 6,
+      "unchanged_count": 9,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -16898,14 +17305,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00409A": "持平"
+        "00409A": "持平",
+        "00997A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -17034,12 +17443,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00988A": "持平"
       }
@@ -17270,7 +17680,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -17278,7 +17688,9 @@
         "00990A": "持平",
         "00425A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -17305,13 +17717,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
-        "00983A": "持平"
+        "00983A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -17322,7 +17735,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -17330,7 +17743,9 @@
         "00990A": "持平",
         "00425A": "持平",
         "00409A": "持平",
-        "00411A": "持平"
+        "00411A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -17437,12 +17852,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -17565,12 +17981,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -17757,13 +18174,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -17983,12 +18401,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -18095,12 +18514,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -18330,6 +18750,22 @@
       }
     },
     {
+      "stock_id": "FIX US",
+      "stock_name": "Comfort系統美國公司",
+      "stock_display": "Comfort系統美國公司(FIX US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00997A": "持平"
+      }
+    },
+    {
       "stock_id": "FN",
       "stock_name": "FABRINET",
       "stock_display": "FABRINET(FN)",
@@ -18388,14 +18824,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00409A": "持平",
-        "00411A": "持平"
+        "00411A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -18406,12 +18843,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00402A": "持平"
       }
     },
     {
@@ -18802,12 +19240,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -18850,12 +19289,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -18942,6 +19383,22 @@
       }
     },
     {
+      "stock_id": "GLEN LN",
+      "stock_name": "嘉能可公司",
+      "stock_display": "嘉能可公司(GLEN LN)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
+      }
+    },
+    {
       "stock_id": "GLPI_20371101",
       "stock_name": "GLP CAPITAL LP",
       "stock_display": "GLP CAPITAL LP(GLPI_20371101)",
@@ -18978,16 +19435,18 @@
       "stock_name": "CORNING INC",
       "stock_display": "CORNING INC(GLW US)",
       "add_count": 0,
-      "reduce_count": 0,
+      "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
-      "net_etf_change_score": 0,
-      "total_shares_change": 0,
-      "dominant_signal": "持平",
+      "unchanged_count": 3,
+      "net_etf_change_score": -1,
+      "total_shares_change": -18200,
+      "dominant_signal": "減碼觀察",
       "etfs": {
         "00990A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "減碼"
       }
     },
     {
@@ -19024,17 +19483,18 @@
     },
     {
       "stock_id": "GOOG US",
-      "stock_name": "Alphabet公司 Class C",
-      "stock_display": "Alphabet公司 Class C(GOOG US)",
+      "stock_name": "Alphabet Inc",
+      "stock_display": "Alphabet Inc(GOOG US)",
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
+        "00402A": "持平",
         "00983A": "持平",
         "00423A": "持平"
       }
@@ -19047,18 +19507,21 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 10,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -19123,6 +19586,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00998A": "持平"
+      }
+    },
+    {
+      "stock_id": "GS US",
+      "stock_name": "高盛集團",
+      "stock_display": "高盛集團(GS US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
       }
     },
     {
@@ -19293,7 +19772,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -19302,7 +19781,9 @@
         "00983A": "持平",
         "00998A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -19457,13 +19938,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -19579,6 +20062,22 @@
       }
     },
     {
+      "stock_id": "IDCC US",
+      "stock_name": "InterDigital, Inc.",
+      "stock_display": "InterDigital, Inc.(IDCC US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00997A": "持平"
+      }
+    },
+    {
       "stock_id": "IFX GR",
       "stock_name": "INFINEON TECHNOLOGIES AG",
       "stock_display": "INFINEON TECHNOLOGIES AG(IFX GR)",
@@ -19602,13 +20101,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -19635,14 +20136,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
         "00983A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -19701,15 +20203,18 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -19761,6 +20266,22 @@
       }
     },
     {
+      "stock_id": "INTU US",
+      "stock_name": "Intuit Inc",
+      "stock_display": "Intuit Inc(INTU US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平"
+      }
+    },
+    {
       "stock_id": "IONQ US",
       "stock_name": "IONQ INC",
       "stock_display": "IONQ INC(IONQ US)",
@@ -19774,6 +20295,23 @@
       "dominant_signal": "持平",
       "etfs": {
         "00411A": "持平"
+      }
+    },
+    {
+      "stock_id": "IOT US",
+      "stock_name": "Samsara Inc",
+      "stock_display": "Samsara Inc(IOT US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 2,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -19842,6 +20380,22 @@
       }
     },
     {
+      "stock_id": "JAZZ US",
+      "stock_name": "爵士製藥公眾有限公司",
+      "stock_display": "爵士製藥公眾有限公司(JAZZ US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
+      }
+    },
+    {
       "stock_id": "JBL",
       "stock_name": "JABIL INC",
       "stock_display": "JABIL INC(JBL)",
@@ -19874,6 +20428,22 @@
       }
     },
     {
+      "stock_id": "JCI US",
+      "stock_name": "江森自控國際公司",
+      "stock_display": "江森自控國際公司(JCI US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00997A": "持平"
+      }
+    },
+    {
       "stock_id": "JOBY US",
       "stock_name": "喬比航空公司",
       "stock_display": "喬比航空公司(JOBY US)",
@@ -19897,14 +20467,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00998A": "持平",
         "00409A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -19969,6 +20540,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00985D": "持平"
+      }
+    },
+    {
+      "stock_id": "KEYS US",
+      "stock_name": "是德科技公司",
+      "stock_display": "是德科技公司(KEYS US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00997A": "持平"
       }
     },
     {
@@ -20043,14 +20630,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
+        "00402A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -20269,16 +20858,20 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 9,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -20305,7 +20898,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -20314,7 +20907,8 @@
         "00425A": "持平",
         "00983A": "持平",
         "00409A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -20341,12 +20935,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -20487,14 +21082,17 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00409A": "持平"
+        "00402A": "持平",
+        "00409A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -20527,23 +21125,6 @@
       "dominant_signal": "持平",
       "etfs": {
         "00989A": "持平"
-      }
-    },
-    {
-      "stock_id": "LSCC US",
-      "stock_name": "LATTICE SEMICONDUCTOR CORP COM USD .01",
-      "stock_display": "LATTICE SEMICONDUCTOR CORP COM USD .01(LSCC US)",
-      "add_count": 0,
-      "reduce_count": 0,
-      "new_count": 0,
-      "removed_count": 0,
-      "unchanged_count": 2,
-      "net_etf_change_score": 0,
-      "total_shares_change": 0,
-      "dominant_signal": "持平",
-      "etfs": {
-        "00425A": "持平",
-        "00409A": "持平"
       }
     },
     {
@@ -20618,13 +21199,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00409A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -20692,6 +21274,22 @@
       }
     },
     {
+      "stock_id": "MCHP US",
+      "stock_name": "Microchip Technology Inc",
+      "stock_display": "Microchip Technology Inc(MCHP US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平"
+      }
+    },
+    {
       "stock_id": "MDB",
       "stock_name": "MONGODB INC",
       "stock_display": "MONGODB INC(MDB)",
@@ -20715,12 +21313,29 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
+      "unchanged_count": 2,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00425A": "持平",
+        "00402A": "持平"
+      }
+    },
+    {
+      "stock_id": "MELI US",
+      "stock_name": "MercadoLibre Inc",
+      "stock_display": "MercadoLibre Inc(MELI US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
       "unchanged_count": 1,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00402A": "持平"
       }
     },
     {
@@ -20907,7 +21522,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -20915,7 +21530,8 @@
         "00425A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -20942,14 +21558,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00409A": "持平"
+        "00409A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -21010,15 +21627,19 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 8,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00412A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -21093,18 +21714,21 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 10,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -21195,17 +21819,20 @@
       "reduce_count": 1,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 8,
       "net_etf_change_score": -1,
       "total_shares_change": -5295,
       "dominant_signal": "減碼觀察",
       "etfs": {
         "00990A": "減碼",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -21232,12 +21859,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -21316,7 +21944,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -21324,7 +21952,24 @@
         "00990A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
+      }
+    },
+    {
+      "stock_id": "NBIS UW",
+      "stock_name": "尼比厄斯集團公眾有限公司",
+      "stock_display": "尼比厄斯集團公眾有限公司(NBIS UW)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
       }
     },
     {
@@ -21463,7 +22108,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 6,
+      "unchanged_count": 8,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -21473,7 +22118,25 @@
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
+      }
+    },
+    {
+      "stock_id": "NFLX US",
+      "stock_name": "Netflix Inc",
+      "stock_display": "Netflix Inc(NFLX US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平"
       }
     },
     {
@@ -21548,13 +22211,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -21581,15 +22245,17 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -21664,7 +22330,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -21672,7 +22338,9 @@
         "00990A": "持平",
         "00983A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -21699,7 +22367,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -21707,7 +22375,8 @@
         "00990A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -21750,18 +22419,22 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 11,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00412A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -21826,6 +22499,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00998A": "持平"
+      }
+    },
+    {
+      "stock_id": "NXPI US",
+      "stock_name": "NXP Semiconductors NV",
+      "stock_display": "NXP Semiconductors NV(NXPI US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平"
       }
     },
     {
@@ -21900,7 +22589,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -21908,7 +22597,8 @@
         "00990A": "持平",
         "00425A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -21935,12 +22625,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00402A": "持平"
       }
     },
     {
@@ -22464,16 +23155,18 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -22649,12 +23342,29 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
+      "unchanged_count": 2,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00425A": "持平",
+        "00997A": "持平"
+      }
+    },
+    {
+      "stock_id": "PL US",
+      "stock_name": "Planet Labs PBC",
+      "stock_display": "Planet Labs PBC(PL US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
       "unchanged_count": 1,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00997A": "持平"
       }
     },
     {
@@ -22681,18 +23391,21 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 10,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -22863,12 +23576,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -22895,14 +23609,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00409A": "持平"
+        "00402A": "持平",
+        "00409A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -23286,12 +24002,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -23560,16 +24277,18 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00998A": "持平",
-        "00409A": "持平"
+        "00409A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -23589,9 +24308,43 @@
       }
     },
     {
+      "stock_id": "SIMO US",
+      "stock_name": "Silicon Motion Technology Corp",
+      "stock_display": "Silicon Motion Technology Corp(SIMO US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00402A": "持平"
+      }
+    },
+    {
       "stock_id": "SITM US",
       "stock_name": "SITIME CORP COM USD.000100000",
       "stock_display": "SITIME CORP COM USD.000100000(SITM US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 3,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00425A": "持平",
+        "00411A": "持平",
+        "00412A": "持平"
+      }
+    },
+    {
+      "stock_id": "SKHY US",
+      "stock_name": "SK hynix Inc",
+      "stock_display": "SK hynix Inc(SKHY US)",
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -23601,8 +24354,8 @@
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平",
-        "00411A": "持平"
+        "00402A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -23629,14 +24382,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00411A": "持平"
+        "00411A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -23647,13 +24401,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
-        "00409A": "持平"
+        "00409A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -23696,7 +24451,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 7,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -23705,7 +24460,9 @@
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -23732,17 +24489,20 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 6,
+      "unchanged_count": 9,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -23914,13 +24674,14 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平"
       }
     },
@@ -24007,6 +24768,22 @@
       }
     },
     {
+      "stock_id": "STMPA FP",
+      "stock_name": "意法半導體公司",
+      "stock_display": "意法半導體公司(STMPA FP)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00997A": "持平"
+      }
+    },
+    {
       "stock_id": "STX US",
       "stock_name": "SEAGATE TECHNOLOGY HOLDINGS",
       "stock_display": "SEAGATE TECHNOLOGY HOLDINGS(STX US)",
@@ -24014,16 +24791,19 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 5,
+      "unchanged_count": 8,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00411A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -24034,12 +24814,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -24104,6 +24885,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00985D": "持平"
+      }
+    },
+    {
+      "stock_id": "TDC US",
+      "stock_name": "天睿資訊公司",
+      "stock_display": "天睿資訊公司(TDC US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00997A": "持平"
       }
     },
     {
@@ -24260,14 +25057,17 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 6,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
+        "00402A": "持平",
         "00983A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -24538,14 +25338,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -24572,7 +25373,7 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 7,
+      "unchanged_count": 9,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
@@ -24583,7 +25384,9 @@
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -24604,17 +25407,18 @@
     },
     {
       "stock_id": "TSM US",
-      "stock_name": "台積電",
-      "stock_display": "台積電(TSM US)",
+      "stock_name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "stock_display": "Taiwan Semiconductor Manufacturing Co Ltd(TSM US)",
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
+        "00402A": "持平",
         "00983A": "持平",
         "00409A": "持平"
       }
@@ -24659,12 +25463,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -24691,12 +25496,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 3,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
+        "00402A": "持平",
         "00409A": "持平"
       }
     },
@@ -25508,14 +26314,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00425A": "持平",
         "00409A": "持平",
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -26059,13 +26866,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 2,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
-        "00409A": "持平"
+        "00402A": "持平",
+        "00409A": "持平",
+        "00997A": "持平",
+        "00412A": "持平"
       }
     },
     {
@@ -26860,14 +27670,15 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 4,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
         "00425A": "持平",
-        "00409A": "持平"
+        "00409A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -26936,17 +27747,18 @@
     },
     {
       "stock_id": "UBER US",
-      "stock_name": "UBER TECHNOLOGIES INC",
-      "stock_display": "UBER TECHNOLOGIES INC(UBER US)",
+      "stock_name": "Uber Technologies Inc",
+      "stock_display": "Uber Technologies Inc(UBER US)",
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
+        "00402A": "持平",
         "00411A": "持平"
       }
     },
@@ -39231,17 +40043,18 @@
     },
     {
       "stock_id": "V US",
-      "stock_name": "威士卡",
-      "stock_display": "威士卡(V US)",
+      "stock_name": "Visa Inc",
+      "stock_display": "Visa Inc(V US)",
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
+        "00402A": "持平",
         "00998A": "持平",
         "00409A": "持平",
         "00988A": "持平",
@@ -39337,12 +40150,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -39353,12 +40167,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00988A": "持平"
+        "00988A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -39401,12 +40216,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00990A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -39465,12 +40281,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -39481,12 +40298,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 1,
+      "unchanged_count": 2,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00425A": "持平"
+        "00425A": "持平",
+        "00986A": "持平"
       }
     },
     {
@@ -39626,14 +40444,16 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 3,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
+        "00402A": "持平",
         "00988A": "持平",
-        "00423A": "持平"
+        "00423A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -39746,6 +40566,22 @@
       "dominant_signal": "持平",
       "etfs": {
         "00985D": "持平"
+      }
+    },
+    {
+      "stock_id": "WMT UN",
+      "stock_name": "沃爾瑪公司",
+      "stock_display": "沃爾瑪公司(WMT UN)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 1,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00986A": "持平"
       }
     },
     {
@@ -40150,9 +40986,9 @@
       }
     },
     {
-      "stock_id": "ZETA US",
-      "stock_name": "ZETA GLOBAL HOLDINGS CORP-A",
-      "stock_display": "ZETA GLOBAL HOLDINGS CORP-A(ZETA US)",
+      "stock_id": "YOU US",
+      "stock_name": "Clear Secure Inc",
+      "stock_display": "Clear Secure Inc(YOU US)",
       "add_count": 0,
       "reduce_count": 0,
       "new_count": 0,
@@ -40162,7 +40998,24 @@
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
-        "00990A": "持平"
+        "00997A": "持平"
+      }
+    },
+    {
+      "stock_id": "ZETA US",
+      "stock_name": "ZETA GLOBAL HOLDINGS CORP-A",
+      "stock_display": "ZETA GLOBAL HOLDINGS CORP-A(ZETA US)",
+      "add_count": 0,
+      "reduce_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "unchanged_count": 2,
+      "net_etf_change_score": 0,
+      "total_shares_change": 0,
+      "dominant_signal": "持平",
+      "etfs": {
+        "00990A": "持平",
+        "00997A": "持平"
       }
     },
     {
@@ -40221,12 +41074,13 @@
       "reduce_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "unchanged_count": 4,
+      "unchanged_count": 5,
       "net_etf_change_score": 0,
       "total_shares_change": 0,
       "dominant_signal": "持平",
       "etfs": {
         "00990A": "持平",
+        "00402A": "持平",
         "00409A": "持平",
         "00411A": "持平",
         "00988A": "持平"
