@@ -163,7 +163,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "available_dates": [
       "2026-05-14",
@@ -325,7 +326,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "dates": [
       "2026-12-21",
@@ -336,7 +338,7 @@
     ],
     "compare_start_date": null,
     "compare_end_date": "2026-12-28",
-    "stock_count": 2517
+    "stock_count": 2518
   },
   "stocks": {
     "FUTURE_a8a45d707bf3623f": {
@@ -43161,10 +43163,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 33,
-          "avg_weight_pct": 10.25,
-          "total_shares": 53711280,
-          "total_lots": 53711.3,
+          "held_etf_count": 36,
+          "avg_weight_pct": 9.98,
+          "total_shares": 54151280,
+          "total_lots": 54151.3,
           "etfs": {
             "00985A": {
               "weight_pct": 10.59,
@@ -43311,10 +43313,25 @@
               "shares": 769000,
               "shares_lot": 769
             },
+            "00997A": {
+              "weight_pct": 3.0695,
+              "shares": 132000,
+              "shares_lot": 132
+            },
             "00419A": {
               "weight_pct": 5.7,
               "shares": 6000,
               "shares_lot": 6
+            },
+            "00412A": {
+              "weight_pct": 9.8,
+              "shares": 290000,
+              "shares_lot": 290
+            },
+            "00986A": {
+              "weight_pct": 8.2923,
+              "shares": 18000,
+              "shares_lot": 18
             },
             "00408A": {
               "weight_pct": 7.21,
@@ -44350,10 +44367,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 30,
-          "avg_weight_pct": 2.69,
-          "total_shares": 69554002,
-          "total_lots": 69554.0,
+          "held_etf_count": 31,
+          "avg_weight_pct": 2.65,
+          "total_shares": 69754002,
+          "total_lots": 69754.0,
           "etfs": {
             "00985A": {
               "weight_pct": 3.94,
@@ -44489,6 +44506,11 @@
               "weight_pct": 1.34,
               "shares": 6000,
               "shares_lot": 6
+            },
+            "00412A": {
+              "weight_pct": 1.59,
+              "shares": 200000,
+              "shares_lot": 200
             },
             "00408A": {
               "weight_pct": 2.09,
@@ -45182,8 +45204,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 32,
-          "avg_weight_pct": 4.23,
+          "held_etf_count": 34,
+          "avg_weight_pct": 3.98,
           "total_shares": 14938802,
           "total_lots": 14938.8,
           "etfs": {
@@ -45327,10 +45349,20 @@
               "shares": 212000,
               "shares_lot": 212
             },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00419A": {
               "weight_pct": 5.71,
               "shares": 4000,
               "shares_lot": 4
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 2.47,
@@ -45984,8 +46016,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 31,
-          "avg_weight_pct": 2.67,
+          "held_etf_count": 32,
+          "avg_weight_pct": 2.58,
           "total_shares": 49938600,
           "total_lots": 49938.6,
           "etfs": {
@@ -46123,6 +46155,11 @@
               "weight_pct": 2.5925,
               "shares": 780000,
               "shares_lot": 780
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00419A": {
               "weight_pct": 5.2,
@@ -46631,8 +46668,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 23,
-          "avg_weight_pct": 0.61,
+          "held_etf_count": 24,
+          "avg_weight_pct": 0.58,
           "total_shares": 78604000,
           "total_lots": 78604,
           "etfs": {
@@ -46735,6 +46772,11 @@
               "weight_pct": 0.0137,
               "shares": 28000,
               "shares_lot": 28
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 1.26,
@@ -47705,10 +47747,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 28,
-          "avg_weight_pct": 1.94,
-          "total_shares": 2128600,
-          "total_lots": 2128.6,
+          "held_etf_count": 29,
+          "avg_weight_pct": 1.89,
+          "total_shares": 2135600,
+          "total_lots": 2135.6,
           "etfs": {
             "00985A": {
               "weight_pct": 2.97,
@@ -47834,6 +47876,11 @@
               "weight_pct": 2.63,
               "shares": 1000,
               "shares_lot": 1
+            },
+            "00412A": {
+              "weight_pct": 0.66,
+              "shares": 7000,
+              "shares_lot": 7
             },
             "00408A": {
               "weight_pct": 0,
@@ -48367,10 +48414,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 26,
-          "avg_weight_pct": 1.3,
-          "total_shares": 9773137,
-          "total_lots": 9773.1,
+          "held_etf_count": 27,
+          "avg_weight_pct": 1.28,
+          "total_shares": 9796137,
+          "total_lots": 9796.1,
           "etfs": {
             "00985A": {
               "weight_pct": 2.73,
@@ -48486,6 +48533,11 @@
               "weight_pct": 0.71,
               "shares": 1000,
               "shares_lot": 1
+            },
+            "00412A": {
+              "weight_pct": 0.58,
+              "shares": 23000,
+              "shares_lot": 23
             },
             "00408A": {
               "weight_pct": 3.32,
@@ -49124,10 +49176,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 30,
-          "avg_weight_pct": 3.91,
-          "total_shares": 7582630,
-          "total_lots": 7582.6,
+          "held_etf_count": 31,
+          "avg_weight_pct": 3.93,
+          "total_shares": 7636866,
+          "total_lots": 7636.8,
           "etfs": {
             "00985A": {
               "weight_pct": 2.66,
@@ -49263,6 +49315,11 @@
               "weight_pct": 6.88,
               "shares": 3000,
               "shares_lot": 3
+            },
+            "00412A": {
+              "weight_pct": 4.43,
+              "shares": 54236,
+              "shares_lot": 54.2
             },
             "00408A": {
               "weight_pct": 3.17,
@@ -49821,8 +49878,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 26,
-          "avg_weight_pct": 1.43,
+          "held_etf_count": 27,
+          "avg_weight_pct": 1.38,
           "total_shares": 1976100,
           "total_lots": 1976.1,
           "etfs": {
@@ -49945,6 +50002,11 @@
               "weight_pct": 1.18,
               "shares": 2000,
               "shares_lot": 2
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 1.2,
@@ -50593,10 +50655,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 31,
-          "avg_weight_pct": 4.59,
-          "total_shares": 21905400,
-          "total_lots": 21905.4,
+          "held_etf_count": 32,
+          "avg_weight_pct": 4.54,
+          "total_shares": 21986400,
+          "total_lots": 21986.4,
           "etfs": {
             "00985A": {
               "weight_pct": 2.3,
@@ -50742,6 +50804,11 @@
               "weight_pct": 6.55,
               "shares": 6000,
               "shares_lot": 6
+            },
+            "00412A": {
+              "weight_pct": 3.14,
+              "shares": 81000,
+              "shares_lot": 81
             },
             "00408A": {
               "weight_pct": 4.64,
@@ -51622,10 +51689,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 14,
-          "avg_weight_pct": 0.98,
-          "total_shares": 8740000,
-          "total_lots": 8740,
+          "held_etf_count": 15,
+          "avg_weight_pct": 1.01,
+          "total_shares": 9081000,
+          "total_lots": 9081,
           "etfs": {
             "00985A": {
               "weight_pct": 2.84,
@@ -51681,6 +51748,11 @@
               "weight_pct": 0.1574,
               "shares": 100000,
               "shares_lot": 100
+            },
+            "00412A": {
+              "weight_pct": 1.42,
+              "shares": 341000,
+              "shares_lot": 341
             },
             "00408A": {
               "weight_pct": 1.1,
@@ -52726,10 +52798,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 34,
-          "avg_weight_pct": 4.84,
-          "total_shares": 15971540,
-          "total_lots": 15971.6,
+          "held_etf_count": 37,
+          "avg_weight_pct": 4.57,
+          "total_shares": 16028540,
+          "total_lots": 16028.6,
           "etfs": {
             "00985A": {
               "weight_pct": 1.92,
@@ -52881,10 +52953,25 @@
               "shares": 374000,
               "shares_lot": 374
             },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00419A": {
               "weight_pct": 4.67,
               "shares": 3000,
               "shares_lot": 3
+            },
+            "00412A": {
+              "weight_pct": 3.05,
+              "shares": 55000,
+              "shares_lot": 55
+            },
+            "00986A": {
+              "weight_pct": 1.5103,
+              "shares": 2000,
+              "shares_lot": 2
             },
             "00408A": {
               "weight_pct": 5.38,
@@ -53373,8 +53460,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 22,
-          "avg_weight_pct": 0.75,
+          "held_etf_count": 23,
+          "avg_weight_pct": 0.72,
           "total_shares": 9686013,
           "total_lots": 9686.0,
           "etfs": {
@@ -53477,6 +53564,11 @@
               "weight_pct": 2.87,
               "shares": 18000,
               "shares_lot": 18
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 0,
@@ -53950,8 +54042,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 22,
-          "avg_weight_pct": 0.45,
+          "held_etf_count": 23,
+          "avg_weight_pct": 0.43,
           "total_shares": 30407000,
           "total_lots": 30407,
           "etfs": {
@@ -54046,6 +54138,11 @@
               "shares_lot": 218
             },
             "00405A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -55421,10 +55518,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 28,
-          "avg_weight_pct": 2.16,
-          "total_shares": 19139523,
-          "total_lots": 19139.5,
+          "held_etf_count": 30,
+          "avg_weight_pct": 2.09,
+          "total_shares": 19217523,
+          "total_lots": 19217.5,
           "etfs": {
             "00985A": {
               "weight_pct": 2.51,
@@ -55546,10 +55643,20 @@
               "shares": 780000,
               "shares_lot": 780
             },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00419A": {
               "weight_pct": 1.47,
               "shares": 2000,
               "shares_lot": 2
+            },
+            "00412A": {
+              "weight_pct": 2.03,
+              "shares": 78000,
+              "shares_lot": 78
             },
             "00408A": {
               "weight_pct": 4.62,
@@ -56123,10 +56230,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 27,
-          "avg_weight_pct": 1.57,
-          "total_shares": 2142490,
-          "total_lots": 2142.5,
+          "held_etf_count": 28,
+          "avg_weight_pct": 1.6,
+          "total_shares": 2181490,
+          "total_lots": 2181.5,
           "etfs": {
             "00985A": {
               "weight_pct": 1.87,
@@ -56247,6 +56354,11 @@
               "weight_pct": 1.82,
               "shares": 1000,
               "shares_lot": 1
+            },
+            "00412A": {
+              "weight_pct": 2.52,
+              "shares": 39000,
+              "shares_lot": 39
             },
             "00408A": {
               "weight_pct": 1.48,
@@ -57944,10 +58056,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 14,
-          "avg_weight_pct": 0.87,
-          "total_shares": 17406336,
-          "total_lots": 17406.3,
+          "held_etf_count": 15,
+          "avg_weight_pct": 0.84,
+          "total_shares": 17571336,
+          "total_lots": 17571.3,
           "etfs": {
             "00985A": {
               "weight_pct": 1.64,
@@ -58013,6 +58125,11 @@
               "weight_pct": 2.36,
               "shares": 30000,
               "shares_lot": 30
+            },
+            "00412A": {
+              "weight_pct": 0.46,
+              "shares": 165000,
+              "shares_lot": 165
             },
             "00401A": {
               "weight_pct": 1.0555,
@@ -59118,10 +59235,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 31,
-          "avg_weight_pct": 1.39,
-          "total_shares": 15146340,
-          "total_lots": 15146.3,
+          "held_etf_count": 33,
+          "avg_weight_pct": 1.36,
+          "total_shares": 15255340,
+          "total_lots": 15255.3,
           "etfs": {
             "00985A": {
               "weight_pct": 1.52,
@@ -59258,10 +59375,20 @@
               "shares": 94000,
               "shares_lot": 94
             },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00419A": {
               "weight_pct": 1.4,
               "shares": 3000,
               "shares_lot": 3
+            },
+            "00412A": {
+              "weight_pct": 1.82,
+              "shares": 109000,
+              "shares_lot": 109
             },
             "00408A": {
               "weight_pct": 3.24,
@@ -60282,10 +60409,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 25,
+          "held_etf_count": 26,
           "avg_weight_pct": 1.74,
-          "total_shares": 7921000,
-          "total_lots": 7921,
+          "total_shares": 8018000,
+          "total_lots": 8018,
           "etfs": {
             "00985A": {
               "weight_pct": 1.25,
@@ -60401,6 +60528,11 @@
               "weight_pct": 3.05,
               "shares": 6000,
               "shares_lot": 6
+            },
+            "00412A": {
+              "weight_pct": 1.76,
+              "shares": 97000,
+              "shares_lot": 97
             },
             "00408A": {
               "weight_pct": 2.9,
@@ -61578,10 +61710,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 21,
-          "avg_weight_pct": 1.86,
-          "total_shares": 15463000,
-          "total_lots": 15463,
+          "held_etf_count": 22,
+          "avg_weight_pct": 1.8,
+          "total_shares": 15519000,
+          "total_lots": 15519,
           "etfs": {
             "00985A": {
               "weight_pct": 0.54,
@@ -61677,6 +61809,11 @@
               "weight_pct": 1.41,
               "shares": 6000,
               "shares_lot": 6
+            },
+            "00412A": {
+              "weight_pct": 0.47,
+              "shares": 56000,
+              "shares_lot": 56
             },
             "00408A": {
               "weight_pct": 1.39,
@@ -62602,8 +62739,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 27,
-          "avg_weight_pct": 0.42,
+          "held_etf_count": 28,
+          "avg_weight_pct": 0.41,
           "total_shares": 5611000,
           "total_lots": 5611,
           "etfs": {
@@ -62731,6 +62868,11 @@
               "weight_pct": 1.42,
               "shares": 7000,
               "shares_lot": 7
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 0,
@@ -63778,10 +63920,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 22,
+          "held_etf_count": 23,
           "avg_weight_pct": 2.05,
-          "total_shares": 2016617,
-          "total_lots": 2016.6,
+          "total_shares": 2049507,
+          "total_lots": 2049.5,
           "etfs": {
             "00985A": {
               "weight_pct": 1.07,
@@ -63877,6 +64019,11 @@
               "weight_pct": 1.71,
               "shares": 1000,
               "shares_lot": 1
+            },
+            "00412A": {
+              "weight_pct": 2.0,
+              "shares": 32890,
+              "shares_lot": 32.9
             },
             "00408A": {
               "weight_pct": 2.78,
@@ -65443,10 +65590,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 20,
-          "avg_weight_pct": 0.79,
-          "total_shares": 19510800,
-          "total_lots": 19510.8,
+          "held_etf_count": 21,
+          "avg_weight_pct": 0.8,
+          "total_shares": 19921800,
+          "total_lots": 19921.8,
           "etfs": {
             "00985A": {
               "weight_pct": 0.11,
@@ -65532,6 +65679,11 @@
               "weight_pct": 1.0,
               "shares": 1178000,
               "shares_lot": 1178
+            },
+            "00412A": {
+              "weight_pct": 0.96,
+              "shares": 411000,
+              "shares_lot": 411
             },
             "00408A": {
               "weight_pct": 0,
@@ -68351,8 +68503,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 27,
-          "avg_weight_pct": 0.33,
+          "held_etf_count": 28,
+          "avg_weight_pct": 0.32,
           "total_shares": 1403800,
           "total_lots": 1403.8,
           "etfs": {
@@ -68475,6 +68627,11 @@
               "weight_pct": 1.99,
               "shares": 5000,
               "shares_lot": 5
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 0,
@@ -70945,8 +71102,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 19,
-          "avg_weight_pct": 0.7,
+          "held_etf_count": 20,
+          "avg_weight_pct": 0.66,
           "total_shares": 15341000,
           "total_lots": 15341,
           "etfs": {
@@ -71031,6 +71188,11 @@
               "shares_lot": 486
             },
             "00405A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -71429,7 +71591,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
+          "held_etf_count": 5,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -71450,6 +71612,11 @@
               "shares_lot": 0
             },
             "00991A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -71866,10 +72033,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 19,
-          "avg_weight_pct": 1.61,
-          "total_shares": 1275000,
-          "total_lots": 1275,
+          "held_etf_count": 20,
+          "avg_weight_pct": 1.68,
+          "total_shares": 1325000,
+          "total_lots": 1325,
           "etfs": {
             "00985A": {
               "weight_pct": 0,
@@ -71955,6 +72122,11 @@
               "weight_pct": 2.24,
               "shares": 49000,
               "shares_lot": 49
+            },
+            "00412A": {
+              "weight_pct": 3.05,
+              "shares": 50000,
+              "shares_lot": 50
             },
             "00401A": {
               "weight_pct": 0,
@@ -73097,8 +73269,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 24,
-          "avg_weight_pct": 0.52,
+          "held_etf_count": 25,
+          "avg_weight_pct": 0.5,
           "total_shares": 2930000,
           "total_lots": 2930,
           "etfs": {
@@ -73206,6 +73378,11 @@
               "weight_pct": 0.81,
               "shares": 7000,
               "shares_lot": 7
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 0,
@@ -73996,10 +74173,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 21,
+          "held_etf_count": 22,
           "avg_weight_pct": 0.25,
-          "total_shares": 1266000,
-          "total_lots": 1266,
+          "total_shares": 1286000,
+          "total_lots": 1286,
           "etfs": {
             "00985A": {
               "weight_pct": 0,
@@ -74090,6 +74267,11 @@
               "weight_pct": 0.8,
               "shares": 3000,
               "shares_lot": 3
+            },
+            "00412A": {
+              "weight_pct": 0.19,
+              "shares": 20000,
+              "shares_lot": 20
             },
             "00408A": {
               "weight_pct": 0,
@@ -74743,10 +74925,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 31,
-          "avg_weight_pct": 1.95,
-          "total_shares": 7829300,
-          "total_lots": 7829.3,
+          "held_etf_count": 32,
+          "avg_weight_pct": 1.92,
+          "total_shares": 7846300,
+          "total_lots": 7846.3,
           "etfs": {
             "00985A": {
               "weight_pct": 0,
@@ -74887,6 +75069,11 @@
               "weight_pct": 2.64,
               "shares": 2000,
               "shares_lot": 2
+            },
+            "00412A": {
+              "weight_pct": 0.8,
+              "shares": 17000,
+              "shares_lot": 17
             },
             "00408A": {
               "weight_pct": 2.69,
@@ -75437,10 +75624,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 12,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 13,
+          "avg_weight_pct": 0.05,
+          "total_shares": 143000,
+          "total_lots": 143,
           "etfs": {
             "00985A": {
               "weight_pct": 0,
@@ -75496,6 +75683,11 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 0.7,
+              "shares": 143000,
+              "shares_lot": 143
             },
             "00401A": {
               "weight_pct": 0,
@@ -76231,8 +76423,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 24,
-          "avg_weight_pct": 0.3,
+          "held_etf_count": 25,
+          "avg_weight_pct": 0.29,
           "total_shares": 842100,
           "total_lots": 842.1,
           "etfs": {
@@ -76332,6 +76524,11 @@
               "shares_lot": 31
             },
             "00405A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -76999,8 +77196,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 23,
-          "avg_weight_pct": 0.45,
+          "held_etf_count": 24,
+          "avg_weight_pct": 0.43,
           "total_shares": 4197000,
           "total_lots": 4197,
           "etfs": {
@@ -77108,6 +77305,11 @@
               "weight_pct": 1.63,
               "shares": 3000,
               "shares_lot": 3
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 0,
@@ -78450,8 +78652,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 26,
-          "avg_weight_pct": 1.64,
+          "held_etf_count": 27,
+          "avg_weight_pct": 1.58,
           "total_shares": 68576200,
           "total_lots": 68576.2,
           "etfs": {
@@ -78569,6 +78771,11 @@
               "weight_pct": 0.0054,
               "shares": 5000,
               "shares_lot": 5
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 0,
@@ -79649,10 +79856,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 28,
-          "avg_weight_pct": 1.72,
-          "total_shares": 1186940,
-          "total_lots": 1186.9,
+          "held_etf_count": 29,
+          "avg_weight_pct": 1.7,
+          "total_shares": 1193940,
+          "total_lots": 1193.9,
           "etfs": {
             "00418A": {
               "weight_pct": 1.638,
@@ -79778,6 +79985,11 @@
               "weight_pct": 5.38,
               "shares": 1250,
               "shares_lot": 1.2
+            },
+            "00412A": {
+              "weight_pct": 1.07,
+              "shares": 7000,
+              "shares_lot": 7
             },
             "00408A": {
               "weight_pct": 0.88,
@@ -80768,10 +80980,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 31,
-          "avg_weight_pct": 3.22,
-          "total_shares": 4618474,
-          "total_lots": 4618.5,
+          "held_etf_count": 32,
+          "avg_weight_pct": 3.25,
+          "total_shares": 4661474,
+          "total_lots": 4661.5,
           "etfs": {
             "00418A": {
               "weight_pct": 1.713,
@@ -80912,6 +81124,11 @@
               "weight_pct": 6.75,
               "shares": 2500,
               "shares_lot": 2.5
+            },
+            "00412A": {
+              "weight_pct": 4.13,
+              "shares": 43000,
+              "shares_lot": 43
             },
             "00408A": {
               "weight_pct": 0,
@@ -82378,10 +82595,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 0.51,
-          "total_shares": 484000,
-          "total_lots": 484,
+          "held_etf_count": 8,
+          "avg_weight_pct": 0.64,
+          "total_shares": 634000,
+          "total_lots": 634,
           "etfs": {
             "00418A": {
               "weight_pct": 0,
@@ -82417,6 +82634,11 @@
               "weight_pct": 0.79,
               "shares": 206000,
               "shares_lot": 206
+            },
+            "00412A": {
+              "weight_pct": 1.58,
+              "shares": 150000,
+              "shares_lot": 150
             }
           }
         }
@@ -100293,8 +100515,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 26,
-          "avg_weight_pct": 0.47,
+          "held_etf_count": 27,
+          "avg_weight_pct": 0.45,
           "total_shares": 9754000,
           "total_lots": 9754,
           "etfs": {
@@ -100417,6 +100639,11 @@
               "weight_pct": 3.89,
               "shares": 17000,
               "shares_lot": 17
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00408A": {
               "weight_pct": 0,
@@ -109445,7 +109672,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
+          "held_etf_count": 4,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -109461,6 +109688,11 @@
               "shares_lot": 0
             },
             "00405A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -113373,8 +113605,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.24,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.18,
           "total_shares": 219000,
           "total_lots": 219,
           "etfs": {
@@ -113392,6 +113624,11 @@
               "weight_pct": 0.146943053,
               "shares": 21000,
               "shares_lot": 21
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -124725,8 +124962,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.03,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.02,
           "total_shares": 1313000,
           "total_lots": 1313,
           "etfs": {
@@ -124741,6 +124978,11 @@
               "shares_lot": 0
             },
             "00400A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -127977,10 +128219,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 1.26,
-          "total_shares": 5500,
-          "total_lots": 5.5,
+          "held_etf_count": 7,
+          "avg_weight_pct": 1.51,
+          "total_shares": 55500,
+          "total_lots": 55.5,
           "etfs": {
             "00420A": {
               "weight_pct": 6.3,
@@ -128006,6 +128248,16 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 4.26,
+              "shares": 50000,
+              "shares_lot": 50
             }
           }
         }
@@ -128134,10 +128386,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 2.46,
-          "total_shares": 10407,
-          "total_lots": 10.4,
+          "held_etf_count": 4,
+          "avg_weight_pct": 2.12,
+          "total_shares": 14907,
+          "total_lots": 14.9,
           "etfs": {
             "00420A": {
               "weight_pct": 6.81,
@@ -128153,6 +128405,11 @@
               "weight_pct": 0.56,
               "shares": 9000,
               "shares_lot": 9
+            },
+            "00997A": {
+              "weight_pct": 1.1194,
+              "shares": 4500,
+              "shares_lot": 4.5
             }
           }
         }
@@ -128321,10 +128578,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.99,
-          "total_shares": 17500,
-          "total_lots": 17.5,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.8,
+          "total_shares": 67500,
+          "total_lots": 67.5,
           "etfs": {
             "00420A": {
               "weight_pct": 3.95,
@@ -128345,6 +128602,16 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 0.84,
+              "shares": 50000,
+              "shares_lot": 50
             }
           }
         }
@@ -128590,10 +128857,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 1.0,
-          "total_shares": 46600,
-          "total_lots": 46.6,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.74,
+          "total_shares": 113600,
+          "total_lots": 113.6,
           "etfs": {
             "00420A": {
               "weight_pct": 4.02,
@@ -128614,6 +128881,16 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 0.43,
+              "shares": 67000,
+              "shares_lot": 67
             }
           }
         }
@@ -128742,10 +129019,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 1.38,
-          "total_shares": 6700,
-          "total_lots": 6.7,
+          "held_etf_count": 4,
+          "avg_weight_pct": 1.26,
+          "total_shares": 25700,
+          "total_lots": 25.7,
           "etfs": {
             "00420A": {
               "weight_pct": 4.15,
@@ -128761,6 +129038,11 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 0.88,
+              "shares": 19000,
+              "shares_lot": 19
             }
           }
         }
@@ -128889,10 +129171,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 1.16,
-          "total_shares": 582,
-          "total_lots": 0.6,
+          "held_etf_count": 4,
+          "avg_weight_pct": 1.5,
+          "total_shares": 6265,
+          "total_lots": 6.3,
           "etfs": {
             "00420A": {
               "weight_pct": 3.48,
@@ -128908,6 +129190,11 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 2.53,
+              "shares": 5683,
+              "shares_lot": 5.7
             }
           }
         }
@@ -129016,10 +129303,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 1.66,
-          "total_shares": 3513,
-          "total_lots": 3.5,
+          "held_etf_count": 3,
+          "avg_weight_pct": 1.83,
+          "total_shares": 34560,
+          "total_lots": 34.5,
           "etfs": {
             "00420A": {
               "weight_pct": 3.31,
@@ -129030,6 +129317,11 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 2.18,
+              "shares": 31047,
+              "shares_lot": 31.0
             }
           }
         }
@@ -129604,10 +129896,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 2.03,
-          "total_shares": 103442,
-          "total_lots": 103.4,
+          "held_etf_count": 11,
+          "avg_weight_pct": 2.74,
+          "total_shares": 157910,
+          "total_lots": 157.9,
           "etfs": {
             "00420A": {
               "weight_pct": 1.81,
@@ -129623,6 +129915,11 @@
               "weight_pct": 3.33,
               "shares": 731,
               "shares_lot": 0.7
+            },
+            "00402A": {
+              "weight_pct": 4.96,
+              "shares": 19200,
+              "shares_lot": 19.2
             },
             "00983A": {
               "weight_pct": 2.08,
@@ -129643,6 +129940,21 @@
               "weight_pct": 0.73,
               "shares": 182,
               "shares_lot": 0.2
+            },
+            "00997A": {
+              "weight_pct": 2.997,
+              "shares": 20468,
+              "shares_lot": 20.5
+            },
+            "00412A": {
+              "weight_pct": 2.77,
+              "shares": 13000,
+              "shares_lot": 13
+            },
+            "00986A": {
+              "weight_pct": 5.221,
+              "shares": 1800,
+              "shares_lot": 1.8
             }
           }
         }
@@ -130084,7 +130396,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
+          "held_etf_count": 3,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -130095,6 +130407,11 @@
               "shares_lot": 0
             },
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -130400,10 +130717,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.18,
+          "total_shares": 34400,
+          "total_lots": 34.4,
           "etfs": {
             "00420A": {
               "weight_pct": 0,
@@ -130424,6 +130741,11 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 0.89,
+              "shares": 34400,
+              "shares_lot": 34.4
             }
           }
         }
@@ -134618,10 +134940,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 6,
-          "avg_weight_pct": 5.68,
-          "total_shares": 1194288,
-          "total_lots": 1194.3,
+          "held_etf_count": 8,
+          "avg_weight_pct": 4.46,
+          "total_shares": 1201388,
+          "total_lots": 1201.4,
           "etfs": {
             "00990A": {
               "weight_pct": 7.37,
@@ -134652,6 +134974,16 @@
               "weight_pct": 8.11,
               "shares": 585157,
               "shares_lot": 585.2
+            },
+            "00412A": {
+              "weight_pct": 0.5,
+              "shares": 6100,
+              "shares_lot": 6.1
+            },
+            "00986A": {
+              "weight_pct": 1.1065,
+              "shares": 1000,
+              "shares_lot": 1
             }
           }
         }
@@ -134900,10 +135232,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 3.4,
-          "total_shares": 129257,
-          "total_lots": 129.2,
+          "held_etf_count": 10,
+          "avg_weight_pct": 3.77,
+          "total_shares": 162864,
+          "total_lots": 162.9,
           "etfs": {
             "00990A": {
               "weight_pct": 6.99,
@@ -134914,6 +135246,11 @@
               "weight_pct": 3.36,
               "shares": 408,
               "shares_lot": 0.4
+            },
+            "00402A": {
+              "weight_pct": 5.27,
+              "shares": 11300,
+              "shares_lot": 11.3
             },
             "00983A": {
               "weight_pct": 5.29,
@@ -134939,6 +135276,16 @@
               "weight_pct": 0.62,
               "shares": 85,
               "shares_lot": 0.1
+            },
+            "00997A": {
+              "weight_pct": 5.7477,
+              "shares": 21757,
+              "shares_lot": 21.8
+            },
+            "00986A": {
+              "weight_pct": 2.8783,
+              "shares": 550,
+              "shares_lot": 0.6
             }
           }
         }
@@ -135187,10 +135534,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 5.41,
-          "total_shares": 833774,
-          "total_lots": 833.7,
+          "held_etf_count": 10,
+          "avg_weight_pct": 4.96,
+          "total_shares": 931609,
+          "total_lots": 931.5,
           "etfs": {
             "00990A": {
               "weight_pct": 5.88,
@@ -135201,6 +135548,11 @@
               "weight_pct": 1.66,
               "shares": 712,
               "shares_lot": 0.7
+            },
+            "00402A": {
+              "weight_pct": 2.67,
+              "shares": 20200,
+              "shares_lot": 20.2
             },
             "00983A": {
               "weight_pct": 4.94,
@@ -135226,6 +135578,16 @@
               "weight_pct": 1.18,
               "shares": 575,
               "shares_lot": 0.6
+            },
+            "00997A": {
+              "weight_pct": 5.6454,
+              "shares": 75335,
+              "shares_lot": 75.3
+            },
+            "00986A": {
+              "weight_pct": 3.4142,
+              "shares": 2300,
+              "shares_lot": 2.3
             }
           }
         }
@@ -135434,10 +135796,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 6,
-          "avg_weight_pct": 4.3,
-          "total_shares": 308881,
-          "total_lots": 308.9,
+          "held_etf_count": 8,
+          "avg_weight_pct": 3.9,
+          "total_shares": 324081,
+          "total_lots": 324.1,
           "etfs": {
             "00990A": {
               "weight_pct": 5.82,
@@ -135468,6 +135830,16 @@
               "weight_pct": 4.25,
               "shares": 120000,
               "shares_lot": 120
+            },
+            "00997A": {
+              "weight_pct": 1.9977,
+              "shares": 14000,
+              "shares_lot": 14
+            },
+            "00986A": {
+              "weight_pct": 3.392,
+              "shares": 1200,
+              "shares_lot": 1.2
             }
           }
         }
@@ -135656,10 +136028,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 4.6,
-          "total_shares": 295794,
-          "total_lots": 295.8,
+          "held_etf_count": 7,
+          "avg_weight_pct": 4.55,
+          "total_shares": 335903,
+          "total_lots": 335.9,
           "etfs": {
             "00990A": {
               "weight_pct": 5.82,
@@ -135670,6 +136042,11 @@
               "weight_pct": 2.07,
               "shares": 366,
               "shares_lot": 0.4
+            },
+            "00402A": {
+              "weight_pct": 3.58,
+              "shares": 11200,
+              "shares_lot": 11.2
             },
             "00409A": {
               "weight_pct": 5.306,
@@ -135685,6 +136062,11 @@
               "weight_pct": 7.2,
               "shares": 160000,
               "shares_lot": 160
+            },
+            "00997A": {
+              "weight_pct": 5.2384,
+              "shares": 28909,
+              "shares_lot": 28.9
             }
           }
         }
@@ -135933,10 +136315,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 2.06,
-          "total_shares": 237937,
-          "total_lots": 237.9,
+          "held_etf_count": 10,
+          "avg_weight_pct": 2.69,
+          "total_shares": 285940,
+          "total_lots": 285.9,
           "etfs": {
             "00990A": {
               "weight_pct": 5.7,
@@ -135947,6 +136329,11 @@
               "weight_pct": 0.95,
               "shares": 290,
               "shares_lot": 0.3
+            },
+            "00402A": {
+              "weight_pct": 3.36,
+              "shares": 18100,
+              "shares_lot": 18.1
             },
             "00983A": {
               "weight_pct": 0.62,
@@ -135972,6 +136359,16 @@
               "weight_pct": 1.48,
               "shares": 514,
               "shares_lot": 0.5
+            },
+            "00997A": {
+              "weight_pct": 2.8284,
+              "shares": 26903,
+              "shares_lot": 26.9
+            },
+            "00986A": {
+              "weight_pct": 6.2479,
+              "shares": 3000,
+              "shares_lot": 3
             }
           }
         }
@@ -136120,10 +136517,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 2.71,
-          "total_shares": 175316,
-          "total_lots": 175.3,
+          "held_etf_count": 5,
+          "avg_weight_pct": 2.9,
+          "total_shares": 195377,
+          "total_lots": 195.4,
           "etfs": {
             "00990A": {
               "weight_pct": 4.99,
@@ -136144,6 +136541,11 @@
               "weight_pct": 0.97,
               "shares": 196,
               "shares_lot": 0.2
+            },
+            "00997A": {
+              "weight_pct": 3.6275,
+              "shares": 20061,
+              "shares_lot": 20.1
             }
           }
         }
@@ -136372,10 +136774,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 6,
-          "avg_weight_pct": 3.49,
-          "total_shares": 365137,
-          "total_lots": 365.1,
+          "held_etf_count": 9,
+          "avg_weight_pct": 3.64,
+          "total_shares": 425446,
+          "total_lots": 425.4,
           "etfs": {
             "00990A": {
               "weight_pct": 4.7,
@@ -136386,6 +136788,11 @@
               "weight_pct": 1.84,
               "shares": 628,
               "shares_lot": 0.6
+            },
+            "00402A": {
+              "weight_pct": 2.01,
+              "shares": 12100,
+              "shares_lot": 12.1
             },
             "00983A": {
               "weight_pct": 1.11,
@@ -136406,6 +136813,16 @@
               "weight_pct": 3.03,
               "shares": 130000,
               "shares_lot": 130
+            },
+            "00997A": {
+              "weight_pct": 4.2471,
+              "shares": 45209,
+              "shares_lot": 45.2
+            },
+            "00986A": {
+              "weight_pct": 5.5829,
+              "shares": 3000,
+              "shares_lot": 3
             }
           }
         }
@@ -136574,10 +136991,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 3.68,
-          "total_shares": 451663,
-          "total_lots": 451.7,
+          "held_etf_count": 6,
+          "avg_weight_pct": 2.97,
+          "total_shares": 453663,
+          "total_lots": 453.7,
           "etfs": {
             "00990A": {
               "weight_pct": 4.68,
@@ -136598,6 +137015,16 @@
               "weight_pct": 4.04,
               "shares": 210000,
               "shares_lot": 210
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 3.074,
+              "shares": 2000,
+              "shares_lot": 2
             }
           }
         }
@@ -136786,10 +137213,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 3.4,
-          "total_shares": 201995,
-          "total_lots": 202.0,
+          "held_etf_count": 7,
+          "avg_weight_pct": 2.96,
+          "total_shares": 252618,
+          "total_lots": 252.6,
           "etfs": {
             "00990A": {
               "weight_pct": 3.45,
@@ -136801,6 +137228,11 @@
               "shares": 547,
               "shares_lot": 0.5
             },
+            "00402A": {
+              "weight_pct": 1.1,
+              "shares": 7300,
+              "shares_lot": 7.3
+            },
             "00409A": {
               "weight_pct": 3.993,
               "shares": 53880,
@@ -136810,6 +137242,16 @@
               "weight_pct": 4.69,
               "shares": 28268,
               "shares_lot": 28.3
+            },
+            "00997A": {
+              "weight_pct": 3.5606,
+              "shares": 41873,
+              "shares_lot": 41.9
+            },
+            "00986A": {
+              "weight_pct": 2.4425,
+              "shares": 1450,
+              "shares_lot": 1.4
             }
           }
         }
@@ -137058,10 +137500,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 3.54,
-          "total_shares": 287524,
-          "total_lots": 287.5,
+          "held_etf_count": 10,
+          "avg_weight_pct": 3.57,
+          "total_shares": 321424,
+          "total_lots": 321.4,
           "etfs": {
             "00990A": {
               "weight_pct": 4.02,
@@ -137072,6 +137514,11 @@
               "weight_pct": 2.31,
               "shares": 748,
               "shares_lot": 0.7
+            },
+            "00402A": {
+              "weight_pct": 5.45,
+              "shares": 31100,
+              "shares_lot": 31.1
             },
             "00983A": {
               "weight_pct": 5.58,
@@ -137097,6 +137544,16 @@
               "weight_pct": 1.59,
               "shares": 582,
               "shares_lot": 0.6
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 5.5074,
+              "shares": 2800,
+              "shares_lot": 2.8
             }
           }
         }
@@ -137285,10 +137742,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 2.34,
-          "total_shares": 173813,
-          "total_lots": 173.8,
+          "held_etf_count": 7,
+          "avg_weight_pct": 2.01,
+          "total_shares": 199513,
+          "total_lots": 199.5,
           "etfs": {
             "00990A": {
               "weight_pct": 2.67,
@@ -137299,6 +137756,11 @@
               "weight_pct": 1.04,
               "shares": 527,
               "shares_lot": 0.5
+            },
+            "00402A": {
+              "weight_pct": 1.65,
+              "shares": 14700,
+              "shares_lot": 14.7
             },
             "00983A": {
               "weight_pct": 5.68,
@@ -137314,6 +137776,11 @@
               "weight_pct": 2.322,
               "shares": 42000,
               "shares_lot": 42
+            },
+            "00997A": {
+              "weight_pct": 0.6977,
+              "shares": 11000,
+              "shares_lot": 11
             }
           }
         }
@@ -137442,10 +137909,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 2.27,
-          "total_shares": 261241,
-          "total_lots": 261.2,
+          "held_etf_count": 4,
+          "avg_weight_pct": 1.97,
+          "total_shares": 287241,
+          "total_lots": 287.2,
           "etfs": {
             "00990A": {
               "weight_pct": 2.44,
@@ -137461,6 +137928,11 @@
               "weight_pct": 1.84,
               "shares": 22433,
               "shares_lot": 22.4
+            },
+            "00997A": {
+              "weight_pct": 1.0955,
+              "shares": 26000,
+              "shares_lot": 26
             }
           }
         }
@@ -137609,10 +138081,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 4.75,
-          "total_shares": 2750589,
-          "total_lots": 2750.6,
+          "held_etf_count": 5,
+          "avg_weight_pct": 3.95,
+          "total_shares": 2753089,
+          "total_lots": 2753.1,
           "etfs": {
             "00990A": {
               "weight_pct": 2.6,
@@ -137633,6 +138105,11 @@
               "weight_pct": 6.17,
               "shares": 1700000,
               "shares_lot": 1700
+            },
+            "00986A": {
+              "weight_pct": 0.7246,
+              "shares": 2500,
+              "shares_lot": 2.5
             }
           }
         }
@@ -137781,8 +138258,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 2.19,
+          "held_etf_count": 5,
+          "avg_weight_pct": 1.75,
           "total_shares": 297209,
           "total_lots": 297.2,
           "etfs": {
@@ -137805,6 +138282,11 @@
               "weight_pct": 3.95,
               "shares": 190000,
               "shares_lot": 190
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -138068,10 +138550,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 1.88,
-          "total_shares": 61657,
-          "total_lots": 61.7,
+          "held_etf_count": 11,
+          "avg_weight_pct": 2.47,
+          "total_shares": 99059,
+          "total_lots": 99.1,
           "etfs": {
             "00420A": {
               "weight_pct": 1.56,
@@ -138087,6 +138569,11 @@
               "weight_pct": 1.39,
               "shares": 255,
               "shares_lot": 0.3
+            },
+            "00402A": {
+              "weight_pct": 5.11,
+              "shares": 16520,
+              "shares_lot": 16.5
             },
             "00983A": {
               "weight_pct": 5.16,
@@ -138107,6 +138594,21 @@
               "weight_pct": 1.18,
               "shares": 27000,
               "shares_lot": 27
+            },
+            "00997A": {
+              "weight_pct": 1.9474,
+              "shares": 11102,
+              "shares_lot": 11.1
+            },
+            "00412A": {
+              "weight_pct": 2.14,
+              "shares": 8380,
+              "shares_lot": 8.4
+            },
+            "00986A": {
+              "weight_pct": 4.8648,
+              "shares": 1400,
+              "shares_lot": 1.4
             }
           }
         }
@@ -138355,10 +138857,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 2.63,
-          "total_shares": 117323,
-          "total_lots": 117.4,
+          "held_etf_count": 10,
+          "avg_weight_pct": 3.23,
+          "total_shares": 157569,
+          "total_lots": 157.6,
           "etfs": {
             "00990A": {
               "weight_pct": 2.07,
@@ -138369,6 +138871,11 @@
               "weight_pct": 1.7,
               "shares": 325,
               "shares_lot": 0.3
+            },
+            "00402A": {
+              "weight_pct": 5.57,
+              "shares": 18800,
+              "shares_lot": 18.8
             },
             "00983A": {
               "weight_pct": 4.22,
@@ -138394,6 +138901,16 @@
               "weight_pct": 2.15,
               "shares": 465,
               "shares_lot": 0.5
+            },
+            "00997A": {
+              "weight_pct": 3.3514,
+              "shares": 19946,
+              "shares_lot": 19.9
+            },
+            "00986A": {
+              "weight_pct": 4.9926,
+              "shares": 1500,
+              "shares_lot": 1.5
             }
           }
         }
@@ -138542,10 +139059,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 1.77,
-          "total_shares": 174701,
-          "total_lots": 174.7,
+          "held_etf_count": 5,
+          "avg_weight_pct": 1.88,
+          "total_shares": 250629,
+          "total_lots": 250.6,
           "etfs": {
             "00990A": {
               "weight_pct": 1.92,
@@ -138561,6 +139078,16 @@
               "weight_pct": 2.337,
               "shares": 56000,
               "shares_lot": 56
+            },
+            "00997A": {
+              "weight_pct": 2.6502,
+              "shares": 55328,
+              "shares_lot": 55.3
+            },
+            "00412A": {
+              "weight_pct": 1.43,
+              "shares": 20600,
+              "shares_lot": 20.6
             }
           }
         }
@@ -139013,10 +139540,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 6,
-          "avg_weight_pct": 1.46,
-          "total_shares": 142726,
-          "total_lots": 142.7,
+          "held_etf_count": 9,
+          "avg_weight_pct": 1.4,
+          "total_shares": 151426,
+          "total_lots": 151.4,
           "etfs": {
             "00990A": {
               "weight_pct": 1.59,
@@ -139027,6 +139554,11 @@
               "weight_pct": 0.82,
               "shares": 239,
               "shares_lot": 0.2
+            },
+            "00402A": {
+              "weight_pct": 1.47,
+              "shares": 7600,
+              "shares_lot": 7.6
             },
             "00983A": {
               "weight_pct": 0.61,
@@ -139047,6 +139579,16 @@
               "weight_pct": 2.17,
               "shares": 80000,
               "shares_lot": 80
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 2.3868,
+              "shares": 1100,
+              "shares_lot": 1.1
             }
           }
         }
@@ -139175,8 +139717,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.22,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.16,
           "total_shares": 254,
           "total_lots": 0.3,
           "etfs": {
@@ -139189,6 +139731,11 @@
               "weight_pct": 0.65,
               "shares": 254,
               "shares_lot": 0.3
+            },
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00409A": {
               "weight_pct": 0,
@@ -139422,10 +139969,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 6,
-          "avg_weight_pct": 0.49,
-          "total_shares": 373,
-          "total_lots": 0.4,
+          "held_etf_count": 9,
+          "avg_weight_pct": 1.2,
+          "total_shares": 17595,
+          "total_lots": 17.6,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -139436,6 +139983,11 @@
               "weight_pct": 1.52,
               "shares": 180,
               "shares_lot": 0.2
+            },
+            "00402A": {
+              "weight_pct": 5.01,
+              "shares": 10500,
+              "shares_lot": 10.5
             },
             "00409A": {
               "weight_pct": 0,
@@ -139455,6 +140007,16 @@
             "00423A": {
               "weight_pct": 1.43,
               "shares": 193,
+              "shares_lot": 0.2
+            },
+            "00997A": {
+              "weight_pct": 1.7635,
+              "shares": 6522,
+              "shares_lot": 6.5
+            },
+            "00986A": {
+              "weight_pct": 1.0713,
+              "shares": 200,
               "shares_lot": 0.2
             }
           }
@@ -139584,10 +140146,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.18,
-          "total_shares": 535,
-          "total_lots": 0.5,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.35,
+          "total_shares": 15235,
+          "total_lots": 15.2,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -139603,6 +140165,11 @@
               "weight_pct": 0.01,
               "shares": 100,
               "shares_lot": 0.1
+            },
+            "00412A": {
+              "weight_pct": 0.85,
+              "shares": 14700,
+              "shares_lot": 14.7
             }
           }
         }
@@ -139751,8 +140318,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 1.88,
+          "held_etf_count": 5,
+          "avg_weight_pct": 1.5,
           "total_shares": 155865,
           "total_lots": 155.8,
           "etfs": {
@@ -139760,6 +140327,11 @@
               "weight_pct": 1.01,
               "shares": 28400,
               "shares_lot": 28.4
+            },
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00409A": {
               "weight_pct": 1.373,
@@ -140050,8 +140622,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.18,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.14,
           "total_shares": 69400,
           "total_lots": 69.4,
           "etfs": {
@@ -140066,6 +140638,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -140297,10 +140874,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 0.14,
-          "total_shares": 1528,
-          "total_lots": 1.5,
+          "held_etf_count": 9,
+          "avg_weight_pct": 0.56,
+          "total_shares": 10128,
+          "total_lots": 10.1,
           "etfs": {
             "00990A": {
               "weight_pct": 0.11,
@@ -140311,6 +140888,11 @@
               "weight_pct": 0.6,
               "shares": 84,
               "shares_lot": 0.1
+            },
+            "00402A": {
+              "weight_pct": 1.38,
+              "shares": 3400,
+              "shares_lot": 3.4
             },
             "00409A": {
               "weight_pct": 0,
@@ -140326,6 +140908,21 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 1.63,
+              "shares": 4900,
+              "shares_lot": 4.9
+            },
+            "00986A": {
+              "weight_pct": 1.3642,
+              "shares": 300,
+              "shares_lot": 0.3
             }
           }
         }
@@ -140884,7 +141481,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
+          "held_etf_count": 5,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -140905,6 +141502,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -140996,12 +141598,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -141113,10 +141720,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.89,
+          "total_shares": 360100,
+          "total_lots": 360.1,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -141127,6 +141734,11 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 2.68,
+              "shares": 360100,
+              "shares_lot": 360.1
             }
           }
         }
@@ -141295,10 +141907,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.2,
+          "total_shares": 67000,
+          "total_lots": 67,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -141319,6 +141931,16 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 1.18,
+              "shares": 67000,
+              "shares_lot": 67
             }
           }
         }
@@ -141427,7 +142049,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
+          "held_etf_count": 3,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -141438,6 +142060,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -141631,12 +142258,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -141805,15 +142437,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.58,
+          "total_shares": 144800,
+          "total_lots": 144.8,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 1.16,
+              "shares": 144800,
+              "shares_lot": 144.8
             }
           }
         }
@@ -142121,7 +142758,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
+          "held_etf_count": 4,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -142137,6 +142774,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -142987,10 +143629,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 0.92,
-          "total_shares": 1309,
-          "total_lots": 1.3,
+          "held_etf_count": 8,
+          "avg_weight_pct": 2.54,
+          "total_shares": 82881,
+          "total_lots": 82.9,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -143001,6 +143643,11 @@
               "weight_pct": 0.89,
               "shares": 230,
               "shares_lot": 0.2
+            },
+            "00402A": {
+              "weight_pct": 8.57,
+              "shares": 39000,
+              "shares_lot": 39
             },
             "00409A": {
               "weight_pct": 0,
@@ -143016,6 +143663,16 @@
               "weight_pct": 3.69,
               "shares": 1079,
               "shares_lot": 1.1
+            },
+            "00997A": {
+              "weight_pct": 5.2029,
+              "shares": 41772,
+              "shares_lot": 41.8
+            },
+            "00986A": {
+              "weight_pct": 1.9739,
+              "shares": 800,
+              "shares_lot": 0.8
             }
           }
         }
@@ -143455,7 +144112,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
+          "held_etf_count": 3,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -143466,6 +144123,11 @@
               "shares_lot": 0
             },
             "00409A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -143694,8 +144356,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.23,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.14,
           "total_shares": 202,
           "total_lots": 0.2,
           "etfs": {
@@ -143710,6 +144372,16 @@
               "shares_lot": 0.2
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -143861,10 +144533,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
+          "held_etf_count": 5,
           "avg_weight_pct": 0.36,
-          "total_shares": 510,
-          "total_lots": 0.5,
+          "total_shares": 6510,
+          "total_lots": 6.5,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -143876,7 +144548,17 @@
               "shares": 510,
               "shares_lot": 0.5
             },
+            "00402A": {
+              "weight_pct": 0.72,
+              "shares": 6000,
+              "shares_lot": 6
+            },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -143988,10 +144670,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.48,
-          "total_shares": 61,
-          "total_lots": 0.1,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.68,
+          "total_shares": 1261,
+          "total_lots": 1.3,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -144002,6 +144684,11 @@
               "weight_pct": 0.97,
               "shares": 61,
               "shares_lot": 0.1
+            },
+            "00402A": {
+              "weight_pct": 1.08,
+              "shares": 1200,
+              "shares_lot": 1.2
             }
           }
         }
@@ -144130,10 +144817,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.26,
-          "total_shares": 104,
-          "total_lots": 0.1,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.35,
+          "total_shares": 3404,
+          "total_lots": 3.4,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -144144,6 +144831,16 @@
               "weight_pct": 0.51,
               "shares": 104,
               "shares_lot": 0.1
+            },
+            "00402A": {
+              "weight_pct": 0.91,
+              "shares": 3300,
+              "shares_lot": 3.3
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -144596,8 +145293,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.21,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.13,
           "total_shares": 210,
           "total_lots": 0.2,
           "etfs": {
@@ -144611,7 +145308,17 @@
               "shares": 210,
               "shares_lot": 0.2
             },
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -144803,15 +145510,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.4,
-          "total_shares": 66569,
-          "total_lots": 66.6,
+          "held_etf_count": 7,
+          "avg_weight_pct": 0.52,
+          "total_shares": 75791,
+          "total_lots": 75.8,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00402A": {
+              "weight_pct": 1.43,
+              "shares": 8900,
+              "shares_lot": 8.9
             },
             "00409A": {
               "weight_pct": 0.159,
@@ -144827,6 +145539,16 @@
               "weight_pct": 1.46,
               "shares": 64569,
               "shares_lot": 64.6
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 0.5824,
+              "shares": 322,
+              "shares_lot": 0.3
             }
           }
         }
@@ -145015,10 +145737,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.16,
-          "total_shares": 680,
-          "total_lots": 0.7,
+          "held_etf_count": 7,
+          "avg_weight_pct": 0.15,
+          "total_shares": 1280,
+          "total_lots": 1.3,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -145039,6 +145761,21 @@
               "weight_pct": 0.63,
               "shares": 680,
               "shares_lot": 0.7
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 0.402,
+              "shares": 600,
+              "shares_lot": 0.6
             }
           }
         }
@@ -145207,8 +145944,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.25,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.17,
           "total_shares": 449,
           "total_lots": 0.4,
           "etfs": {
@@ -145228,6 +145965,16 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -145399,10 +146146,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.12,
-          "total_shares": 119,
-          "total_lots": 0.1,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.29,
+          "total_shares": 10064,
+          "total_lots": 10.0,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -145420,6 +146167,16 @@
               "shares_lot": 0
             },
             "00411A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 1.2886,
+              "shares": 9945,
+              "shares_lot": 9.9
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -145665,15 +146422,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.17,
+          "total_shares": 25100,
+          "total_lots": 25.1,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00402A": {
+              "weight_pct": 0.33,
+              "shares": 25100,
+              "shares_lot": 25.1
             }
           }
         }
@@ -145762,15 +146524,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.71,
+          "total_shares": 10935,
+          "total_lots": 10.9,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 1.4233,
+              "shares": 10935,
+              "shares_lot": 10.9
             }
           }
         }
@@ -145976,7 +146743,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
+          "held_etf_count": 4,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -145987,6 +146754,16 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -146178,8 +146955,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 0.44,
+          "held_etf_count": 7,
+          "avg_weight_pct": 0.31,
           "total_shares": 7037,
           "total_lots": 7.0,
           "etfs": {
@@ -146204,6 +146981,16 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -146412,8 +147199,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.41,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.2,
           "total_shares": 331,
           "total_lots": 0.3,
           "etfs": {
@@ -146426,6 +147213,16 @@
               "weight_pct": 0.82,
               "shares": 331,
               "shares_lot": 0.3
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -146768,10 +147565,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.23,
-          "total_shares": 1391,
-          "total_lots": 1.4,
+          "held_etf_count": 7,
+          "avg_weight_pct": 0.43,
+          "total_shares": 69191,
+          "total_lots": 69.2,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -146783,6 +147580,11 @@
               "shares": 1391,
               "shares_lot": 1.4
             },
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00409A": {
               "weight_pct": 0,
               "shares": 0,
@@ -146792,6 +147594,16 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 2.09,
+              "shares": 67800,
+              "shares_lot": 67.8
             }
           }
         }
@@ -147037,10 +147849,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 0.99,
-          "total_shares": 743,
-          "total_lots": 0.7,
+          "held_etf_count": 6,
+          "avg_weight_pct": 1.55,
+          "total_shares": 1193,
+          "total_lots": 1.2,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -147066,6 +147878,11 @@
               "weight_pct": 1.59,
               "shares": 119,
               "shares_lot": 0.1
+            },
+            "00986A": {
+              "weight_pct": 4.3482,
+              "shares": 450,
+              "shares_lot": 0.5
             }
           }
         }
@@ -147234,10 +148051,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.49,
+          "total_shares": 28544,
+          "total_lots": 28.5,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -147249,7 +148066,22 @@
               "shares": 0,
               "shares_lot": 0
             },
+            "00402A": {
+              "weight_pct": 2.35,
+              "shares": 19800,
+              "shares_lot": 19.8
+            },
             "00409A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0.589,
+              "shares": 8744,
+              "shares_lot": 8.7
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -147458,8 +148290,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.3,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.23,
           "total_shares": 581,
           "total_lots": 0.6,
           "etfs": {
@@ -147474,6 +148306,11 @@
               "shares_lot": 0.6
             },
             "00409A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -147812,10 +148649,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.17,
-          "total_shares": 384,
-          "total_lots": 0.4,
+          "held_etf_count": 8,
+          "avg_weight_pct": 0.37,
+          "total_shares": 30323,
+          "total_lots": 30.3,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -147827,12 +148664,32 @@
               "shares": 384,
               "shares_lot": 0.4
             },
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00409A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0.6417,
+              "shares": 10939,
+              "shares_lot": 10.9
+            },
+            "00412A": {
+              "weight_pct": 1.62,
+              "shares": 19000,
+              "shares_lot": 19
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -147924,12 +148781,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00412A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -148081,7 +148943,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
+          "held_etf_count": 5,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -148102,6 +148964,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -148213,7 +149080,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
+          "held_etf_count": 3,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -148224,6 +149091,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -148395,15 +149267,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.11,
+          "total_shares": 13300,
+          "total_lots": 13.3,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00402A": {
+              "weight_pct": 0.68,
+              "shares": 13300,
+              "shares_lot": 13.3
             },
             "00409A": {
               "weight_pct": 0,
@@ -148416,6 +149293,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -148587,8 +149469,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.46,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.3,
           "total_shares": 8806,
           "total_lots": 8.8,
           "etfs": {
@@ -148608,6 +149490,16 @@
               "shares_lot": 8
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -148879,10 +149771,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 0.97,
-          "total_shares": 4643,
-          "total_lots": 4.7,
+          "held_etf_count": 11,
+          "avg_weight_pct": 1.34,
+          "total_shares": 120619,
+          "total_lots": 120.7,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -148893,6 +149785,11 @@
               "weight_pct": 3.29,
               "shares": 2054,
               "shares_lot": 2.1
+            },
+            "00402A": {
+              "weight_pct": 3.86,
+              "shares": 42600,
+              "shares_lot": 42.6
             },
             "00983A": {
               "weight_pct": 0,
@@ -148918,6 +149815,21 @@
               "weight_pct": 3.51,
               "shares": 2489,
               "shares_lot": 2.5
+            },
+            "00997A": {
+              "weight_pct": 3.0106,
+              "shares": 58576,
+              "shares_lot": 58.6
+            },
+            "00412A": {
+              "weight_pct": 1.11,
+              "shares": 14800,
+              "shares_lot": 14.8
+            },
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -149083,12 +149995,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00402A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -149496,10 +150413,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
+          "held_etf_count": 5,
           "avg_weight_pct": 0.99,
-          "total_shares": 46538,
-          "total_lots": 46.5,
+          "total_shares": 53938,
+          "total_lots": 53.9,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -149511,10 +150428,20 @@
               "shares": 538,
               "shares_lot": 0.5
             },
+            "00402A": {
+              "weight_pct": 0.55,
+              "shares": 6000,
+              "shares_lot": 6
+            },
             "00409A": {
               "weight_pct": 2.088,
               "shares": 46000,
               "shares_lot": 46
+            },
+            "00986A": {
+              "weight_pct": 1.4443,
+              "shares": 1400,
+              "shares_lot": 1.4
             }
           }
         }
@@ -149959,10 +150886,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 0.1,
-          "total_shares": 566,
-          "total_lots": 0.6,
+          "held_etf_count": 7,
+          "avg_weight_pct": 0.21,
+          "total_shares": 32511,
+          "total_lots": 32.5,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -149988,6 +150915,16 @@
               "weight_pct": 0.49,
               "shares": 566,
               "shares_lot": 0.6
+            },
+            "00997A": {
+              "weight_pct": 1.015,
+              "shares": 31945,
+              "shares_lot": 31.9
+            },
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -150323,10 +151260,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 6,
-          "avg_weight_pct": 7.1,
-          "total_shares": 986297,
-          "total_lots": 986.3,
+          "held_etf_count": 10,
+          "avg_weight_pct": 4.89,
+          "total_shares": 1049019,
+          "total_lots": 1049.0,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -150337,6 +151274,11 @@
               "weight_pct": 2.48,
               "shares": 1424,
               "shares_lot": 1.4
+            },
+            "00402A": {
+              "weight_pct": 0.84,
+              "shares": 8500,
+              "shares_lot": 8.5
             },
             "00983A": {
               "weight_pct": 8.98,
@@ -150357,6 +151299,21 @@
               "weight_pct": 9.24,
               "shares": 665000,
               "shares_lot": 665
+            },
+            "00997A": {
+              "weight_pct": 2.1728,
+              "shares": 38822,
+              "shares_lot": 38.8
+            },
+            "00412A": {
+              "weight_pct": 1.09,
+              "shares": 13400,
+              "shares_lot": 13.4
+            },
+            "00986A": {
+              "weight_pct": 2.2174,
+              "shares": 2000,
+              "shares_lot": 2
             }
           }
         }
@@ -150485,10 +151442,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.39,
-          "total_shares": 1627,
-          "total_lots": 1.6,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.47,
+          "total_shares": 3427,
+          "total_lots": 3.4,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -150499,6 +151456,11 @@
               "weight_pct": 0.89,
               "shares": 127,
               "shares_lot": 0.1
+            },
+            "00402A": {
+              "weight_pct": 0.71,
+              "shares": 1800,
+              "shares_lot": 1.8
             },
             "00409A": {
               "weight_pct": 0.293,
@@ -150839,10 +151801,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 5,
-          "avg_weight_pct": 0.11,
-          "total_shares": 83,
-          "total_lots": 0.1,
+          "held_etf_count": 8,
+          "avg_weight_pct": 0.62,
+          "total_shares": 13948,
+          "total_lots": 14.0,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -150853,6 +151815,11 @@
               "weight_pct": 0.57,
               "shares": 83,
               "shares_lot": 0.1
+            },
+            "00402A": {
+              "weight_pct": 1.98,
+              "shares": 5100,
+              "shares_lot": 5.1
             },
             "00409A": {
               "weight_pct": 0,
@@ -150868,6 +151835,16 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 1.9013,
+              "shares": 8652,
+              "shares_lot": 8.7
+            },
+            "00986A": {
+              "weight_pct": 0.4919,
+              "shares": 113,
+              "shares_lot": 0.1
             }
           }
         }
@@ -151138,15 +152115,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 6,
+          "avg_weight_pct": 0.15,
+          "total_shares": 6400,
+          "total_lots": 6.4,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00402A": {
+              "weight_pct": 0.93,
+              "shares": 6400,
+              "shares_lot": 6.4
             },
             "00983A": {
               "weight_pct": 0,
@@ -151154,6 +152136,16 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -151362,7 +152354,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
+          "held_etf_count": 4,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -151378,6 +152370,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -151609,10 +152606,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 7,
-          "avg_weight_pct": 1.75,
-          "total_shares": 12909,
-          "total_lots": 12.9,
+          "held_etf_count": 9,
+          "avg_weight_pct": 1.51,
+          "total_shares": 13409,
+          "total_lots": 13.4,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
@@ -151648,6 +152645,16 @@
               "weight_pct": 0.33,
               "shares": 86,
               "shares_lot": 0.1
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 1.3846,
+              "shares": 500,
+              "shares_lot": 0.5
             }
           }
         }
@@ -151736,12 +152743,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -151853,15 +152865,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.57,
+          "total_shares": 12700,
+          "total_lots": 12.7,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00402A": {
+              "weight_pct": 1.71,
+              "shares": 12700,
+              "shares_lot": 12.7
             },
             "00409A": {
               "weight_pct": 0,
@@ -152167,20 +153184,35 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.09,
-          "total_shares": 2000,
-          "total_lots": 2,
+          "held_etf_count": 5,
+          "avg_weight_pct": 1.17,
+          "total_shares": 40765,
+          "total_lots": 40.8,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
             },
+            "00402A": {
+              "weight_pct": 2.75,
+              "shares": 14600,
+              "shares_lot": 14.6
+            },
             "00409A": {
               "weight_pct": 0.186,
               "shares": 2000,
               "shares_lot": 2
+            },
+            "00997A": {
+              "weight_pct": 1.9,
+              "shares": 17765,
+              "shares_lot": 17.8
+            },
+            "00412A": {
+              "weight_pct": 0.99,
+              "shares": 6400,
+              "shares_lot": 6.4
             }
           }
         }
@@ -152309,10 +153341,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.83,
-          "total_shares": 210309,
-          "total_lots": 210.3,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.95,
+          "total_shares": 277102,
+          "total_lots": 277.1,
           "etfs": {
             "00990A": {
               "weight_pct": 1.02,
@@ -152328,6 +153360,11 @@
               "weight_pct": 0.934,
               "shares": 55006,
               "shares_lot": 55.0
+            },
+            "00997A": {
+              "weight_pct": 1.3017,
+              "shares": 66793,
+              "shares_lot": 66.8
             }
           }
         }
@@ -152595,12 +153632,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -152931,12 +153973,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.28,
-          "total_shares": 232,
-          "total_lots": 0.2,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.72,
+          "total_shares": 21514,
+          "total_lots": 21.5,
           "etfs": {
             "00990A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00402A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -152950,6 +153997,11 @@
               "weight_pct": 0.83,
               "shares": 232,
               "shares_lot": 0.2
+            },
+            "00997A": {
+              "weight_pct": 2.7642,
+              "shares": 21282,
+              "shares_lot": 21.3
             }
           }
         }
@@ -153115,15 +154167,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.48,
+          "total_shares": 72413,
+          "total_lots": 72.4,
           "etfs": {
             "00990A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0.9589,
+              "shares": 72413,
+              "shares_lot": 72.4
             }
           }
         }
@@ -153232,10 +154289,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 1.92,
-          "total_shares": 42719,
-          "total_lots": 42.7,
+          "held_etf_count": 3,
+          "avg_weight_pct": 1.44,
+          "total_shares": 47819,
+          "total_lots": 47.8,
           "etfs": {
             "00425A": {
               "weight_pct": 1.46,
@@ -153246,6 +154303,11 @@
               "weight_pct": 2.388,
               "shares": 42000,
               "shares_lot": 42
+            },
+            "00412A": {
+              "weight_pct": 0.48,
+              "shares": 5100,
+              "shares_lot": 5.1
             }
           }
         }
@@ -153471,15 +154533,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.6,
-          "total_shares": 1187,
-          "total_lots": 1.2,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.86,
+          "total_shares": 39757,
+          "total_lots": 39.8,
           "etfs": {
             "00425A": {
               "weight_pct": 0.97,
               "shares": 607,
               "shares_lot": 0.6
+            },
+            "00402A": {
+              "weight_pct": 1.27,
+              "shares": 14000,
+              "shares_lot": 14
             },
             "00988A": {
               "weight_pct": 0,
@@ -153490,6 +154557,11 @@
               "weight_pct": 0.82,
               "shares": 580,
               "shares_lot": 0.6
+            },
+            "00997A": {
+              "weight_pct": 1.262,
+              "shares": 24570,
+              "shares_lot": 24.6
             }
           }
         }
@@ -153732,8 +154804,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 1.04,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.52,
           "total_shares": 437,
           "total_lots": 0.4,
           "etfs": {
@@ -153741,6 +154813,11 @@
               "weight_pct": 1.04,
               "shares": 437,
               "shares_lot": 0.4
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -154478,10 +155555,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.53,
-          "total_shares": 918,
-          "total_lots": 0.8,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.81,
+          "total_shares": 4584,
+          "total_lots": 4.5,
           "etfs": {
             "00425A": {
               "weight_pct": 0.77,
@@ -154502,6 +155579,11 @@
               "weight_pct": 0.5,
               "shares": 35,
               "shares_lot": 0.0
+            },
+            "00997A": {
+              "weight_pct": 1.9189,
+              "shares": 3666,
+              "shares_lot": 3.7
             }
           }
         }
@@ -154590,8 +155672,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.79,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.4,
           "total_shares": 666,
           "total_lots": 0.7,
           "etfs": {
@@ -154599,6 +155681,11 @@
               "weight_pct": 0.79,
               "shares": 666,
               "shares_lot": 0.7
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -154841,15 +155928,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.79,
-          "total_shares": 73,
-          "total_lots": 0.1,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.97,
+          "total_shares": 3394,
+          "total_lots": 3.4,
           "etfs": {
             "00425A": {
               "weight_pct": 0.79,
               "shares": 73,
               "shares_lot": 0.1
+            },
+            "00997A": {
+              "weight_pct": 1.1529,
+              "shares": 3321,
+              "shares_lot": 3.3
             }
           }
         }
@@ -155015,15 +156107,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.77,
-          "total_shares": 269,
-          "total_lots": 0.3,
+          "held_etf_count": 2,
+          "avg_weight_pct": 1.2,
+          "total_shares": 1169,
+          "total_lots": 1.2,
           "etfs": {
             "00425A": {
               "weight_pct": 0.77,
               "shares": 269,
               "shares_lot": 0.3
+            },
+            "00986A": {
+              "weight_pct": 1.6369,
+              "shares": 900,
+              "shares_lot": 0.9
             }
           }
         }
@@ -155112,15 +156209,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.74,
-          "total_shares": 195,
-          "total_lots": 0.2,
+          "held_etf_count": 2,
+          "avg_weight_pct": 1.58,
+          "total_shares": 1195,
+          "total_lots": 1.2,
           "etfs": {
             "00425A": {
               "weight_pct": 0.74,
               "shares": 195,
               "shares_lot": 0.2
+            },
+            "00986A": {
+              "weight_pct": 2.4121,
+              "shares": 1000,
+              "shares_lot": 1
             }
           }
         }
@@ -155818,8 +156920,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.35,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.24,
           "total_shares": 427,
           "total_lots": 0.4,
           "etfs": {
@@ -155829,6 +156931,11 @@
               "shares_lot": 0.4
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -156114,10 +157221,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.27,
-          "total_shares": 3441,
-          "total_lots": 3.4,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.38,
+          "total_shares": 4141,
+          "total_lots": 4.1,
           "etfs": {
             "00425A": {
               "weight_pct": 0.69,
@@ -156133,6 +157240,11 @@
               "weight_pct": 0.13,
               "shares": 3000,
               "shares_lot": 3
+            },
+            "00986A": {
+              "weight_pct": 0.6921,
+              "shares": 700,
+              "shares_lot": 0.7
             }
           }
         }
@@ -156261,8 +157373,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.33,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.16,
           "total_shares": 1100,
           "total_lots": 1.1,
           "etfs": {
@@ -156272,6 +157384,16 @@
               "shares_lot": 1.1
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -156614,10 +157736,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.26,
-          "total_shares": 293,
-          "total_lots": 0.3,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.45,
+          "total_shares": 10133,
+          "total_lots": 10.1,
           "etfs": {
             "00425A": {
               "weight_pct": 0.52,
@@ -156628,6 +157750,11 @@
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00412A": {
+              "weight_pct": 0.82,
+              "shares": 9840,
+              "shares_lot": 9.8
             }
           }
         }
@@ -156793,8 +157920,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.5,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.25,
           "total_shares": 451,
           "total_lots": 0.5,
           "etfs": {
@@ -156802,6 +157929,11 @@
               "weight_pct": 0.5,
               "shares": 451,
               "shares_lot": 0.5
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -156910,10 +158042,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.31,
-          "total_shares": 1192,
-          "total_lots": 1.2,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.88,
+          "total_shares": 23810,
+          "total_lots": 23.8,
           "etfs": {
             "00425A": {
               "weight_pct": 0.54,
@@ -156924,6 +158056,11 @@
               "weight_pct": 0.078,
               "shares": 1000,
               "shares_lot": 1
+            },
+            "00997A": {
+              "weight_pct": 2.0367,
+              "shares": 22618,
+              "shares_lot": 22.6
             }
           }
         }
@@ -157109,12 +158246,22 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.64,
+          "total_shares": 8300,
+          "total_lots": 8.3,
           "etfs": {
             "00425A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00402A": {
+              "weight_pct": 1.92,
+              "shares": 8300,
+              "shares_lot": 8.3
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -157246,8 +158393,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.17,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.13,
           "total_shares": 260,
           "total_lots": 0.3,
           "etfs": {
@@ -157255,6 +158402,11 @@
               "weight_pct": 0.51,
               "shares": 260,
               "shares_lot": 0.3
+            },
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             },
             "00409A": {
               "weight_pct": 0,
@@ -157353,8 +158505,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.53,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.27,
           "total_shares": 888,
           "total_lots": 0.9,
           "etfs": {
@@ -157362,6 +158514,11 @@
               "weight_pct": 0.53,
               "shares": 888,
               "shares_lot": 0.9
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -157527,15 +158684,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.25,
+          "total_shares": 8346,
+          "total_lots": 8.3,
           "etfs": {
             "00425A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0.4971,
+              "shares": 8346,
+              "shares_lot": 8.3
             }
           }
         }
@@ -157726,15 +158888,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.51,
-          "total_shares": 124,
-          "total_lots": 0.1,
+          "held_etf_count": 2,
+          "avg_weight_pct": 1.06,
+          "total_shares": 12354,
+          "total_lots": 12.3,
           "etfs": {
             "00425A": {
               "weight_pct": 0.51,
               "shares": 124,
               "shares_lot": 0.1
+            },
+            "00997A": {
+              "weight_pct": 1.6014,
+              "shares": 12230,
+              "shares_lot": 12.2
             }
           }
         }
@@ -157977,8 +159144,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.5,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.25,
           "total_shares": 84,
           "total_lots": 0.1,
           "etfs": {
@@ -157986,6 +159153,11 @@
               "weight_pct": 0.5,
               "shares": 84,
               "shares_lot": 0.1
+            },
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -158325,8 +159497,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.47,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.32,
           "total_shares": 245,
           "total_lots": 0.3,
           "etfs": {
@@ -158339,6 +159511,11 @@
               "weight_pct": 0.49,
               "shares": 181,
               "shares_lot": 0.2
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -158467,8 +159644,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.41,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.31,
           "total_shares": 504,
           "total_lots": 0.5,
           "etfs": {
@@ -158486,6 +159663,11 @@
               "weight_pct": 0.78,
               "shares": 335,
               "shares_lot": 0.3
+            },
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -158895,8 +160077,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.1,
+          "held_etf_count": 4,
+          "avg_weight_pct": 0.07,
           "total_shares": 146,
           "total_lots": 0.1,
           "etfs": {
@@ -158911,6 +160093,11 @@
               "shares_lot": 0
             },
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -159233,15 +160420,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.37,
+          "total_shares": 4100,
+          "total_lots": 4.1,
           "etfs": {
             "00425A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00402A": {
+              "weight_pct": 0.74,
+              "shares": 4100,
+              "shares_lot": 4.1
             }
           }
         }
@@ -160799,11 +161991,16 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 2.09,
-          "total_shares": 3243,
-          "total_lots": 3.3,
+          "held_etf_count": 3,
+          "avg_weight_pct": 2.44,
+          "total_shares": 20343,
+          "total_lots": 20.4,
           "etfs": {
+            "00402A": {
+              "weight_pct": 3.12,
+              "shares": 17100,
+              "shares_lot": 17.1
+            },
             "00983A": {
               "weight_pct": 3.71,
               "shares": 3073,
@@ -160961,11 +162158,16 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.58,
-          "total_shares": 10010,
-          "total_lots": 10.0,
+          "held_etf_count": 5,
+          "avg_weight_pct": 0.89,
+          "total_shares": 17410,
+          "total_lots": 17.4,
           "etfs": {
+            "00402A": {
+              "weight_pct": 2.11,
+              "shares": 7400,
+              "shares_lot": 7.4
+            },
             "00998A": {
               "weight_pct": 2.28,
               "shares": 10000,
@@ -161070,6 +162272,25 @@
               "shares_lot": 7.9
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 2,
+          "avg_weight_pct": 1.09,
+          "total_shares": 15674,
+          "total_lots": 15.7,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 1.39,
+              "shares": 7800,
+              "shares_lot": 7.8
+            },
+            "00997A": {
+              "weight_pct": 0.7943,
+              "shares": 7874,
+              "shares_lot": 7.9
+            }
+          }
         }
       ]
     },
@@ -161129,6 +162350,20 @@
           "etfs": {
             "00402A": {
               "weight_pct": 1.54,
+              "shares": 36000,
+              "shares_lot": 36
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 1.57,
+          "total_shares": 36000,
+          "total_lots": 36,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 1.57,
               "shares": 36000,
               "shares_lot": 36
             }
@@ -161239,11 +162474,16 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 2.19,
-          "total_shares": 2974,
-          "total_lots": 3.0,
+          "held_etf_count": 3,
+          "avg_weight_pct": 1.9,
+          "total_shares": 8974,
+          "total_lots": 9.0,
           "etfs": {
+            "00402A": {
+              "weight_pct": 1.33,
+              "shares": 6000,
+              "shares_lot": 6
+            },
             "00983A": {
               "weight_pct": 4.37,
               "shares": 2974,
@@ -161314,6 +162554,20 @@
           "etfs": {
             "00402A": {
               "weight_pct": 1.35,
+              "shares": 32400,
+              "shares_lot": 32.4
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 1.34,
+          "total_shares": 32400,
+          "total_lots": 32.4,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 1.34,
               "shares": 32400,
               "shares_lot": 32.4
             }
@@ -161404,11 +162658,16 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.43,
+          "total_shares": 22000,
+          "total_lots": 22,
           "etfs": {
+            "00402A": {
+              "weight_pct": 0.86,
+              "shares": 22000,
+              "shares_lot": 22
+            },
             "00411A": {
               "weight_pct": 0,
               "shares": 0,
@@ -161474,6 +162733,20 @@
           "etfs": {
             "00402A": {
               "weight_pct": 0.84,
+              "shares": 8600,
+              "shares_lot": 8.6
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.83,
+          "total_shares": 8600,
+          "total_lots": 8.6,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 0.83,
               "shares": 8600,
               "shares_lot": 8.6
             }
@@ -161561,6 +162834,25 @@
               "shares_lot": 1.2
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.88,
+          "total_shares": 10400,
+          "total_lots": 10.4,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 0.71,
+              "shares": 9200,
+              "shares_lot": 9.2
+            },
+            "00986A": {
+              "weight_pct": 1.0463,
+              "shares": 1200,
+              "shares_lot": 1.2
+            }
+          }
         }
       ]
     },
@@ -161644,6 +162936,25 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.39,
+          "total_shares": 27800,
+          "total_lots": 27.8,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 0.77,
+              "shares": 27800,
+              "shares_lot": 27.8
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -161696,6 +163007,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.28,
+          "total_shares": 2800,
+          "total_lots": 2.8,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 0.28,
+              "shares": 2800,
+              "shares_lot": 2.8
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.28,
           "total_shares": 2800,
@@ -161793,11 +163118,16 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
             "00983A": {
               "weight_pct": 0,
               "shares": 0,
@@ -161856,6 +163186,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -161930,6 +163274,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -161982,6 +163340,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00402A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -162897,8 +164269,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.85,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.42,
           "total_shares": 1437,
           "total_lots": 1.4,
           "etfs": {
@@ -162906,6 +164278,11 @@
               "weight_pct": 0.85,
               "shares": 1437,
               "shares_lot": 1.4
+            },
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -164382,10 +165759,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 4,
-          "avg_weight_pct": 0.76,
-          "total_shares": 33938,
-          "total_lots": 33.9,
+          "held_etf_count": 5,
+          "avg_weight_pct": 1.56,
+          "total_shares": 98601,
+          "total_lots": 98.6,
           "etfs": {
             "00983A": {
               "weight_pct": 0,
@@ -164406,6 +165783,11 @@
               "weight_pct": 0.88,
               "shares": 438,
               "shares_lot": 0.4
+            },
+            "00997A": {
+              "weight_pct": 4.7512,
+              "shares": 64663,
+              "shares_lot": 64.7
             }
           }
         }
@@ -165524,7 +166906,7 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
+          "held_etf_count": 4,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
@@ -165540,6 +166922,11 @@
               "shares_lot": 0
             },
             "00404A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -206387,10 +207774,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 3,
-          "avg_weight_pct": 0.81,
-          "total_shares": 15019,
-          "total_lots": 15.0,
+          "held_etf_count": 4,
+          "avg_weight_pct": 1.06,
+          "total_shares": 15819,
+          "total_lots": 15.8,
           "etfs": {
             "00998A": {
               "weight_pct": 2.382,
@@ -206406,6 +207793,11 @@
               "weight_pct": 0.06,
               "shares": 19,
               "shares_lot": 0.0
+            },
+            "00986A": {
+              "weight_pct": 1.7882,
+              "shares": 800,
+              "shares_lot": 0.8
             }
           }
         }
@@ -207244,15 +208636,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 1.43,
-          "total_shares": 5400,
-          "total_lots": 5.4,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.96,
+          "total_shares": 5532,
+          "total_lots": 5.5,
           "etfs": {
             "00998A": {
               "weight_pct": 1.429,
               "shares": 5400,
               "shares_lot": 5.4
+            },
+            "00986A": {
+              "weight_pct": 0.4924,
+              "shares": 132,
+              "shares_lot": 0.1
             }
           }
         }
@@ -222493,10 +223890,10 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 2,
-          "avg_weight_pct": 0.58,
-          "total_shares": 173,
-          "total_lots": 0.2,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.96,
+          "total_shares": 523,
+          "total_lots": 0.5,
           "etfs": {
             "00409A": {
               "weight_pct": 0,
@@ -222507,6 +223904,11 @@
               "weight_pct": 1.17,
               "shares": 173,
               "shares_lot": 0.2
+            },
+            "00986A": {
+              "weight_pct": 1.7133,
+              "shares": 350,
+              "shares_lot": 0.3
             }
           }
         }
@@ -225546,12 +226948,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -225643,12 +227050,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -225760,15 +227172,25 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.0,
-          "total_shares": 0,
-          "total_lots": 0,
+          "held_etf_count": 3,
+          "avg_weight_pct": 0.39,
+          "total_shares": 200,
+          "total_lots": 0.2,
           "etfs": {
             "00988A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00986A": {
+              "weight_pct": 1.1715,
+              "shares": 200,
+              "shares_lot": 0.2
             }
           }
         }
@@ -225934,12 +227356,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -226031,12 +227458,17 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
+          "held_etf_count": 2,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
           "total_lots": 0,
           "etfs": {
             "00988A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            },
+            "00997A": {
               "weight_pct": 0,
               "shares": 0,
               "shares_lot": 0
@@ -226282,15 +227714,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.84,
-          "total_shares": 1071,
-          "total_lots": 1.1,
+          "held_etf_count": 2,
+          "avg_weight_pct": 1.17,
+          "total_shares": 53587,
+          "total_lots": 53.6,
           "etfs": {
             "00423A": {
               "weight_pct": 0.84,
               "shares": 1071,
               "shares_lot": 1.1
+            },
+            "00997A": {
+              "weight_pct": 1.5032,
+              "shares": 52516,
+              "shares_lot": 52.5
             }
           }
         }
@@ -226687,8 +228124,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.76,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.38,
           "total_shares": 260,
           "total_lots": 0.3,
           "etfs": {
@@ -226696,6 +228133,11 @@
               "weight_pct": 0.76,
               "shares": 260,
               "shares_lot": 0.3
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -227708,8 +229150,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.71,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.35,
           "total_shares": 345,
           "total_lots": 0.3,
           "etfs": {
@@ -227717,6 +229159,11 @@
               "weight_pct": 0.71,
               "shares": 345,
               "shares_lot": 0.3
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -228036,8 +229483,8 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.72,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.36,
           "total_shares": 260,
           "total_lots": 0.3,
           "etfs": {
@@ -228045,6 +229492,11 @@
               "weight_pct": 0.72,
               "shares": 260,
               "shares_lot": 0.3
+            },
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -231494,15 +232946,20 @@
         },
         {
           "date": "2026-12-28",
-          "held_etf_count": 1,
-          "avg_weight_pct": 0.13,
-          "total_shares": 72,
-          "total_lots": 0.1,
+          "held_etf_count": 2,
+          "avg_weight_pct": 0.48,
+          "total_shares": 12208,
+          "total_lots": 12.2,
           "etfs": {
             "00423A": {
               "weight_pct": 0.13,
               "shares": 72,
               "shares_lot": 0.1
+            },
+            "00997A": {
+              "weight_pct": 0.8248,
+              "shares": 12136,
+              "shares_lot": 12.1
             }
           }
         }
@@ -240916,6 +242373,20 @@
               "shares_lot": 21.9
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 1.13,
+          "total_shares": 21950,
+          "total_lots": 21.9,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 1.1295,
+              "shares": 21950,
+              "shares_lot": 21.9
+            }
+          }
         }
       ]
     },
@@ -240968,6 +242439,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -241042,6 +242527,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -241094,6 +242593,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -241168,6 +242681,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -241220,6 +242747,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -241294,6 +242835,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -241346,6 +242901,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -241420,6 +242989,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00997A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -241479,6 +243062,20 @@
           "etfs": {
             "00412A": {
               "weight_pct": 2.6,
+              "shares": 484700,
+              "shares_lot": 484.7
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 2.58,
+          "total_shares": 484700,
+          "total_lots": 484.7,
+          "etfs": {
+            "00412A": {
+              "weight_pct": 2.58,
               "shares": 484700,
               "shares_lot": 484.7
             }
@@ -241546,6 +243143,20 @@
               "shares_lot": 377
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 1.61,
+          "total_shares": 377000,
+          "total_lots": 377,
+          "etfs": {
+            "00412A": {
+              "weight_pct": 1.61,
+              "shares": 377000,
+              "shares_lot": 377
+            }
+          }
         }
       ]
     },
@@ -241598,6 +243209,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 1.04,
+          "total_shares": 13000,
+          "total_lots": 13,
+          "etfs": {
+            "00412A": {
+              "weight_pct": 1.04,
+              "shares": 13000,
+              "shares_lot": 13
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 1.04,
           "total_shares": 13000,
@@ -241672,6 +243297,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -241724,6 +243363,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -241798,6 +243451,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00412A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -241859,6 +243526,20 @@
               "weight_pct": 1.9196,
               "shares": 200,
               "shares_lot": 0.2
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
             }
           }
         }
@@ -241924,6 +243605,20 @@
               "shares_lot": 0.3
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.51,
+          "total_shares": 300,
+          "total_lots": 0.3,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0.5135,
+              "shares": 300,
+              "shares_lot": 0.3
+            }
+          }
         }
       ]
     },
@@ -241976,6 +243671,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -242050,6 +243759,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -242102,6 +243825,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -242176,6 +243913,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -242228,6 +243979,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -242302,6 +244067,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -242354,6 +244133,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -242428,6 +244221,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -242491,6 +244298,20 @@
               "shares_lot": 0
             }
           }
+        },
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
         }
       ]
     },
@@ -242543,6 +244364,20 @@
         },
         {
           "date": "2026-12-24",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.0,
+          "total_shares": 0,
+          "total_lots": 0,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0,
+              "shares": 0,
+              "shares_lot": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-28",
           "held_etf_count": 1,
           "avg_weight_pct": 0.0,
           "total_shares": 0,
@@ -254354,6 +256189,27 @@
               "weight_pct": 0.48,
               "shares": 6116,
               "shares_lot": 6.1
+            }
+          }
+        }
+      ]
+    },
+    "WELL US": {
+      "stock_id": "WELL US",
+      "stock_name": "Welltower Inc",
+      "stock_display": "Welltower Inc(WELL US)",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "held_etf_count": 1,
+          "avg_weight_pct": 0.48,
+          "total_shares": 252,
+          "total_lots": 0.3,
+          "etfs": {
+            "00986A": {
+              "weight_pct": 0.4799,
+              "shares": 252,
+              "shares_lot": 0.3
             }
           }
         }
